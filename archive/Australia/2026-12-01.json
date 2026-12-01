@@ -1,0 +1,48 @@
+{
+  "date": "Dec 1, 2026",
+  "country": "Australia",
+  "marketCode": "en-AU",
+  "title": "Info",
+  "bsTitle": "Info",
+  "caption": "Emperor penguins, Queen Maud Land, Antarctica",
+  "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
+  "copyrightOnly": "© Stefan Christmann/Nature Picture Library",
+  "copyrightLink": "/search?q=Emperor+penguins&form=hpcapt&filters=HpDate%3a%2220261201_0800%22",
+  "description": "Waddling across the vast and wind-swept ice fields, emperor penguins are one of Antarctica's most iconic species. While humans here are restricted to scientific research stations and expeditions, emperor penguins have learned to adapt to the frozen continent's inhospitable climate. The emperors' dense feathers and fat reserves help to keep them warm. And this sociable bunch know how to share – they huddle together in groups, shuffling around so each gets a turn in the centre, where it's warmest. Thousands of scientists travel here each year to conduct research in various fields, including climate change – the biggest threat to the sea ice on which emperor penguins rely to breed and raise their young.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261201_EmperorAntarctica%22&FORM=HPQUIZ",
+  "hash": "0c8fc2bc73e637e71c94b5d8b96e9fbf",
+  "imageResolutions": [
+    {
+      "resolution": "Standard",
+      "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ROW7975409903_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ROW7975409903_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ROW7975409903_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD4K",
+      "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ROW7975409903_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ROW7975409903_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261201",
+    "fullStartDateTime": "202612010800",
+    "endDate": "20261202"
+  },
+  "createdAt": "202612011652",
+  "originalUrlBase": "/th?id=OHR.EmperorAntarctica_ROW7975409903"
+}

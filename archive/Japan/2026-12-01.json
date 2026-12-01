@@ -1,0 +1,48 @@
+{
+  "date": "2026 年 12月 月 2 日",
+  "country": "Japan",
+  "marketCode": "ja-JP",
+  "title": "朝日に染まるバレッタ",
+  "bsTitle": "朝日に染まるバレッタ",
+  "caption": "朝日に照らされるバレッタ、マルタ",
+  "copyright": "歴史ある街バレッタ、マルタ (© RudyBalasko/Getty Images)",
+  "copyrightOnly": "© RudyBalasko/Getty Images",
+  "copyrightLink": "/search?q=%e3%83%90%e3%83%ac%e3%83%83%e3%82%bf+%e3%83%9e%e3%83%ab%e3%82%bf&form=hpcapt&filters=HpDate%3a%2220261201_1500%22",
+  "description": "地中海に浮かぶマルタの首都バレッタは、高い城壁に囲まれた歴史ある街です。1566年、オスマン帝国の侵攻に備え、聖ヨハネ騎士団によって築かれました。地元で採れる石灰岩で造られた建物は、太陽の光を浴びると蜂蜜色に輝きます。街全体が世界遺産に登録されており、写真でひときわ目を引く大きなドームは、カルメル山の聖母教会のものです。",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261201_ValettaSunrise%22&FORM=HPQUIZ",
+  "hash": "1bd9299bd114b93be3a5103eaa802289",
+  "imageResolutions": [
+    {
+      "resolution": "Standard",
+      "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD4K",
+      "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261201",
+    "fullStartDateTime": "202612011500",
+    "endDate": "20261202"
+  },
+  "createdAt": "202612011652",
+  "originalUrlBase": "/th?id=OHR.ValettaSunrise_JA-JP6687467601"
+}
