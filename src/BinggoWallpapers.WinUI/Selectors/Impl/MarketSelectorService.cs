@@ -20,7 +20,7 @@ public class MarketSelectorService(
     public async Task InitializeAsync()
     {
         var markets = await managementService.GetSupportedMarketCodesAsync();
-        SupportedMarkets = [.. markets];
+        SupportedMarkets = new List<MarketInfoDto>(markets);
         Market = await ReadFromSettingsAsync(SupportedMarkets[0]);
     }
 
