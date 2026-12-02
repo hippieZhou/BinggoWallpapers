@@ -1,0 +1,48 @@
+{
+  "date": "Dec 2, 2026",
+  "country": "Australia",
+  "marketCode": "en-AU",
+  "title": "Info",
+  "bsTitle": "Info",
+  "caption": "Lagoons and limestone cliffs, Coron, Palawan, Philippines",
+  "copyright": "Lagoons and limestone cliffs, Coron, Palawan, Philippines (© R.M. Nunes/Getty Images)",
+  "copyrightOnly": "© R.M. Nunes/Getty Images",
+  "copyrightLink": "/search?q=Coron%2c+Palawan&form=hpcapt&filters=HpDate%3a%2220261202_0800%22",
+  "description": "Dramatic limestone cliffs rise above the turquoise lagoons around Coron Island, creating one of the Philippines’ most distinctive landscapes. Hidden among the rock formations are calm stretches of water, surrounded by lush tropical vegetation. The area is part of the Calamian Islands, where towering limestone karst formations meet the warm waters of the Philippine archipelago. Visitors can explore secluded lagoons by boat or kayak, swim in sheltered waters and discover quiet coves tucked between the cliffs.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261202_LimestonePhilippines%22&FORM=HPQUIZ",
+  "hash": "cbc7ffd5ad3ec6f43a9fc0d296b57399",
+  "imageResolutions": [
+    {
+      "resolution": "Standard",
+      "url": "https://www.bing.com/th?id=OHR.LimestonePhilippines_ROW9042129941_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LimestonePhilippines_ROW9042129941_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LimestonePhilippines_ROW9042129941_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD4K",
+      "url": "https://www.bing.com/th?id=OHR.LimestonePhilippines_ROW9042129941_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.LimestonePhilippines_ROW9042129941_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261202",
+    "fullStartDateTime": "202612020800",
+    "endDate": "20261203"
+  },
+  "createdAt": "202612022214",
+  "originalUrlBase": "/th?id=OHR.LimestonePhilippines_ROW9042129941"
+}
