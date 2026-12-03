@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sept 2, 2026",
+  "country": "UnitedKingdom",
+  "marketCode": "en-GB",
+  "title": "Painted along the shore",
+  "bsTitle": "Painted along the shore",
+  "caption": "Beach huts, Southwold, Suffolk Heritage Coast, England",
+  "copyright": "Traditional beach huts, Southwold, Suffolk Heritage Coast, England (© stevendocwra/Getty Images)",
+  "copyrightOnly": "© stevendocwra/Getty Images",
+  "copyrightLink": "/search?q=Southwold+Suffolk&form=hpcapt&filters=HpDate%3a%2220260901_2300%22",
+  "description": "Along England's east coast, the Suffolk Heritage Coast blends windswept heaths, marshes, shingle beaches and expansive North Sea views. One of its best-known towns is Southwold, where water and history are inseparable. Almost encircled by the sea, the River Blyth and surrounding wetlands, the town occupies a slender peninsula shaped by centuries of fishing, trade and life at the edge of the water.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260901_SuffolkHuts%22&FORM=HPQUIZ",
+  "hash": "df0a7b9554d8c3285cddeeeff6866057",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SuffolkHuts_EN-GB2261622731_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SuffolkHuts_EN-GB2261622731_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SuffolkHuts_EN-GB2261622731_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SuffolkHuts_EN-GB2261622731_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260901",
+    "fullStartDateTime": "202609012300",
+    "endDate": "20260902"
+  },
+  "createdAt": "202609020517",
+  "originalUrlBase": "/th?id=OHR.SuffolkHuts_EN-GB2261622731"
+}

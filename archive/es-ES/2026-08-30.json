@@ -1,0 +1,43 @@
+﻿{
+  "date": "31 de ago de 2026",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "Un diseño hipnótico",
+  "bsTitle": "Un diseño hipnótico",
+  "caption": "Plaza Registan, Samarcanda, Uzbekistán",
+  "copyright": "Cúpula en el interior de la mezquita de la madrasa Tilla-Kari, Plaza Registan, Samarcanda, Uzbekistán (© Piero M. Bianchi/Getty Images)",
+  "copyrightOnly": "© Piero M. Bianchi/Getty Images",
+  "copyrightLink": "/search?q=Plaza+Registan+Samarcanda&form=hpcapt&filters=HpDate%3a%2220260830_2200%22",
+  "description": "La plaza del Registán es el corazón histórico de Samarcanda, una de las ciudades habitadas de forma continua más antiguas de Asia Central, con más de 2.500 años de historia. Tres madrasas monumentales —la de Ulugbek, la Sher-Dor y la Tilla-Kari— enmarcan el espacio con una precisión casi simétrica, aunque fueron construidas en épocas distintas entre los siglos XV y XVII.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260830_SamarkandCeiling%22&FORM=HPQUIZ",
+  "hash": "8514c1016246927e1732873a2f96d68c",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SamarkandCeiling_ES-ES9960905844_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SamarkandCeiling_ES-ES9960905844_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SamarkandCeiling_ES-ES9960905844_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SamarkandCeiling_ES-ES9960905844_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260830",
+    "fullStartDateTime": "202608302200",
+    "endDate": "20260831"
+  },
+  "createdAt": "202608310627",
+  "originalUrlBase": "/th?id=OHR.SamarkandCeiling_ES-ES9960905844"
+}

@@ -4,7 +4,6 @@ using BinggoWallpapers.Core.DTOs;
 using BinggoWallpapers.Core.Services;
 using BinggoWallpapers.WinUI.Messages;
 using BinggoWallpapers.WinUI.Models;
-using BinggoWallpapers.WinUI.Notifications;
 using BinggoWallpapers.WinUI.Selectors;
 using BinggoWallpapers.WinUI.Services;
 using CommunityToolkit.Mvvm.ComponentModel;
@@ -21,9 +20,11 @@ public partial class HomeViewModel : ObservableRecipient, INavigationAware, IRec
 {
     private readonly IMarketSelectorService _marketSelectorService;
     private readonly IManagementService _managementService;
-    private readonly IInAppNotificationService _inAppNotificationService;
+    private readonly INavigationService _navigationService;
+    private readonly IUIDispatcher _uiDispatcher;
     private readonly IMemoryCache _memoryCache;
     private readonly ILogger<HomeViewModel> _logger;
+    private MarketInfoDto _loadedMarket;
 
     [ObservableProperty]
     public partial IncrementalLoadingCollection<WallpaperInfoSource, WallpaperInfoDto> Wallpapers { get; set; }
@@ -37,16 +38,21 @@ public partial class HomeViewModel : ObservableRecipient, INavigationAware, IRec
     [ObservableProperty]
     public partial WallpaperInfoDto SelectedWallpaper { get; set; }
 
+    public double SavedScrollOffset { get; set; }
+
     public HomeViewModel(
         IMarketSelectorService marketSelectorService,
         IManagementService managementService,
-        IInAppNotificationService inAppNotificationService,
+        INavigationService navigationService,
+        IUIDispatcher uiDispatcher,
         IMemoryCache memoryCache,
-        ILogger<HomeViewModel> logger)
+        IMessenger messenger,
+        ILogger<HomeViewModel> logger) : base(messenger)
     {
         _marketSelectorService = marketSelectorService;
         _managementService = managementService;
-        _inAppNotificationService = inAppNotificationService;
+        _navigationService = navigationService;
+        _uiDispatcher = uiDispatcher;
         _memoryCache = memoryCache;
         _logger = logger;
 
@@ -65,28 +71,55 @@ public partial class HomeViewModel : ObservableRecipient, INavigationAware, IRec
     private async Task OnLoaded(CancellationToken cancellationToken = default)
     {
         var market = _marketSelectorService.Market;
+        if (market is null)
+        {
+            return;
+        }
+
+        // Skip redundant reload when returning to the cached HomePage with the same market
+        if (_loadedMarket == market && Today is not null && Wallpapers is not null)
+        {
+            return;
+        }
+
+        _loadedMarket = market;
         Today = await _managementService.GetLatestAsync(market, cancellationToken);
         Wallpapers = _memoryCache.GetOrCreate(market, entry =>
         {
             return new IncrementalLoadingCollection<WallpaperInfoSource, WallpaperInfoDto>(
                 source: new WallpaperInfoSource(_marketSelectorService, _managementService),
-                itemsPerPage: 10,
-                onStartLoading: () => IsLoading = true,
-                onEndLoading: () => IsLoading = false,
+                itemsPerPage: 20,
+                onStartLoading: () => _ = _uiDispatcher.EnqueueAsync(() => IsLoading = true),
+                onEndLoading: () => _ = _uiDispatcher.EnqueueAsync(() => IsLoading = false),
                 onError: ex =>
                 {
                     _logger.LogError(ex, $"加载壁纸失败: {ex.Message}");
-
-                    IsLoading = false;
-
-                    _inAppNotificationService.ShowError(
-                      message: $"加载壁纸失败: {ex.Message}",
-                      title: "加载失败",
-                      details: ex.ToString(),
-                      showRetryButton: true,
-                      retryAction: () => LoadedCommand.Execute(null));
+                    _ = _uiDispatcher.EnqueueAsync(() => IsLoading = false);
                 });
         });
+
+        // ItemsView 不会自动触发 ISupportIncrementalLoading，首次加载时主动拉取第一页
+        if (Wallpapers is { Count: 0, HasMoreItems: true })
+        {
+            await Wallpapers.LoadMoreItemsAsync(20);
+        }
+    }
+
+    public async Task LoadMoreAsync()
+    {
+        if (IsLoading || Wallpapers is not { HasMoreItems: true })
+        {
+            return;
+        }
+
+        try
+        {
+            await Wallpapers.LoadMoreItemsAsync(20);
+        }
+        catch (Exception ex)
+        {
+            _logger.LogError(ex, "加载更多壁纸失败: {Message}", ex.Message);
+        }
     }
 
     [RelayCommand]
@@ -95,8 +128,7 @@ public partial class HomeViewModel : ObservableRecipient, INavigationAware, IRec
         SelectedWallpaper = wallpaper;
 
         // 导航到详情页
-        var navigationService = App.GetService<INavigationService>();
-        navigationService.NavigateTo<DetailViewModel>(wallpaper);
+        _navigationService.NavigateTo<DetailViewModel>(wallpaper);
     }
 
     [RelayCommand(FlowExceptionsToTaskScheduler = true, AllowConcurrentExecutions = false)]
@@ -115,11 +147,13 @@ public partial class HomeViewModel : ObservableRecipient, INavigationAware, IRec
                     memoryCache.Clear();
                 }
             }, cancellationToken);
-            _inAppNotificationService.ShowSuccess("所有壁纸信息收集完成！");
+
+            _loadedMarket = null;
+            await OnLoaded(cancellationToken);
         }
         catch (Exception ex)
         {
-            _inAppNotificationService.ShowError(ex.Message);
+            _logger.LogError(ex, ex.Message);
         }
         finally
         {
@@ -130,6 +164,7 @@ public partial class HomeViewModel : ObservableRecipient, INavigationAware, IRec
 
     public void Receive(RefreshWallpapersCompletedMessage message)
     {
+        _loadedMarket = null;
         LoadedCommand.Execute(CancellationToken.None);
     }
 }

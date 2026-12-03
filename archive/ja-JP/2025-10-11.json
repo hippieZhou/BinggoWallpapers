@@ -1,0 +1,43 @@
+﻿{
+  "date": "2025年10月12日",
+  "country": "Japan",
+  "marketCode": "ja-JP",
+  "title": "湖に映る紅葉の風景",
+  "bsTitle": "湖に映る紅葉の風景",
+  "caption": "湖に映る紅葉の風景",
+  "copyright": "サラナック・レイク村, 米国 ニューヨーク州 (© DenisTangneyJr/Getty Images)",
+  "copyrightOnly": "© DenisTangneyJr/Getty Images",
+  "copyrightLink": "/search?q=%e3%82%b5%e3%83%a9%e3%83%8a%e3%83%83%e3%82%af%e3%83%bb%e3%83%ac%e3%82%a4%e3%82%af%e6%9d%91&form=hpcapt&filters=HpDate%3a%2220251011_1500%22",
+  "description": "今日の画像は、米国ニューヨーク州にある小さな村、サラナック・レイク。直訳で「サラナック湖」という名前ですが、村が接しているのは「フラワー湖」という湖です。19 世紀後半に、エドワード・リビングストン・トルドー医師が、世界初の結核療養所（サナトリウム）を作った地として知られており、かつては結核治療の中心地とされていました…",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251011_SaranacLake%22&FORM=HPQUIZ",
+  "hash": "529bcbbc3970b113e38da1cd5365eb76",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SaranacLake_JA-JP8002477019_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SaranacLake_JA-JP8002477019_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SaranacLake_JA-JP8002477019_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SaranacLake_JA-JP8002477019_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251011",
+    "endDate": "20251012",
+    "fullStartDateTime": "202510111500"
+  },
+  "createdAt": "202510150000",
+  "originalUrlBase": "/th?id=OHR.SaranacLake_JA-JP8002477019"
+}

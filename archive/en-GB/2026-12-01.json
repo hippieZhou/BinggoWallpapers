@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 1, 2026",
+  "country": "UnitedKingdom",
+  "marketCode": "en-GB",
+  "title": "Home of the emperors",
+  "bsTitle": "Home of the emperors",
+  "caption": "Antarctica Day",
+  "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
+  "copyrightOnly": "© Stefan Christmann/Nature Picture Library",
+  "copyrightLink": "/search?q=Antarctica+Day&form=hpcapt&filters=HpDate%3a%2220261201_0000%22",
+  "description": "Who better to wish us a happy Antarctica Day than this waddle of emperor penguins, one of the frozen continent's most iconic species. While humans here are restricted to scientific research stations and expeditions, emperor penguins have learnt to adapt to Antarctica's inhospitable climate. Their dense feathers and fat reserves help to keep them warm. And this sociable bunch know how to share – they huddle together in groups, shuffling around so each gets a turn in the centre, where it's warmest.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261201_EmperorAntarctica%22&FORM=HPQUIZ",
+  "hash": "677f179b1a377a7e493bf22c63017c0d",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-GB9528770369_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-GB9528770369_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-GB9528770369_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-GB9528770369_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-GB9528770369_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261201",
+    "fullStartDateTime": "202612010000",
+    "endDate": "20261202"
+  },
+  "createdAt": "202612011652",
+  "originalUrlBase": "/th?id=OHR.EmperorAntarctica_EN-GB9528770369"
+}

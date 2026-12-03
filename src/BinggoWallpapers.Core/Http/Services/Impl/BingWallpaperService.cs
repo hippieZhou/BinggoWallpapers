@@ -40,12 +40,12 @@ public sealed class BingWallpaperService(
             logger.LogInformation("  - JSON格式: {Format}", config.PrettyJsonFormat ? "美化" : "压缩");
             logger.LogInformation("================================");
 
-            var result = config.CollectAllCountries
+            var result = (config.CollectAllCountries
                 ? await CollectForAllCountriesAsync(config, cancellationToken)
-                : await CollectForCountryAsync(config.MarketCode, config.CollectDays, config, cancellationToken);
+                : await CollectForCountryAsync(config.MarketCode, config.CollectDays, config, cancellationToken)).ToList();
             stopwatch.Stop();
 
-            logger.LogInformation("所有壁纸信息收集完成！总计: {Total},  耗时: {Duration}ms", result, stopwatch.ElapsedMilliseconds);
+            logger.LogInformation("所有壁纸信息收集完成！总计: {Total}, 耗时: {Duration}ms", result.Count, stopwatch.ElapsedMilliseconds);
 
             return result;
         }
@@ -99,12 +99,9 @@ public sealed class BingWallpaperService(
 
             var results = await Task.WhenAll(tasks);
 
-            // 合并所有结果
-            var totalCollected = results.Length;
-
             var allWallpapers = results.SelectMany(r => r).ToList();
 
-            logger.LogInformation("✅ 所有国家的壁纸信息收集完成 - 总计: {Total}", totalCollected);
+            logger.LogInformation("✅ 所有国家的壁纸信息收集完成 - 国家数: {CountryCount}, 壁纸总计: {Total}", results.Length, allWallpapers.Count);
 
             return allWallpapers;
         }

@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 08, 2025",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "Libri, Luce e Libertà",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "library@orchard, Singapore (© Darwin Fan/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Giornata+internazionale+dell%E2%80%99+alfabetizzazione&form=hpcapt",
+  "description": "library@orchard, Singapore",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250907_OrchardLibrary%22&FORM=HPQUIZ",
+  "hash": "3a239c76dc1cc2c968d07001ab21208c",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.OrchardLibrary_IT-IT9071511638_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.OrchardLibrary_IT-IT9071511638_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.OrchardLibrary_IT-IT9071511638_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.OrchardLibrary_IT-IT9071511638_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250907",
+    "endDate": "20250908",
+    "fullStartDateTime": "202509072200"
+  },
+  "createdAt": "202509080000",
+  "originalUrlBase": "/th?id=OHR.OrchardLibrary_IT-IT9071511638"
+}

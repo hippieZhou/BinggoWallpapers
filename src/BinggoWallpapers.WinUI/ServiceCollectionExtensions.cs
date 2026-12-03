@@ -1,16 +1,13 @@
 using System.Runtime.InteropServices;
 using BinggoWallpapers.WinUI.Activation;
 using BinggoWallpapers.WinUI.Models;
-using BinggoWallpapers.WinUI.Notifications;
-using BinggoWallpapers.WinUI.Notifications.Impl;
 using BinggoWallpapers.WinUI.Options;
 using BinggoWallpapers.WinUI.Selectors;
 using BinggoWallpapers.WinUI.Selectors.Impl;
 using BinggoWallpapers.WinUI.Services;
 using BinggoWallpapers.WinUI.Services.Impl;
 using BinggoWallpapers.WinUI.ViewModels;
-using BinggoWallpapers.WinUI.Views;
-using BinggoWallpapers.WinUI.Views.TrayIcon;
+using BinggoWallpapers.WinUI.Views.Pages;
 using CommunityToolkit.Mvvm.Messaging;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -144,16 +141,17 @@ public static class ServiceCollectionExtensions
 
     public static IServiceCollection AddMvvm(this IServiceCollection services)
     {
-        services.AddTransient<SettingsViewModel>();
-        services.AddTransient<SettingsPage>();
-        services.AddTransient<HomeViewModel>();
-        services.AddTransient<HomePage>();
-        services.AddTransient<DetailViewModel>();
-        services.AddTransient<DetailPage>();
-        services.AddTransient<ShellViewModel>();
+        // Singleton ViewModels preserving cross-navigation state
+        services.AddSingleton<ShellViewModel>();
+        services.AddSingleton<HomeViewModel>();
+        services.AddSingleton<DownloadsViewModel>();
 
-        services.AddSingleton<DefaultTrayIconFlyout>();
-        services.AddSingleton<DefaultTrayIconFlyoutViewModel>();
+        // Transient ViewModels & Pages (fresh instance per navigation / dialog)
+        services.AddTransient<DetailViewModel>();
+        services.AddTransient<SettingsViewModel>();
+        services.AddTransient<ArchiveSyncViewModel>();
+        services.AddTransient<HomePage>();
+        services.AddTransient<DetailPage>();
         return services;
     }
 
@@ -174,9 +172,10 @@ public static class ServiceCollectionExtensions
         services.AddSingleton<IActivationService, ActivationService>();
         services.AddSingleton<IPageService, PageService>();
         services.AddSingleton<INavigationService, NavigationService>();
-        services.AddSingleton<INavigationViewService, NavigationViewService>();
         services.AddSingleton<IImageRenderService, ImageRenderService>();
         services.AddSingleton<IImageExportService, ImageExportService>();
+        services.AddSingleton<IImageCacheService, ImageCacheService>();
+        services.AddHttpClient("ImageCache");
         services.AddSingleton<ITrayIconSelectorService, TrayIconSelectorService>();
 
         // Dispatcher Queue
@@ -184,15 +183,12 @@ public static class ServiceCollectionExtensions
         services.AddSingleton<IUIDispatcher, UIDispatcher>();
 
         // Notification
-        services.AddActivatedSingleton<IAppNotificationService, AppNotificationService>();
-        services.AddActivatedSingleton<IInAppNotificationService, InAppNotificationService>();
         services.AddSingleton<IMessenger, WeakReferenceMessenger>();
 
         // Default Activation Handler
         services.AddTransient<ActivationHandler<LaunchActivatedEventArgs>, DefaultActivationHandler>();
 
         // Other Activation Handlers
-        services.AddTransient<IActivationHandler, AppNotificationActivationHandler>();
 
         return services;
     }

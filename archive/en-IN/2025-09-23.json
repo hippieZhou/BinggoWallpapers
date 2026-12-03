@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 24, 2025",
+  "country": "India",
+  "marketCode": "en-IN",
+  "title": "The lonely giant",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Devils Tower National Monument, Wyoming, United States (© Laura Hedien/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Devils+Tower+National+Monument&form=hpcapt&filters=HpDate%3a%2220250923_1830%22",
+  "description": "Devils Tower National Monument, Wyoming, United States",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250923_BearLodge%22&FORM=HPQUIZ",
+  "hash": "b1ee705d50977fedb98dfa66c028707c",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BearLodge_EN-IN2528556725_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BearLodge_EN-IN2528556725_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BearLodge_EN-IN2528556725_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BearLodge_EN-IN2528556725_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250923",
+    "endDate": "20250924",
+    "fullStartDateTime": "202509231830"
+  },
+  "createdAt": "202509240000",
+  "originalUrlBase": "/th?id=OHR.BearLodge_EN-IN2528556725"
+}

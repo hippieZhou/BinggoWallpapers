@@ -1,0 +1,43 @@
+﻿{
+  "date": "",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "Beleza, ciência e responsabilidade",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Arco natural esculpido em um iceberg, Antártida (© Gabrielle/Adobe Stock)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Dia+da+Ant%c3%a1rtica&form=hpcapt&mkt=pt-br",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251201_AntarcticArch%22&FORM=HPQUIZ",
+  "hash": "2ce33c9639cc63b6091b3033b2a90608",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.AntarcticArch_PT-BR0722727107_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.AntarcticArch_PT-BR0722727107_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.AntarcticArch_PT-BR0722727107_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.AntarcticArch_PT-BR0722727107_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251201",
+    "fullStartDateTime": "202512010300",
+    "endDate": "20251202"
+  },
+  "createdAt": "202512010303",
+  "originalUrlBase": "/th?id=OHR.AntarcticArch_PT-BR0722727107"
+}

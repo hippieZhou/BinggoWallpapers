@@ -1,0 +1,43 @@
+﻿{
+  "date": "",
+  "country": "SouthKorea",
+  "marketCode": "ko-KR",
+  "title": "Kelp",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "A kelp forest off Anacapa Island, Channel Islands National Park, California, USA (© Ian Shive/Tandem Stills + Motion)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Channel+Islands+National+Park&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260728_ChannelKelp%22&FORM=HPQUIZ",
+  "hash": "c81f36fb34c0505c4fbf71c8a135cb60",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.ChannelKelp_ROW4859123626_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.ChannelKelp_ROW4859123626_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.ChannelKelp_ROW4859123626_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.ChannelKelp_ROW4859123626_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260728",
+    "fullStartDateTime": "202607280700",
+    "endDate": "20260729"
+  },
+  "createdAt": "202607290358",
+  "originalUrlBase": "/th?id=OHR.ChannelKelp_ROW4859123626"
+}

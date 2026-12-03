@@ -1,0 +1,43 @@
+﻿{
+  "date": "Aug 30, 2025",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Glisse silencieuse en eaux cristallines",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Requin-baleine au large de l’atoll Alifu Dhaalu, Maldives (© Bachir Moukarzel/Amazing Aerial Agency)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Requin-baleine&form=hpcapt&filters=HpDate%3a%2220250829_2200%22",
+  "description": "Requin-baleine au large de l’atoll Alifu Dhaalu, Maldives",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250829_MaldivesWhaleShark%22&FORM=HPQUIZ",
+  "hash": "40ade311c97964c280df4a95c29509e4",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.MaldivesWhaleShark_FR-FR6621180531_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.MaldivesWhaleShark_FR-FR6621180531_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.MaldivesWhaleShark_FR-FR6621180531_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.MaldivesWhaleShark_FR-FR6621180531_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250829",
+    "endDate": "20250830",
+    "fullStartDateTime": "202508292200"
+  },
+  "createdAt": "202508300000",
+  "originalUrlBase": "/th?id=OHR.MaldivesWhaleShark_FR-FR6621180531"
+}

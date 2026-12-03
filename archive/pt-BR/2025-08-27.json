@@ -1,0 +1,43 @@
+﻿{
+  "date": "28 Aug 2025",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "Arte em estado líquido",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Lago Sørvágsvatn, ilha de Vágar, Ilhas Faroe, Dinamarca (© Anton Petrus/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=o+que+%C3%A9+um+lago&form=hpcapt&mkt=pt-br",
+  "description": "Lago Sørvágsvatn, ilha de Vágar, Ilhas Faroe, Dinamarca",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250827_FaroeLake%22&FORM=HPQUIZ",
+  "hash": "3f67bdb203a0a88636d1ee5f6f741dcd",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.FaroeLake_PT-BR9196671345_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.FaroeLake_PT-BR9196671345_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.FaroeLake_PT-BR9196671345_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.FaroeLake_PT-BR9196671345_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250827",
+    "endDate": "20250828",
+    "fullStartDateTime": "202508270300"
+  },
+  "createdAt": "202508280000",
+  "originalUrlBase": "/th?id=OHR.FaroeLake_PT-BR9196671345"
+}

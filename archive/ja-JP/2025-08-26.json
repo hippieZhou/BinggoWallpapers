@@ -1,0 +1,43 @@
+﻿{
+  "date": "Aug 27, 2025",
+  "country": "Japan",
+  "marketCode": "ja-JP",
+  "title": "今日は世界湖沼の日",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "ソールヴァグスヴァトン湖, デンマーク (© Anton Petrus/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=%E3%82%BD%E3%83%BC%E3%83%AB%E3%83%B4%E3%82%A1%E3%82%B0%E3%82%B9%E3%83%B4%E3%82%A1%E3%83%88%E3%83%B3%E6%B9%96&form=hpcapt&filters=HpDate%3a%2220250826_1500%22",
+  "description": "ソールヴァグスヴァトン湖, デンマーク",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250826_FaroeLake%22&FORM=HPQUIZ",
+  "hash": "09b70003799ebbd456070dfde0312d82",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.FaroeLake_JA-JP5563873968_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.FaroeLake_JA-JP5563873968_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.FaroeLake_JA-JP5563873968_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.FaroeLake_JA-JP5563873968_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250826",
+    "endDate": "20250827",
+    "fullStartDateTime": "202508261500"
+  },
+  "createdAt": "202508280000",
+  "originalUrlBase": "/th?id=OHR.FaroeLake_JA-JP5563873968"
+}

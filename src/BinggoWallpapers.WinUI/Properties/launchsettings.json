@@ -1,7 +1,8 @@
 {
   "profiles": {
     "BinggoWallpapers.WinUI (Package)": {
-      "commandName": "MsixPackage"
+      "commandName": "MsixPackage",
+      "nativeDebugging": false
     },
     "BinggoWallpapers.WinUI (Unpackaged)": {
       "commandName": "Project"

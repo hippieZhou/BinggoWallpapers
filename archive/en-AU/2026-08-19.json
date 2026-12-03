@@ -1,0 +1,43 @@
+﻿{
+  "date": "Aug 19, 2026",
+  "country": "Australia",
+  "marketCode": "en-AU",
+  "title": "Info",
+  "bsTitle": "Info",
+  "caption": "Joshua Tree National Park, California, United States",
+  "copyright": "Joshua Tree National Park, California, United States (© JJ Landscapes/Getty Images)",
+  "copyrightOnly": "© JJ Landscapes/Getty Images",
+  "copyrightLink": "/search?q=Joshua+Tree+National+Park&form=hpcapt&filters=HpDate%3a%2220260819_0700%22",
+  "description": "Where two great deserts meet, Joshua Tree National Park reveals a stark, mesmerising landscape shaped by wind, time and extremes. In Southern California, the higher Mojave Desert merges with the hotter, lower Colorado Desert, creating a unique blend of ecosystems and remarkable biodiversity.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260819_SandPath%22&FORM=HPQUIZ",
+  "hash": "ec24acde095b3eec85c44d0d198bb7c1",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SandPath_ROW8239489384_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SandPath_ROW8239489384_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SandPath_ROW8239489384_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SandPath_ROW8239489384_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260819",
+    "fullStartDateTime": "202608190700",
+    "endDate": "20260820"
+  },
+  "createdAt": "202608200212",
+  "originalUrlBase": "/th?id=OHR.SandPath_ROW8239489384"
+}

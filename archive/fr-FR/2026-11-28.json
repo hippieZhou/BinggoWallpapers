@@ -1,0 +1,48 @@
+﻿{
+  "date": "29 nov. 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Effleurant la mer",
+  "bsTitle": "Effleurant la mer",
+  "caption": "Pont de Sommarøy au crépuscule, Norvège",
+  "copyright": "Pont de Sommarøy vue du ciel, Tromso, Norvège (© Roberto Moiola/Sysaworld/Getty Images)",
+  "copyrightOnly": "© Roberto Moiola/Sysaworld/Getty Images",
+  "copyrightLink": "/search?q=Sommar%c3%b8y+Norv%c3%a8ge&form=hpcapt&filters=HpDate%3a%2220261128_2300%22",
+  "description": "Éclairé par des lampadaires, le pont de Sommarøy enjambe ce bras étroit de la mer de Norvège et est la seule voie d’accès à la petite île de pêcheurs du même nom. Avec ses plages de sable blanc et ses eaux turquoise, on se croirait sous les tropiques. Mais Sommarøy se trouve au nord du cercle polaire arctique. Des eaux glacées l’entourent.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261128_SommaroyBridge%22&FORM=HPQUIZ",
+  "hash": "71175ffa330f16cdebfcbebe39be15f8",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_FR-FR5240113681_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_FR-FR5240113681_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_FR-FR5240113681_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_FR-FR5240113681_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_FR-FR5240113681_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261128",
+    "fullStartDateTime": "202611282300",
+    "endDate": "20261129"
+  },
+  "createdAt": "202611290809",
+  "originalUrlBase": "/th?id=OHR.SommaroyBridge_FR-FR5240113681"
+}

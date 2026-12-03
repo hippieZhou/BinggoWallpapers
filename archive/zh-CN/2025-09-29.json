@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 30, 2025",
+  "country": "China",
+  "marketCode": "zh-CN",
+  "title": "坚持重要的事情",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "桉树上的考拉, 大奥特维国家公园, 澳大利亚 (© Jamie Lamb - elusive-images.co.uk/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=%e8%80%83%e6%8b%89&form=hpcapt&mkt=zh-cn",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250929_EucalyptusKoala%22&FORM=HPQUIZ",
+  "hash": "5dd434ee7e3ad6bbc55c800e42901c6a",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.EucalyptusKoala_ZH-CN6942451940_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.EucalyptusKoala_ZH-CN6942451940_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.EucalyptusKoala_ZH-CN6942451940_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.EucalyptusKoala_ZH-CN6942451940_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250929",
+    "endDate": "20250930",
+    "fullStartDateTime": "202509291600"
+  },
+  "createdAt": "202509300000",
+  "originalUrlBase": "/th?id=OHR.EucalyptusKoala_ZH-CN6942451940"
+}

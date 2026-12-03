@@ -1,0 +1,43 @@
+﻿{
+  "date": "",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "Un isolotto particolare",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Parco Whytecliff, West Vancouver, Canada (© Aolin Chen/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Parco+Whytecliff+Vancouver+Canada&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260818_WhyteCliffP%22&FORM=HPQUIZ",
+  "hash": "c979172550602c37dc5e8859773b1fc9",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.WhyteCliffP_IT-IT4080399787_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.WhyteCliffP_IT-IT4080399787_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.WhyteCliffP_IT-IT4080399787_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.WhyteCliffP_IT-IT4080399787_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260818",
+    "fullStartDateTime": "202608182200",
+    "endDate": "20260819"
+  },
+  "createdAt": "202608190213",
+  "originalUrlBase": "/th?id=OHR.WhyteCliffP_IT-IT4080399787"
+}

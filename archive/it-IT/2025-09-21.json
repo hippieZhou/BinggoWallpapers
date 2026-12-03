@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 22, 2025",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "Equilibrio tra due mondi",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Pini tremuli in autunno, Fishlake National Forest, Utah, USA (© Danita Delimont/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Equinozio&form=hpcapt",
+  "description": "Pini tremuli in autunno, Fishlake National Forest, Utah, USA",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250921_AspenEquinox%22&FORM=HPQUIZ",
+  "hash": "b63e1e7a854a262935a70a767332bc2f",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.AspenEquinox_IT-IT3698686278_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.AspenEquinox_IT-IT3698686278_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.AspenEquinox_IT-IT3698686278_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.AspenEquinox_IT-IT3698686278_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250921",
+    "endDate": "20250922",
+    "fullStartDateTime": "202509212200"
+  },
+  "createdAt": "202509220000",
+  "originalUrlBase": "/th?id=OHR.AspenEquinox_IT-IT3698686278"
+}

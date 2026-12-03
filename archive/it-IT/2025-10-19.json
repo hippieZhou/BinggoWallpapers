@@ -1,0 +1,43 @@
+﻿{
+  "date": "",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "Dove respira la Montagna",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Monte Sirente, L’Aquila, Appennino abruzzese, Abruzzo (© ValerioMei/iStock/Getty Images Plus)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Monte+Sirente&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251019_MonteVelino%22&FORM=HPQUIZ",
+  "hash": "e0d03acfddbf8e70a7595294812a37fc",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.MonteVelino_IT-IT3560922998_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.MonteVelino_IT-IT3560922998_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.MonteVelino_IT-IT3560922998_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.MonteVelino_IT-IT3560922998_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251019",
+    "fullStartDateTime": "202510192200",
+    "endDate": "20251020"
+  },
+  "createdAt": "202510241332",
+  "originalUrlBase": "/th?id=OHR.MonteVelino_IT-IT3560922998"
+}

@@ -1,0 +1,43 @@
+﻿{
+  "date": "12 Oct 2025 г.",
+  "country": "Russia",
+  "marketCode": "ru-RU",
+  "title": "Info",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Wood duck hen, United States (© ps50ace/iStock/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Wood+duck+hen&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251011_WoodDuckHen%22&FORM=HPQUIZ",
+  "hash": "a41d35ed746c13780e95ceb0583e2120",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.WoodDuckHen_ROW9793950559_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.WoodDuckHen_ROW9793950559_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.WoodDuckHen_ROW9793950559_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.WoodDuckHen_ROW9793950559_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251011",
+    "endDate": "20251012",
+    "fullStartDateTime": "202510110700"
+  },
+  "createdAt": "202510150000",
+  "originalUrlBase": "/th?id=OHR.WoodDuckHen_ROW9793950559"
+}

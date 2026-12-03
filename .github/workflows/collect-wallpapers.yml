@@ -6,26 +6,26 @@ on:
     - cron: "0 1 * * *"
   workflow_dispatch: # 支持手动触发
     inputs:
-      target_country:
-        description: "目标国家"
+      target_market:
+        description: "目标市场 (MarketCode)"
         required: false
-        default: "China"
+        default: "zh-CN"
         type: choice
         options:
-          - China
-          - UnitedStates
-          - UnitedKingdom
-          - Japan
-          - Germany
-          - France
-          - Spain
-          - Italy
-          - Russia
-          - SouthKorea
-          - Brazil
-          - Australia
-          - Canada
-          - India
+          - zh-CN
+          - en-US
+          - en-GB
+          - ja-JP
+          - de-DE
+          - fr-FR
+          - es-ES
+          - it-IT
+          - ru-RU
+          - ko-KR
+          - pt-BR
+          - en-AU
+          - en-CA
+          - en-IN
           - All
       collect_days:
         description: "收集天数 (1-8)"
@@ -37,18 +37,27 @@ on:
         default: "FullHD"
         type: choice
         options:
-          - Standard
-          - FullHD
           - HD
-          - UHD4K
+          - FullHD
+          - WUXGA
+          - UHD
+          - Mobile
 
 permissions:
   contents: write
   actions: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
 
 jobs:
   collect-wallpapers:
     runs-on: ubuntu-latest
+    outputs:
+      has_changes: ${{ steps.check_changes.outputs.has_changes }}
 
     steps:
       - name: 检出代码库
@@ -62,82 +71,57 @@ jobs:
         with:
           dotnet-version: "10.0.x"
 
-      - name: 恢复依赖包
-        run: dotnet restore src/BinggoWallpapers.Collector/BinggoWallpapers.Collector.csproj
-
-      - name: 构建项目
-        run: dotnet build src/BinggoWallpapers.Collector/BinggoWallpapers.Collector.csproj --configuration Release --no-restore
-
       - name: 智能配置收集参数
         id: config
         run: |
-          # 获取当前UTC时间
-          CURRENT_UTC_HOUR=$(date -u +%H)
-          CURRENT_UTC_MINUTE=$(date -u +%M)
-          CURRENT_TIME="$CURRENT_UTC_HOUR:$CURRENT_UTC_MINUTE"
-
+          CURRENT_TIME=$(date -u +%H:%M)
           echo "当前UTC时间: $CURRENT_TIME"
 
-          # 根据触发方式确定采集策略
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            # 手动触发时使用用户选择的参数
-            TARGET_COUNTRY="${{ github.event.inputs.target_country || 'China' }}"
+            TARGET_MARKET="${{ github.event.inputs.target_market || 'zh-CN' }}"
             COLLECT_DAYS="${{ github.event.inputs.collect_days || '1' }}"
             RESOLUTION_CODE="${{ github.event.inputs.resolution_code || 'FullHD' }}"
             TRIGGER_TYPE="手动触发"
 
-            # 检查是否选择"All"选项
-            if [ "$TARGET_COUNTRY" = "All" ]; then
+            if [ "$TARGET_MARKET" = "All" ]; then
               COLLECT_ALL="true"
-              echo "🌍 手动触发模式 - 全球统一采集所有国家"
+              echo "🌍 手动触发模式 - 全球统一采集所有市场"
             else
               COLLECT_ALL="false"
-              echo "🎯 手动触发模式 - 采集指定国家: $TARGET_COUNTRY"
+              echo "🎯 手动触发模式 - 采集指定市场: $TARGET_MARKET"
             fi
           else
-            # 定时触发时使用全球统一采集策略
-            TARGET_COUNTRY="All"
+            TARGET_MARKET="All"
             COLLECT_DAYS="1"
             RESOLUTION_CODE="FullHD"
             COLLECT_ALL="true"
             TRIGGER_TYPE="定时触发"
-            echo "🌍 定时触发模式 - 全球统一采集所有国家"
+            echo "🌍 定时触发模式 - 全球统一采集所有市场"
           fi
 
           echo "收集配置:"
           echo "  - 触发方式: $TRIGGER_TYPE"
-          echo "  - 目标国家: $TARGET_COUNTRY"
+          echo "  - 目标市场: $TARGET_MARKET"
           echo "  - 收集天数: $COLLECT_DAYS"
           echo "  - 分辨率: $RESOLUTION_CODE"
-          echo "  - 收集所有国家: $COLLECT_ALL"
+          echo "  - 收集所有市场: $COLLECT_ALL"
 
-          # 设置环境变量（替代jq修改配置文件）
-          echo "COLLECTIONOPTIONS__MARKETCODE=China" >> $GITHUB_ENV  # 在CollectAllCountries=true时会被忽略
-          echo "COLLECTIONOPTIONS__COLLECTDAYS=$COLLECT_DAYS" >> $GITHUB_ENV
-          echo "COLLECTIONOPTIONS__RESOLUTIONCODE=$RESOLUTION_CODE" >> $GITHUB_ENV
-          echo "COLLECTIONOPTIONS__COLLECTALLCOUNTRIES=$COLLECT_ALL" >> $GITHUB_ENV
-          echo "COLLECTIONOPTIONS__MAXCONCURRENTREQUESTS=5" >> $GITHUB_ENV  # 增加并发数以处理所有国家
-          echo "COLLECTIONOPTIONS__PRETTYJSONFORMAT=true" >> $GITHUB_ENV
-
-          # 设置输出变量
-          echo "target_country=$TARGET_COUNTRY" >> $GITHUB_OUTPUT
+          echo "target_market=$TARGET_MARKET" >> $GITHUB_OUTPUT
           echo "collect_days=$COLLECT_DAYS" >> $GITHUB_OUTPUT
           echo "resolution_code=$RESOLUTION_CODE" >> $GITHUB_OUTPUT
+          echo "collect_all=$COLLECT_ALL" >> $GITHUB_OUTPUT
           echo "trigger_type=$TRIGGER_TYPE" >> $GITHUB_OUTPUT
-
-          echo ""
-          echo "环境变量配置:"
-          echo "  - COLLECTIONOPTIONS__MARKETCODE=China (在CollectAllCountries=true时忽略)"
-          echo "  - COLLECTIONOPTIONS__COLLECTDAYS=$COLLECT_DAYS"
-          echo "  - COLLECTIONOPTIONS__RESOLUTIONCODE=$RESOLUTION_CODE"
-          echo "  - COLLECTIONOPTIONS__COLLECTALLCOUNTRIES=$COLLECT_ALL"
-          echo "  - COLLECTIONOPTIONS__MAXCONCURRENTREQUESTS=5"
-          echo "  - COLLECTIONOPTIONS__PRETTYJSONFORMAT=true"
 
       - name: 收集壁纸信息
         run: |
-          echo "🚀 开始收集 ${{ steps.config.outputs.target_country }} 的壁纸信息..."
-          dotnet run --project src/BinggoWallpapers.Collector/BinggoWallpapers.Collector.csproj --configuration Release
+          echo "🚀 开始收集 ${{ steps.config.outputs.target_market }} 的壁纸信息..."
+          dotnet run scripts/collect-wallpapers.cs -- \
+            --country "${{ steps.config.outputs.target_market }}" \
+            --all "${{ steps.config.outputs.collect_all }}" \
+            --days "${{ steps.config.outputs.collect_days }}" \
+            --resolution "${{ steps.config.outputs.resolution_code }}" \
+            --concurrency 5 \
+            --output archive
 
       - name: 配置 Git 用户信息
         run: |
@@ -147,7 +131,7 @@ jobs:
       - name: 检查是否有新的数据
         id: check_changes
         run: |
-          if [ -n "$(git status --porcelain)" ]; then
+          if [ -n "$(git status --porcelain archive/)" ]; then
             echo "has_changes=true" >> $GITHUB_OUTPUT
             echo "发现新的壁纸数据"
           else
@@ -158,24 +142,18 @@ jobs:
       - name: 提交并推送新数据
         if: steps.check_changes.outputs.has_changes == 'true'
         run: |
-          # 添加所有新文件
           git add archive/
 
-          # 获取当前日期
           DATE=$(date +'%Y-%m-%d')
           TIME=$(date +'%H:%M UTC')
-
-          # 统计新增的文件数量
           NEW_FILES=$(git diff --cached --name-only | wc -l)
 
-          # 创建详细的提交信息
-          git commit -m "🌅 自动收集 ${{ steps.config.outputs.target_country }} ${DATE} 的 Bing 壁纸信息" \
+          git commit -m "🌅 自动收集 ${{ steps.config.outputs.target_market }} ${DATE} 的 Bing 壁纸信息" \
                     -m "📊 更新了 ${NEW_FILES} 个文件" \
                     -m "⏰ 收集时间: ${TIME}" \
-                    -m "🌍 目标国家: ${{ steps.config.outputs.target_country }}" \
+                    -m "🌍 目标市场: ${{ steps.config.outputs.target_market }}" \
                     -m "🤖 由 GitHub Actions 自动执行"
 
-          # 推送到仓库
           git push
 
       - name: 生成摘要报告
@@ -185,39 +163,32 @@ jobs:
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "**执行时间:** $(date +'%Y-%m-%d %H:%M UTC')" >> $GITHUB_STEP_SUMMARY
           echo "**触发方式:** ${{ steps.config.outputs.trigger_type }}" >> $GITHUB_STEP_SUMMARY
-          echo "**目标国家:** ${{ steps.config.outputs.target_country }}" >> $GITHUB_STEP_SUMMARY
+          echo "**目标市场:** ${{ steps.config.outputs.target_market }}" >> $GITHUB_STEP_SUMMARY
           echo "**收集天数:** ${{ steps.config.outputs.collect_days }} 天" >> $GITHUB_STEP_SUMMARY
           echo "**分辨率:** ${{ steps.config.outputs.resolution_code }}" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
 
           if [ "${{ steps.check_changes.outputs.has_changes }}" == "true" ]; then
             echo "✅ **状态:** 成功收集到新的壁纸信息" >> $GITHUB_STEP_SUMMARY
-
-            # 统计目标国家的数据文件
             echo "" >> $GITHUB_STEP_SUMMARY
             echo "## 📈 数据统计" >> $GITHUB_STEP_SUMMARY
             echo "" >> $GITHUB_STEP_SUMMARY
-            echo "| 国家/地区 | JSON文件数 |" >> $GITHUB_STEP_SUMMARY
+            echo "| 市场代码 | JSON文件数 |" >> $GITHUB_STEP_SUMMARY
             echo "|----------|-----------|" >> $GITHUB_STEP_SUMMARY
 
-            # 显示目标国家的文件统计
-            TARGET_COUNTRY="${{ steps.config.outputs.target_country }}"
-            if [ "$TARGET_COUNTRY" = "All" ]; then
-              # 显示所有国家的文件统计
-              echo "| 国家/地区 | JSON文件数 |" >> $GITHUB_STEP_SUMMARY
-              echo "|----------|-----------|" >> $GITHUB_STEP_SUMMARY
-              for country_dir in archive/*/; do
-                if [ -d "$country_dir" ]; then
-                  country_name=$(basename "$country_dir")
-                  file_count=$(find "$country_dir" -name "*.json" | wc -l)
-                  echo "| $country_name | $file_count |" >> $GITHUB_STEP_SUMMARY
+            TARGET_MARKET="${{ steps.config.outputs.target_market }}"
+            if [ "$TARGET_MARKET" = "All" ]; then
+              for market_dir in archive/*/; do
+                if [ -d "$market_dir" ]; then
+                  market_name=$(basename "$market_dir")
+                  file_count=$(find "$market_dir" -name "*.json" | wc -l)
+                  echo "| $market_name | $file_count |" >> $GITHUB_STEP_SUMMARY
                 fi
               done
             else
-              # 显示单个国家的文件统计
-              if [ -d "archive/$TARGET_COUNTRY" ]; then
-                file_count=$(find "archive/$TARGET_COUNTRY" -name "*.json" | wc -l)
-                echo "| **$TARGET_COUNTRY** | **$file_count** |" >> $GITHUB_STEP_SUMMARY
+              if [ -d "archive/$TARGET_MARKET" ]; then
+                file_count=$(find "archive/$TARGET_MARKET" -name "*.json" | wc -l)
+                echo "| **$TARGET_MARKET** | **$file_count** |" >> $GITHUB_STEP_SUMMARY
               fi
             fi
 
@@ -229,7 +200,7 @@ jobs:
             echo "可能原因：" >> $GITHUB_STEP_SUMMARY
             echo "- 今日壁纸已经收集过" >> $GITHUB_STEP_SUMMARY
             echo "- 必应 API 暂无更新" >> $GITHUB_STEP_SUMMARY
-            echo "- 目标国家 ${{ steps.config.outputs.target_country }} 暂无新数据" >> $GITHUB_STEP_SUMMARY
+            echo "- 目标市场 ${{ steps.config.outputs.target_market }} 暂无新数据" >> $GITHUB_STEP_SUMMARY
           fi
 
           echo "" >> $GITHUB_STEP_SUMMARY
@@ -238,15 +209,62 @@ jobs:
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "| 执行时间 | 采集范围 | 策略说明 |" >> $GITHUB_STEP_SUMMARY
           echo "|----------|----------|----------|" >> $GITHUB_STEP_SUMMARY
-          echo "| UTC 01:00 | 所有14个国家 | 全球统一采集，确保数据完整性 |" >> $GITHUB_STEP_SUMMARY
+          echo "| UTC 01:00 | 所有14个市场 | 全球统一采集，确保数据完整性 |" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
-          echo "### 📊 支持的国家/地区:" >> $GITHUB_STEP_SUMMARY
-          echo "- 🇨🇳 China (中国) - 🇺🇸 UnitedStates (美国)" >> $GITHUB_STEP_SUMMARY
-          echo "- 🇬🇧 UnitedKingdom (英国) - 🇯🇵 Japan (日本)" >> $GITHUB_STEP_SUMMARY
-          echo "- 🇩🇪 Germany (德国) - 🇫🇷 France (法国)" >> $GITHUB_STEP_SUMMARY
-          echo "- 🇪🇸 Spain (西班牙) - 🇮🇹 Italy (意大利)" >> $GITHUB_STEP_SUMMARY
-          echo "- 🇷🇺 Russia (俄罗斯) - 🇰🇷 SouthKorea (韩国)" >> $GITHUB_STEP_SUMMARY
-          echo "- 🇧🇷 Brazil (巴西) - 🇦🇺 Australia (澳大利亚)" >> $GITHUB_STEP_SUMMARY
-          echo "- 🇨🇦 Canada (加拿大) - 🇮🇳 India (印度)" >> $GITHUB_STEP_SUMMARY
+          echo "### 📊 支持的市场:" >> $GITHUB_STEP_SUMMARY
+          echo "- 🇨🇳 zh-CN (中国) - 🇺🇸 en-US (美国)" >> $GITHUB_STEP_SUMMARY
+          echo "- 🇬🇧 en-GB (英国) - 🇯🇵 ja-JP (日本)" >> $GITHUB_STEP_SUMMARY
+          echo "- 🇩🇪 de-DE (德国) - 🇫🇷 fr-FR (法国)" >> $GITHUB_STEP_SUMMARY
+          echo "- 🇪🇸 es-ES (西班牙) - 🇮🇹 it-IT (意大利)" >> $GITHUB_STEP_SUMMARY
+          echo "- 🇷🇺 ru-RU (俄罗斯) - 🇰🇷 ko-KR (韩国)" >> $GITHUB_STEP_SUMMARY
+          echo "- 🇧🇷 pt-BR (巴西) - 🇦🇺 en-AU (澳大利亚)" >> $GITHUB_STEP_SUMMARY
+          echo "- 🇨🇦 en-CA (加拿大) - 🇮🇳 en-IN (印度)" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
-          echo "*💡 支持手动触发，可自定义目标国家和收集参数*" >> $GITHUB_STEP_SUMMARY
+          echo "*💡 支持手动触发，可自定义目标市场和收集参数*" >> $GITHUB_STEP_SUMMARY
+
+  deploy-pages:
+    needs: collect-wallpapers
+    if: needs.collect-wallpapers.outputs.has_changes == 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: 检出最新归档数据
+        uses: actions/checkout@v4
+
+      - name: 构建静态归档站点与索引
+        run: |
+          rm -rf _site
+          mkdir -p _site/archive
+          cp -r archive/* _site/archive/
+          touch _site/.nojekyll
+
+          # 为每个市场目录生成按日期倒序的 index.json（供客户端静态读取，避免依赖 GitHub API）
+          for market_dir in _site/archive/*/; do
+            if [ -d "$market_dir" ]; then
+              find "$market_dir" -maxdepth 1 -type f -name "*.json" ! -name "index.json" -printf "%f\n" \
+                | sort -r \
+                | jq -R -s 'split("\n") | map(select(length > 0))' \
+                > "${market_dir}index.json"
+            fi
+          done
+
+          # 在根目录生成市场列表索引
+          find _site/archive -mindepth 1 -maxdepth 1 -type d -printf "%f\n" \
+            | sort \
+            | jq -R -s 'split("\n") | map(select(length > 0))' \
+            > _site/archive/index.json
+
+      - name: 配置 GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: 上传 Pages 产物
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: 部署到 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

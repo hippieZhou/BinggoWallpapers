@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 17, 2025",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "Um sucesso estratosférico",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Vista noturna da Golfo do México, 362 quilômetros acima da Terra (© Stocktrek Images/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Dia+Internacional+para+a+Preserva%C3%A7%C3%A3o+da+Camada+de+Oz%C3%B4nio&form=hpcapt&mkt=pt-br",
+  "description": "Vista noturna da Golfo do México, 362 quilômetros acima da Terra",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250916_OzoneEarth%22&FORM=HPQUIZ",
+  "hash": "429913ffb40924f92caca4cf58823f70",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.OzoneEarth_PT-BR3466489488_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.OzoneEarth_PT-BR3466489488_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.OzoneEarth_PT-BR3466489488_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.OzoneEarth_PT-BR3466489488_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250916",
+    "endDate": "20250917",
+    "fullStartDateTime": "202509160300"
+  },
+  "createdAt": "202509170000",
+  "originalUrlBase": "/th?id=OHR.OzoneEarth_PT-BR3466489488"
+}

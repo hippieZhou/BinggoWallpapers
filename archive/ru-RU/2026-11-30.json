@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Russia",
+  "marketCode": "ru-RU",
+  "title": "Info",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=The+Quiraing+Isle+of+Skye+Scotland&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261130_QuiraingSkye%22&FORM=HPQUIZ",
+  "hash": "3cc868dd976baf471b627a1363b3139e",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_ROW8702099917_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_ROW8702099917_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_ROW8702099917_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_ROW8702099917_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_ROW8702099917_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261130",
+    "fullStartDateTime": "202611300800",
+    "endDate": "20261201"
+  },
+  "createdAt": "202611300916",
+  "originalUrlBase": "/th?id=OHR.QuiraingSkye_ROW8702099917"
+}

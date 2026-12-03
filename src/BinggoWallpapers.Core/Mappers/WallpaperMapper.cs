@@ -19,20 +19,29 @@ public static class WallpaperMapper
     {
         ArgumentNullException.ThrowIfNull(wallpaper);
 
-        var wallpaperInfo = wallpaper.Info;
+        return MapToDto(wallpaper.Info, wallpaper.MarketCode, wallpaper.Id);
+    }
+
+    /// <summary>
+    /// 将WallpaperInfoStorage（归档文件内容）映射为WallpaperInfoDto
+    /// </summary>
+    public static WallpaperInfoDto MapToDto(WallpaperInfoStorage wallpaperInfo, MarketCode marketCode, Guid id)
+    {
+        ArgumentNullException.ThrowIfNull(wallpaperInfo);
+
         var timeInfo = wallpaperInfo.TimeInfo;
 
         return new WallpaperInfoDto(
-            Id: wallpaper.Id,
+            Id: id,
             Hash: wallpaperInfo.Hash,
-            Startdate: timeInfo.StartDate,
-            Enddate: timeInfo.EndDate,
+            Startdate: timeInfo?.StartDate,
+            Enddate: timeInfo?.EndDate,
             Fullstartdate: timeInfo?.FullStartDateTime,
-            Market: MapToMarketDto(wallpaper.MarketCode),
+            Market: MapToMarketDto(marketCode),
             Title: wallpaperInfo.Title ?? string.Empty,
             Copyright: wallpaperInfo.Copyright ?? string.Empty,
             CopyrightOnly: wallpaperInfo.CopyrightOnly ?? string.Empty,
-            CopyrightLink:$"{HTTPConstants.BingBaseUrl}{wallpaperInfo.CopyrightLink}"  ?? string.Empty,
+            CopyrightLink: FormatCopyrightLink(wallpaperInfo.CopyrightLink),
             Caption: wallpaperInfo.Caption ?? string.Empty,
             Description: wallpaperInfo.Description,
             Url: GetBestResolutionUrl(wallpaperInfo.ImageResolutions)
@@ -61,7 +70,7 @@ public static class WallpaperMapper
         {
             Hash = wallpaperInfoStorage.Hash,
             ActualDate = wallpaperInfoStorage.CreatedAt,
-            ResolutionCode = ResolutionCode.Standard,
+            ResolutionCode = ResolutionCode.HD,
             MarketCode = wallpaperInfoStorage.MarketCode.GetMarketFromLanguageCode(),
             Info = wallpaperInfoStorage
         };
@@ -100,6 +109,22 @@ public static class WallpaperMapper
         return new MarketInfoDto(marketCode);
     }
 
+    private static string FormatCopyrightLink(string? copyrightLink)
+    {
+        if (string.IsNullOrWhiteSpace(copyrightLink))
+        {
+            return string.Empty;
+        }
+
+        if (Uri.TryCreate(copyrightLink, UriKind.Absolute, out var uri) &&
+            (uri.Scheme == Uri.UriSchemeHttp || uri.Scheme == Uri.UriSchemeHttps))
+        {
+            return copyrightLink;
+        }
+
+        return $"{HTTPConstants.BingBaseUrl}{copyrightLink}";
+    }
+
     /// <summary>
     /// 获取最佳分辨率的图片URL
     /// </summary>
@@ -107,7 +132,7 @@ public static class WallpaperMapper
     {
         return resolutions == null || resolutions.Count == 0
             ? string.Empty
-            : resolutions.First(x => x.Resolution == ResolutionCode.Standard).Url;
+            : (resolutions.FirstOrDefault(x => x.Resolution == ResolutionCode.HD) ?? resolutions[0]).Url;
     }
 
     private static List<ImageResolution> GenerateImageResolutions(string urlBase)

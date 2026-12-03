@@ -1,0 +1,43 @@
+﻿{
+  "date": "",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "Passaggi segreti?",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Un traboule a Lione, Francia (© TPopova/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Traboule&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251115_LyonTraboules%22&FORM=HPQUIZ",
+  "hash": "b0e44d01c4b7b71787c1d9978cf27cdf",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LyonTraboules_IT-IT5997023386_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LyonTraboules_IT-IT5997023386_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LyonTraboules_IT-IT5997023386_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LyonTraboules_IT-IT5997023386_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251115",
+    "fullStartDateTime": "202511152300",
+    "endDate": "20251116"
+  },
+  "createdAt": "202511160244",
+  "originalUrlBase": "/th?id=OHR.LyonTraboules_IT-IT5997023386"
+}

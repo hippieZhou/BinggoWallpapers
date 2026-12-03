@@ -1,0 +1,43 @@
+﻿{
+  "date": "2026 年 7月 月 26 日",
+  "country": "Japan",
+  "marketCode": "ja-JP",
+  "title": "今日は国際マングローブの日",
+  "bsTitle": "今日は国際マングローブの日",
+  "caption": "今日は国際マングローブの日",
+  "copyright": "アカマングローブ, ホンジュラス (© Mac Stone/Tandem Stills + Motion)",
+  "copyrightOnly": "© Mac Stone/Tandem Stills + Motion",
+  "copyrightLink": "/search?q=%e5%9b%bd%e9%9a%9b%e3%83%9e%e3%83%b3%e3%82%b0%e3%83%ad%e3%83%bc%e3%83%96%e3%81%ae%e6%97%a5&form=hpcapt&filters=HpDate%3a%2220260725_1500%22",
+  "description": "今日 7 月 26 日は国際マングローブの日。そして画像は、ホンジュラスのピッグ・キーズにあるアカマングローブです。マングローブは、海水と陸地が交わる沿岸に根を張る木々の総称です。その密に張り巡らされた根は、波の力を和らげ、海岸の浸食を防ぐだけでなく、魚や甲殻類のすみかにもなるなど、生態系において重要な役割を果たしています。しかし近年、東南アジアを中心とする熱帯地域では、マングローブ林が急速に減少しており、その保全が重要な課題となっています。",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260725_RedMangroveSunrise%22&FORM=HPQUIZ",
+  "hash": "bfc7f4fbab83b71b33b0b0ba12f638a6",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.RedMangroveSunrise_JA-JP3991738335_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.RedMangroveSunrise_JA-JP3991738335_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.RedMangroveSunrise_JA-JP3991738335_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.RedMangroveSunrise_JA-JP3991738335_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260725",
+    "fullStartDateTime": "202607251500",
+    "endDate": "20260726"
+  },
+  "createdAt": "202607260421",
+  "originalUrlBase": "/th?id=OHR.RedMangroveSunrise_JA-JP3991738335"
+}

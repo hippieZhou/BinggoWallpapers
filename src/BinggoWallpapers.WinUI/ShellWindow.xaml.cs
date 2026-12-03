@@ -2,7 +2,6 @@
 
 using BinggoWallpapers.WinUI.Helpers;
 using BinggoWallpapers.WinUI.Models;
-using BinggoWallpapers.WinUI.Selectors;
 using BinggoWallpapers.WinUI.ViewModels;
 using Microsoft.UI.Windowing;
 
@@ -21,16 +20,12 @@ public sealed partial class ShellWindow : WindowEx
         AppWindow.Closing += OnAppWindowClosing;
         WindowStateChanged += OnWindowStateChanged;
         Closed += OnShellWindowClosed;
-        ViewModel.Initialize(
-            NavView,
-            NavFrame,
-            InAppNotification.NotificationQueue);
+        ViewModel.Initialize(NavFrame);
     }
 
     private void OnAppWindowClosing(AppWindow sender, AppWindowClosingEventArgs args)
     {
-        var trayIconSelector = App.GetService<ITrayIconSelectorService>();
-        if (trayIconSelector.IsEnabled)
+        if (ViewModel.IsTrayIconEnabled)
         {
             sender.Hide();
             args.Cancel = true;
@@ -39,8 +34,7 @@ public sealed partial class ShellWindow : WindowEx
 
     private void OnWindowStateChanged(object sender, WindowState e)
     {
-        var trayIconSelector = App.GetService<ITrayIconSelectorService>();
-        if (trayIconSelector.IsEnabled)
+        if (ViewModel.IsTrayIconEnabled)
         {
             AppWindow.IsShownInSwitchers = e != WindowState.Minimized;
         }

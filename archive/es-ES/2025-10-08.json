@@ -1,0 +1,43 @@
+﻿{
+  "date": "09 Oct 2025",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "La nebulosa del Águila",
+  "bsTitle": "La nebulosa del Águila",
+  "caption": "¡La Semana del Espacio aún no ha terminado!",
+  "copyright": "Los pilares de la creación vistos por el telescopio espacial James Webb (© NASA)",
+  "copyrightOnly": "© NASA",
+  "copyrightLink": "/search?q=Pilares+de+la+creaci%c3%b3n&form=hpcapt&filters=HpDate%3a%2220251008_2200%22",
+  "description": "Con el cierre de la Semana Mundial del Espacio, el universo nos recuerda lo mucho que aún guarda por mostrarnos. Imagina nubes que no viajan por nuestro cielo, sino que se extienden en el espacio, dando cobijo al nacimiento de nuevas estrellas. Eso es lo que el Telescopio Espacial James Webb ha revelado con su impresionante imagen de los Pilares de la Creación, una visión de colores y detalles nunca antes observados.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251008_WebbPillars%22&FORM=HPQUIZ",
+  "hash": "f200b5c0457ab20d53893f3d28d69d6a",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.WebbPillars_ES-ES0926278571_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.WebbPillars_ES-ES0926278571_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.WebbPillars_ES-ES0926278571_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.WebbPillars_ES-ES0926278571_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251008",
+    "endDate": "20251009",
+    "fullStartDateTime": "202510082200"
+  },
+  "createdAt": "202510150000",
+  "originalUrlBase": "/th?id=OHR.WebbPillars_ES-ES0926278571"
+}

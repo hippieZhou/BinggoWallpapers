@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 22, 2025",
+  "country": "Australia",
+  "marketCode": "en-AU",
+  "title": "Info",
+  "bsTitle": "Info",
+  "caption": "Info",
+  "copyright": "Sea otters, Prince William Sound, Alaska, United States (© Gerald Corsi/Getty Images)",
+  "copyrightOnly": "© Gerald Corsi/Getty Images",
+  "copyrightLink": "https://www.bing.com/search?q=Sea+Otter&form=hpcapt&filters=HpDate%3a%2220250921_0700%22",
+  "description": "Sea otters, Prince William Sound, Alaska, United States",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250921_IceOtters%22&FORM=HPQUIZ",
+  "hash": "41d84b85ca18d0d6c4921c9fd8a80215",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.IceOtters_ROW4423609000_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.IceOtters_ROW4423609000_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.IceOtters_ROW4423609000_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.IceOtters_ROW4423609000_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250921",
+    "endDate": "20250922",
+    "fullStartDateTime": "202509210700"
+  },
+  "createdAt": "202509220218",
+  "originalUrlBase": "/th?id=OHR.IceOtters_ROW4423609000"
+}

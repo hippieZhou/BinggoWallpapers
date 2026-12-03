@@ -1,0 +1,43 @@
+﻿{
+  "date": "2025年10月15日",
+  "country": "Japan",
+  "marketCode": "ja-JP",
+  "title": "ハウテンのカラフルな家並み",
+  "bsTitle": "ハウテンのカラフルな家並み",
+  "caption": "ハウテンのカラフルな家並み",
+  "copyright": "ハウテン町, オランダ (© George Pachantouris/Getty Images)",
+  "copyrightOnly": "© George Pachantouris/Getty Images",
+  "copyrightLink": "/search?q=%e3%83%8f%e3%82%a6%e3%83%86%e3%83%b3%e7%94%ba&form=hpcapt&filters=HpDate%3a%2220251014_1500%22",
+  "description": "ここはオランダの静かな町、ハウテンです。ハウテンは、アムステルダムから 1 時間ほどのところにある地方都市です。リート湖沿いを歩くと、2005 年に設計された「レインボーハウス」と呼ばれる住宅群が現れます。スカンジナビア風の北欧デザインの配色が取り入れられ、異なる色で塗られた家々が水辺にカラフルに並んでいます…",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251014_HoutenHouses%22&FORM=HPQUIZ",
+  "hash": "9fe4a442dc506d079012028399a531da",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.HoutenHouses_JA-JP0762629111_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.HoutenHouses_JA-JP0762629111_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.HoutenHouses_JA-JP0762629111_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.HoutenHouses_JA-JP0762629111_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251014",
+    "endDate": "20251015",
+    "fullStartDateTime": "202510141500"
+  },
+  "createdAt": "202510150000",
+  "originalUrlBase": "/th?id=OHR.HoutenHouses_JA-JP0762629111"
+}

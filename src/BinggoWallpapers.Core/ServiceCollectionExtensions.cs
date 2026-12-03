@@ -2,8 +2,6 @@
 
 using BinggoWallpapers.Core.DataAccess;
 using BinggoWallpapers.Core.DataAccess.Interceptors;
-using BinggoWallpapers.Core.DataAccess.Repositories;
-using BinggoWallpapers.Core.DataAccess.Repositories.Impl;
 using BinggoWallpapers.Core.Http.Configuration;
 using BinggoWallpapers.Core.Http.Network;
 using BinggoWallpapers.Core.Http.Network.Impl;
@@ -15,6 +13,7 @@ using BinggoWallpapers.Core.Services.Impl;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Diagnostics;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.DependencyInjection.Extensions;
 using Microsoft.Extensions.Options;
 
 namespace BinggoWallpapers.Core;
@@ -46,6 +45,16 @@ public static class ServiceCollectionExtensions
         return services;
     }
 
+    /// <summary>
+    /// 使用远端 GitHub 仓库归档作为 <see cref="IManagementService"/> 的数据源（替换默认的数据库实现）。
+    /// 需在 <see cref="AddCorelayer"/> 之后调用。
+    /// </summary>
+    public static IServiceCollection UseRemoteManagementService(this IServiceCollection services)
+    {
+        services.Replace(ServiceDescriptor.Singleton<IManagementService, RemoteManagementService>());
+        return services;
+    }
+
     private static void AddBingWallpaperCollector(this IServiceCollection services)
     {
         // 配置HttpClient with 弹性策略
@@ -61,17 +70,20 @@ public static class ServiceCollectionExtensions
             client.DefaultRequestHeaders.Add("User-Agent", HTTPConstants.HttpHeaders.UserAgent);
         }).AddStandardResilienceHandler(ResilienceConfiguration.ConfigureStandardResilience);
 
-        services.AddHttpClient<IGithubRepositoryClient, GithubRepositoryClient>(client =>
+        services.AddSingleton<IValidateOptions<RemoteArchiveOptions>, RemoteArchiveOptionsValidator>();
+        services
+            .AddOptionsWithValidateOnStart<RemoteArchiveOptions>()
+            .BindConfiguration(nameof(RemoteArchiveOptions));
+
+        services.AddHttpClient<IGithubArchiveClient, GithubArchiveClient>(client =>
         {
-            client.BaseAddress = new Uri(HTTPConstants.GithubRepositoryBaseUrl);
             client.Timeout = TimeSpan.FromSeconds(HTTPConstants.HttpTimeoutSeconds);
             client.DefaultRequestHeaders.Add("User-Agent", HTTPConstants.HttpHeaders.UserAgent);
         }).AddStandardResilienceHandler(ResilienceConfiguration.ConfigureStandardResilience);
 
         // 注册服务
         services.AddScoped<IBingWallpaperService, BingWallpaperService>();
-        services.AddScoped<IImageDownloadService, ImageDownloadService>();
-        services.AddScoped<IGithubRepositoryService, GithubRepositoryService>();
+        services.AddSingleton<IImageDownloadService, ImageDownloadService>();
     }
 
     private static void AddInfrastructure(this IServiceCollection services, string appDataPath)
@@ -89,9 +101,5 @@ public static class ServiceCollectionExtensions
             var migrationsAssemblyName = typeof(ApplicationDbContext).Assembly.GetName().Name;
             options.UseSqlite($"Data Source={dbFile}", db => db.MigrationsAssembly(migrationsAssemblyName));
         });
-
-        #region Repositories
-        services.AddScoped<IWallpaperRepository, WallpaperRepository>();
-        #endregion
     }
 }

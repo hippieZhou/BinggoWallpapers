@@ -1,10 +1,10 @@
 // Copyright (c) hippieZhou. All rights reserved.
 
 using System.Collections.Concurrent;
-using BinggoWallpapers.Core.DataAccess.Repositories;
 using BinggoWallpapers.Core.DTOs;
 using BinggoWallpapers.Core.Helpers;
 using BinggoWallpapers.Core.Http.Enums;
+using BinggoWallpapers.Core.Http.Extensions;
 using BinggoWallpapers.Core.Http.Models;
 using BinggoWallpapers.Core.Http.Services;
 using Microsoft.Extensions.DependencyInjection;
@@ -205,14 +205,23 @@ public class DownloadService(
 
             // 创建 scope 来解析 Scoped 依赖
             using var scope = serviceScopeFactory.CreateScope();
-            var wallpaperRepository = scope.ServiceProvider.GetRequiredService<IWallpaperRepository>();
+            var managementService = scope.ServiceProvider.GetRequiredService<IManagementService>();
             var imageDownloadService = scope.ServiceProvider.GetRequiredService<IImageDownloadService>();
 
-            // 获取图片URL
-            var imageUrl = await GetImageUrlAsync(wallpaperRepository, downloadInfo.Wallpaper, downloadInfo.Resolution);
+            // 获取目标分辨率的图片URL（兼容本地数据库与远端归档两种数据源）
+            var imageUrl = await GetImageUrlAsync(managementService, downloadInfo.Wallpaper, downloadInfo.Resolution, cts.Token);
             if (string.IsNullOrEmpty(imageUrl))
             {
                 throw new InvalidOperationException($"无法获取壁纸URL: {downloadInfo.Wallpaper.Title}");
+            }
+
+            // 确保存储目录有效
+            if (string.IsNullOrWhiteSpace(DownloadPath))
+            {
+                var fallbackPath = Path.Combine(
+                    Environment.GetFolderPath(Environment.SpecialFolder.MyPictures),
+                    "BingWallpaper");
+                await SetRequestedDownloadPathAsync(fallbackPath);
             }
 
             // 准备下载参数
@@ -297,26 +306,39 @@ public class DownloadService(
     }
 
     /// <summary>
-    /// 获取图片 URL
+    /// 获取指定分辨率的图片 URL（优先从 IManagementService 详情 JSON 解析，失败时基于标准 URL 后缀推导）
     /// </summary>
-    /// <param name="wallpaperRepository">壁纸仓储（从 scope 中解析）</param>
-    /// <param name="wallpaper">壁纸信息</param>
-    /// <param name="resolution">分辨率信息</param>
-    /// <returns>图片 URL</returns>
     protected async virtual Task<string> GetImageUrlAsync(
-        IWallpaperRepository wallpaperRepository,
+        IManagementService managementService,
         WallpaperInfoDto wallpaper,
-        ResolutionInfoDto resolution)
+        ResolutionInfoDto resolution,
+        CancellationToken cancellationToken = default)
     {
         try
         {
-            var entity = await wallpaperRepository.GetAsync(wallpaper.Id);
-            var url = entity.Info.ImageResolutions.FirstOrDefault(x => x.Resolution == resolution.Code)?.Url;
-
-            // 如果已有URL，直接使用
-            if (!string.IsNullOrEmpty(url))
+            var detailsJson = await managementService.GetMoreDetailsAsync(wallpaper.Id, cancellationToken);
+            if (!string.IsNullOrWhiteSpace(detailsJson))
             {
-                return url;
+                var storage = Json.ToObject<WallpaperInfoStorage>(detailsJson);
+                var matchedUrl = storage?.ImageResolutions?
+                    .FirstOrDefault(x => x.Resolution == resolution.Code)?.Url;
+                if (!string.IsNullOrWhiteSpace(matchedUrl))
+                {
+                    return matchedUrl;
+                }
+            }
+
+            // 回退策略：根据默认预览分辨率 URL 替换后缀以构造目标分辨率 URL
+            if (!string.IsNullOrWhiteSpace(wallpaper.Url))
+            {
+                var defaultSuffix = ResolutionCode.HD.GetSuffix();
+                var targetSuffix = resolution.Code.GetSuffix();
+                if (wallpaper.Url.EndsWith(defaultSuffix, StringComparison.OrdinalIgnoreCase))
+                {
+                    return wallpaper.Url[..^defaultSuffix.Length] + targetSuffix;
+                }
+
+                return wallpaper.Url;
             }
 
             logger.LogWarning("壁纸缺少URL信息: {Title}", wallpaper.Title);

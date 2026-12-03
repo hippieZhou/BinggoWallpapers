@@ -1,0 +1,43 @@
+﻿{
+  "date": "",
+  "country": "Russia",
+  "marketCode": "ru-RU",
+  "title": "Info",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Helsinki's shoreline during blue hour, Uusimaa, Finland (© Miemo Penttinen/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Helsinki&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260802_HelsinkiBlue%22&FORM=HPQUIZ",
+  "hash": "e63ecbb1c301dec5400c8462d8b5e677",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.HelsinkiBlue_ROW0990097537_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.HelsinkiBlue_ROW0990097537_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.HelsinkiBlue_ROW0990097537_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.HelsinkiBlue_ROW0990097537_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260802",
+    "fullStartDateTime": "202608020700",
+    "endDate": "20260803"
+  },
+  "createdAt": "202608030424",
+  "originalUrlBase": "/th?id=OHR.HelsinkiBlue_ROW0990097537"
+}

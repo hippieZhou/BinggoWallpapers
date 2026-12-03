@@ -1,0 +1,43 @@
+﻿{
+  "date": "13 Oct 2025",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "L'eco dell'acqua",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Cascata a Hintersee, Baviera, Germania (© EyeEm Mobile GmbH/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Hintersee+Lago+tedesco&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251012_HinterseeWaterfall%22&FORM=HPQUIZ",
+  "hash": "95787bd742ea0288047d04facba96f06",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.HinterseeWaterfall_IT-IT9638907457_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.HinterseeWaterfall_IT-IT9638907457_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.HinterseeWaterfall_IT-IT9638907457_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.HinterseeWaterfall_IT-IT9638907457_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251012",
+    "endDate": "20251013",
+    "fullStartDateTime": "202510122200"
+  },
+  "createdAt": "202510150000",
+  "originalUrlBase": "/th?id=OHR.HinterseeWaterfall_IT-IT9638907457"
+}

@@ -5,16 +5,15 @@ using BinggoWallpapers.Core.Http.Attributes;
 namespace BinggoWallpapers.Core.Http.Enums;
 
 /// <summary>
-/// API请求支持的分辨率类型
+/// API 请求与归档支持的分辨率类型
 /// </summary>
-[Flags]
 public enum ResolutionCode
 {
     /// <summary>
-    /// 标准分辨率 - 1366x768
+    /// HD - 1366x768
     /// </summary>
-    [ResolutionInfo("Standard", "_1366x768.jpg", 1366, 768)]
-    Standard,
+    [ResolutionInfo("HD", "_1366x768.jpg", 1366, 768)]
+    HD,
 
     /// <summary>
     /// Full HD - 1920x1080
@@ -23,19 +22,19 @@ public enum ResolutionCode
     FullHD,
 
     /// <summary>
-    /// HD - 1920x1200
+    /// WUXGA - 1920x1200 (16:10)
     /// </summary>
-    [ResolutionInfo("HD", "_1920x1200.jpg", 1920, 1200)]
-    HD,
+    [ResolutionInfo("WUXGA", "_1920x1200.jpg", 1920, 1200)]
+    WUXGA,
 
     /// <summary>
-    /// 4K Ultra HD - 3840x2160
+    /// Ultra HD (4K) - 3840x2160
     /// </summary>
     [ResolutionInfo("UHD", "_UHD.jpg", 3840, 2160)]
-    UHD4K,
+    UHD,
 
     /// <summary>
-    /// Mobile - 1080x1920
+    /// Mobile - 1080x1920 (9:16)
     /// </summary>
     [ResolutionInfo("Mobile", "_1080x1920.jpg", 1080, 1920)]
     Mobile

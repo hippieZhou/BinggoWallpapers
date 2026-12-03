@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 18, 2025",
+  "country": "Russia",
+  "marketCode": "ru-RU",
+  "title": "Info",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "A young bull moose in Denali National Park, Alaska, United States (© Grant Ordelheide/TANDEM Stills + Motion)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Alaska+moose&form=hpcapt",
+  "description": "A young bull moose in Denali National Park, Alaska, United States",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250917_YoungMoose%22&FORM=HPQUIZ",
+  "hash": "571cafddf2b920529ec6bc73daf7e5af",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.YoungMoose_ROW0217187286_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.YoungMoose_ROW0217187286_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.YoungMoose_ROW0217187286_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.YoungMoose_ROW0217187286_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250917",
+    "endDate": "20250918",
+    "fullStartDateTime": "202509170700"
+  },
+  "createdAt": "202509180000",
+  "originalUrlBase": "/th?id=OHR.YoungMoose_ROW0217187286"
+}

@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 27, 2025",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Mystische Atmosphäre",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Herbstliche Farben in Berlin (© Sergio Saavedra Ruiz/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Berlin&form=hpcapt&filters=HpDate%3a%2220250926_2200%22",
+  "description": "Herbstliche Farben in Berlin",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250926_BerlinAutumn%22&FORM=HPQUIZ",
+  "hash": "3cf9b35028758c4167a1f60230b6caec",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BerlinAutumn_DE-DE0881465418_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BerlinAutumn_DE-DE0881465418_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BerlinAutumn_DE-DE0881465418_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BerlinAutumn_DE-DE0881465418_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250926",
+    "endDate": "20250927",
+    "fullStartDateTime": "202509262200"
+  },
+  "createdAt": "202509270000",
+  "originalUrlBase": "/th?id=OHR.BerlinAutumn_DE-DE0881465418"
+}

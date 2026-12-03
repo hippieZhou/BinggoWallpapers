@@ -1,0 +1,43 @@
+﻿{
+  "date": "29. Sept.. 2025",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Farben am Wasser",
+  "bsTitle": "Farben am Wasser",
+  "caption": "Regenbogenhäuser, Houten, Niederlande",
+  "copyright": "Regenbogenhäuser in der Stadt Houten, Niederlande (© George Pachantouris/Getty Images)",
+  "copyrightOnly": "© George Pachantouris/Getty Images",
+  "copyrightLink": "/search?q=Houten+Niederlande&form=hpcapt&filters=HpDate%3a%2220250928_2200%22",
+  "description": "Auf dem heutigen Bild sind die Regenbogenhäuser in der Stadt Houten, Niederlande, zu sehen. Diese farbenfrohen Holzhäuser liegen direkt am Rietplas-See und stehen für modernes, nachhaltiges Stadtdesign. Mit ihren lebendigen Farben verschönern sie nicht nur die Umgebung, sondern spiegeln auch den ökologischen Geist von Houten wider – einer Stadt, die für Fahrräder und Fußgänger konzipiert wurde. Besonders bei Sonnenuntergang, wenn sich die Farben im Wasser spiegeln, wird dieser Ort zu einem beliebten Ziel für Fotografen und Architekturbegeisterte.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250928_HoutenHouses%22&FORM=HPQUIZ",
+  "hash": "2b8d0bc3327725c56401c352e57aa72c",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.HoutenHouses_DE-DE0958725859_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.HoutenHouses_DE-DE0958725859_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.HoutenHouses_DE-DE0958725859_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.HoutenHouses_DE-DE0958725859_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250928",
+    "endDate": "20250929",
+    "fullStartDateTime": "202509282200"
+  },
+  "createdAt": "202509290000",
+  "originalUrlBase": "/th?id=OHR.HoutenHouses_DE-DE0958725859"
+}

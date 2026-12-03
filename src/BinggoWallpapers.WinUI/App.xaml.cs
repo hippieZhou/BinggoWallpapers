@@ -53,7 +53,10 @@ public partial class App : Application
                 services.AddOptions();
 
                 services.AddApplicationLayer(DispatcherQueue.GetForCurrentThread());
-                services.AddCorelayer(AppInfo.AppDataPath);
+                services
+                    .AddCorelayer(AppInfo.AppDataPath)
+                    // 直接从远端仓库归档获取壁纸数据，无需本地数据库同步
+                    .UseRemoteManagementService();
             })
 #if DEBUG
             .UseEnvironment(Environments.Development)

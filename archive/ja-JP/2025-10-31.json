@@ -1,0 +1,43 @@
+﻿{
+  "date": "2025 年 11月 月 1 日",
+  "country": "Japan",
+  "marketCode": "ja-JP",
+  "title": "今日はナショナルバイソンデー",
+  "bsTitle": "今日はナショナルバイソンデー",
+  "caption": "今日はナショナルバイソンデー",
+  "copyright": "イエローストーン国立公園, 米国 (© Cheryl Ramalho/Getty Images)",
+  "copyrightOnly": "© Cheryl Ramalho/Getty Images",
+  "copyrightLink": "/search?q=%e3%82%a4%e3%82%a8%e3%83%ad%e3%83%bc%e3%82%b9%e3%83%88%e3%83%bc%e3%83%b3%e5%9b%bd%e7%ab%8b%e5%85%ac%e5%9c%92&form=hpcapt&filters=HpDate%3a%2220251031_1500%22",
+  "description": "今日は、アメリカバイソンの生存と重要性を祝う米国の祝日・ナショナル・バイソンデーです。また、ネイティブアメリカン遺産文化月間の始まりの日でもあります。多くの先住民族にとってアメリカバイソンは神聖な存在であり、食料や衣類、狩りの道具など様々な形で利用されてきました。現在は米国の国獣に指定されています…",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251031_BisonSprings%22&FORM=HPQUIZ",
+  "hash": "7999188c0b458a5787b8bae8777a6f21",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BisonSprings_JA-JP2014731306_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BisonSprings_JA-JP2014731306_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BisonSprings_JA-JP2014731306_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BisonSprings_JA-JP2014731306_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251031",
+    "fullStartDateTime": "202510311500",
+    "endDate": "20251101"
+  },
+  "createdAt": "202511010228",
+  "originalUrlBase": "/th?id=OHR.BisonSprings_JA-JP2014731306"
+}

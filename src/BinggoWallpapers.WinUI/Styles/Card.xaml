@@ -9,31 +9,4 @@
             <Setter Property="CornerRadius" Value="{StaticResource OverlayCornerRadius}" />
         </Style.Setters>
     </Style>
-    <Style x:Key="CardPanelStyle" TargetType="StackPanel">
-        <Style.Setters>
-            <Setter Property="Padding" Value="12" />
-            <Setter Property="Background" Value="{ThemeResource CardBackgroundFillColorDefaultBrush}" />
-            <Setter Property="BorderThickness" Value="1" />
-            <Setter Property="BorderBrush" Value="{ThemeResource CardStrokeColorDefaultBrush}" />
-            <Setter Property="CornerRadius" Value="{StaticResource OverlayCornerRadius}" />
-        </Style.Setters>
-    </Style>
-    <Style x:Key="TokenStyle" TargetType="Border">
-        <Style.Setters>
-            <Setter Property="Padding" Value="12" />
-            <Setter Property="Background" Value="{ThemeResource CardBackgroundFillColorDefaultBrush}" />
-            <Setter Property="BorderThickness" Value="1" />
-            <Setter Property="BorderBrush" Value="{ThemeResource CardStrokeColorDefaultBrush}" />
-            <Setter Property="CornerRadius" Value="{StaticResource OverlayCornerRadius}" />
-        </Style.Setters>
-    </Style>
-    <Style x:Key="GlassAcrylicGridStyle" TargetType="Grid">
-        <Style.Setters>
-            <Setter Property="Padding" Value="12" />
-            <Setter Property="Background" Value="{ThemeResource AcrylicInAppFillColorBaseBrush}" />
-            <Setter Property="BorderThickness" Value="3" />
-            <Setter Property="BorderBrush" Value="{ThemeResource GlassAcrylicBorderBrush}" />
-            <Setter Property="CornerRadius" Value="{StaticResource OverlayCornerRadius}" />
-        </Style.Setters>
-    </Style>
 </ResourceDictionary>

@@ -1,0 +1,43 @@
+﻿{
+  "date": "Jul 28, 2026",
+  "country": "UnitedStates",
+  "marketCode": "en-US",
+  "title": "A balance in motion",
+  "bsTitle": "A balance in motion",
+  "caption": "World Nature Conservation Day",
+  "copyright": "A kelp forest off Anacapa Island, Channel Islands National Park, California (© Ian Shive/Tandem Stills + Motion)",
+  "copyrightOnly": "© Ian Shive/Tandem Stills + Motion",
+  "copyrightLink": "/search?q=World+Nature+Conservation+Day&form=hpcapt&filters=HpDate%3a%2220260728_0700%22",
+  "description": "Off Anacapa Island, California, the ocean grows its own forests. Within Channel Islands National Park—also known as the 'Galápagos of North America'—giant kelp stretches beyond 100 feet in length, forming buoyant ribbons lifted by air-filled bladders and anchored below by rootlike holdfasts.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260728_ChannelKelp%22&FORM=HPQUIZ",
+  "hash": "1a0dc69993a19616afda3df1cf590272",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.ChannelKelp_EN-US3809417919_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.ChannelKelp_EN-US3809417919_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.ChannelKelp_EN-US3809417919_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.ChannelKelp_EN-US3809417919_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260728",
+    "fullStartDateTime": "202607280700",
+    "endDate": "20260729"
+  },
+  "createdAt": "202607290358",
+  "originalUrlBase": "/th?id=OHR.ChannelKelp_EN-US3809417919"
+}

@@ -1,0 +1,43 @@
+﻿{
+  "date": "Oct 08, 2025",
+  "country": "UnitedKingdom",
+  "marketCode": "en-GB",
+  "title": "Camouflage in motion",
+  "bsTitle": "Camouflage in motion",
+  "caption": "World Octopus Day",
+  "copyright": "Day octopus, Maui, Hawaii, United States (© Dave Fleetham/plainpicture)",
+  "copyrightOnly": "© Dave Fleetham/plainpicture",
+  "copyrightLink": "/search?q=world+octopus+day&form=hpcapt&filters=HpDate%3a%2220251007_2300%22",
+  "description": "With eight arms and plenty of charm, the octopus takes the spotlight today. On World Octopus Day, as we reflect on their brilliance, we're reminded that even these ocean geniuses can't outsmart threats like climate change and pollution. Protecting their homes means safeguarding the future of our seas.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251007_OctopusCyanea%22&FORM=HPQUIZ",
+  "hash": "f5f3715031141a23051ced2ebb91cbd1",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.OctopusCyanea_EN-GB5018105251_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.OctopusCyanea_EN-GB5018105251_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.OctopusCyanea_EN-GB5018105251_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.OctopusCyanea_EN-GB5018105251_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251007",
+    "endDate": "20251008",
+    "fullStartDateTime": "202510072300"
+  },
+  "createdAt": "202510150000",
+  "originalUrlBase": "/th?id=OHR.OctopusCyanea_EN-GB5018105251"
+}

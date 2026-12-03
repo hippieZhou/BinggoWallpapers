@@ -1,0 +1,48 @@
+﻿{
+  "date": "3 déc. 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Les racines de l’Histoire",
+  "bsTitle": "Les racines de l’Histoire",
+  "caption": "Banyan enveloppant une ruine, Rajasthan, Inde",
+  "copyright": "Banyan indien sur une arche en ruines, Parc national de Ranthambore, Inde (© Vincent Grafhorst/Minden Pictures)",
+  "copyrightOnly": "© Vincent Grafhorst/Minden Pictures",
+  "copyrightLink": "/search?q=Parc+national+de+Ranthambore&form=hpcapt&filters=HpDate%3a%2220261202_2300%22",
+  "description": "Au cœur du parc national de Ranthambore, au nord-ouest de l’Inde, les banians poussent de manière originale. Leurs graines déposées par les oiseaux de passage germent sur les branches, les bâtiments ou les ruines. Leurs racines aériennes grandissent et descendent ensuite vers le sol, s’épaississant peu à peu pour former des troncs. Cela permet ainsi aux figuiers de s’étendre sur de vastes étendues, offrant des fruits et un abri à la faune sauvage, ainsi qu’une ombre bienvenue aux visiteurs.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261202_FicasBenghalensis%22&FORM=HPQUIZ",
+  "hash": "b8976eae7c1d5128b35b0d0c73388b58",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-FR8483922744_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-FR8483922744_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-FR8483922744_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-FR8483922744_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-FR8483922744_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261202",
+    "fullStartDateTime": "202612022300",
+    "endDate": "20261203"
+  },
+  "createdAt": "202612050123",
+  "originalUrlBase": "/th?id=OHR.FicasBenghalensis_FR-FR8483922744"
+}

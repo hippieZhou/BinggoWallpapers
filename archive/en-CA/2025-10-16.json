@@ -1,0 +1,43 @@
+﻿{
+  "date": "Oct 17, 2025",
+  "country": "Canada",
+  "marketCode": "en-CA",
+  "title": "The phantom cat",
+  "bsTitle": "The phantom cat",
+  "caption": "Eurasian lynx",
+  "copyright": "Eurasian lynx, Siberia (© Mario Plechaty Photograph/Shutterstock)",
+  "copyrightOnly": "© Mario Plechaty Photograph/Shutterstock",
+  "copyrightLink": "/search?q=Eurasian+lynx&form=hpcapt&filters=HpDate%3a%2220251016_0400%22",
+  "description": "Think of a cat that can vanish into the forest without a sound—that's the Eurasian lynx. With its tufted ears and a piercing gaze, this feline is the largest of the four lynx species. Stretching up to more than 100 centimetres in length and standing around 75 centimetres at the shoulder, the Eurasian lynx is built for power and precision. Its padded paws aren't just for sneaking; they act like snowshoes, spreading its weight so it can chase down prey in deep winter drifts. Mostly a nocturnal hunter, it spends its days tucked away in thickets or rocky dens, venturing out under the cover of darkness to stalk deer, hares and squirrels.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251016_SiberianLynx%22&FORM=HPQUIZ",
+  "hash": "205ddf02b13c7284d724c4d489ce9af0",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SiberianLynx_EN-CA2838247165_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SiberianLynx_EN-CA2838247165_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SiberianLynx_EN-CA2838247165_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SiberianLynx_EN-CA2838247165_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251016",
+    "endDate": "20251017",
+    "fullStartDateTime": "202510160400"
+  },
+  "createdAt": "202510160000",
+  "originalUrlBase": "/th?id=OHR.SiberianLynx_EN-CA2838247165"
+}

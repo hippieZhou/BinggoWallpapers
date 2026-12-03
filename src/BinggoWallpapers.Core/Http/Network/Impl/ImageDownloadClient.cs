@@ -143,38 +143,53 @@ public sealed class ImageDownloadClient(HttpClient httpClient, ILogger<ImageDown
 
             logger.LogInformation("📊 图片信息: 大小 {FileSize}", fileSizeText);
 
-            // 下载并保存文件（带进度汇报）
-            using var contentStream = await response.Content.ReadAsStreamAsync(cancellationToken);
-            using var fileStream = new FileStream(filePath, FileMode.Create, FileAccess.Write, FileShare.None);
-
-            await CopyStreamWithProgressAsync(contentStream, fileStream, downloadProgress, progress, cancellationToken);
-            await fileStream.FlushAsync(cancellationToken);
-
-            // 验证下载的文件
-            var downloadedFileInfo = new FileInfo(filePath);
-            if (downloadedFileInfo.Length == 0)
+            // 下载并写入临时文件，完成后原子替换目标文件，避免取消或异常残留损坏图片
+            var tempPath = $"{filePath}.{Guid.NewGuid():N}.tmp";
+            try
             {
-                File.Delete(filePath);
-                logger.LogError("❌ 下载的文件大小为0，删除文件: {FilePath}", filePath);
+                using var contentStream = await response.Content.ReadAsStreamAsync(cancellationToken);
+                await using (var fileStream = new FileStream(tempPath, FileMode.Create, FileAccess.Write, FileShare.None, 81920, useAsync: true))
+                {
+                    await CopyStreamWithProgressAsync(contentStream, fileStream, downloadProgress, progress, cancellationToken);
+                    await fileStream.FlushAsync(cancellationToken);
+                }
 
-                // 汇报失败状态
-                downloadProgress.Status = DownloadStatus.Failed;
-                downloadProgress.ErrorMessage = "下载的文件大小为0";
+                var downloadedFileInfo = new FileInfo(tempPath);
+                if (downloadedFileInfo.Length == 0)
+                {
+                    TryDeleteFile(tempPath);
+                    logger.LogError("❌ 下载的文件大小为0，删除文件: {FilePath}", filePath);
+
+                    downloadProgress.Status = DownloadStatus.Failed;
+                    downloadProgress.ErrorMessage = "下载的文件大小为0";
+                    progress?.Report(downloadProgress);
+
+                    return null;
+                }
+
+                File.Move(tempPath, filePath, overwrite: true);
+
+                logger.LogInformation("✅ 图片下载成功: {FilePath} ({FileSize})", filePath, $"{downloadedFileInfo.Length / 1024.0 / 1024.0:F2} MB");
+
+                downloadProgress.Status = DownloadStatus.Completed;
+                downloadProgress.PercentageComplete = 100.0;
+                downloadProgress.BytesDownloaded = downloadedFileInfo.Length;
+                downloadProgress.TotalBytes = downloadedFileInfo.Length;
                 progress?.Report(downloadProgress);
 
-                return null;
+                return filePath;
             }
-
-            logger.LogInformation("✅ 图片下载成功: {FilePath} ({FileSize})", filePath, $"{downloadedFileInfo.Length / 1024.0 / 1024.0:F2} MB");
-
-            // 汇报完成状态
-            downloadProgress.Status = DownloadStatus.Completed;
-            downloadProgress.PercentageComplete = 100.0;
-            downloadProgress.BytesDownloaded = downloadedFileInfo.Length;
-            downloadProgress.TotalBytes = downloadedFileInfo.Length;
+            catch
+            {
+                TryDeleteFile(tempPath);
+                throw;
+            }
+        }
+        catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
+        {
+            downloadProgress.Status = DownloadStatus.Canceled;
             progress?.Report(downloadProgress);
-
-            return filePath;
+            throw;
         }
         catch (HttpRequestException ex)
         {
@@ -279,5 +294,20 @@ public sealed class ImageDownloadClient(HttpClient httpClient, ILogger<ImageDown
 
         progress.EstimatedTimeRemaining = TimeSpan.Zero;
         progressReporter?.Report(progress);
+    }
+
+    private static void TryDeleteFile(string path)
+    {
+        try
+        {
+            if (File.Exists(path))
+            {
+                File.Delete(path);
+            }
+        }
+        catch
+        {
+            // Ignore cleanup failures
+        }
     }
 }

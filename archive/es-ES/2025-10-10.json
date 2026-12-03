@@ -1,0 +1,43 @@
+﻿{
+  "date": "11 Oct 2025",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "Próxima parada: ¡España!",
+  "bsTitle": "Próxima parada: ¡España!",
+  "caption": "Día Mundial de las Aves Migratorias",
+  "copyright": "El pato joyuyo, EE. UU. (© ps50ace/iStock/Getty Images)",
+  "copyrightOnly": "© ps50ace/iStock/Getty Images",
+  "copyrightLink": "/search?q=D%c3%ada+Mundial+de+las+Aves+Migratorias&form=hpcapt&filters=HpDate%3a%2220251010_2200%22",
+  "description": "Las aves no necesitan pasaportes ni maletas: solo extienden sus alas y parten. Dos veces al año, miles de millones de aves migratorias cruzan continentes en un viaje épico entre zonas de cría e invernada. Precisamente esto celebra el Día Mundial de las Aves Migratorias, que se conmemora el segundo sábado de mayo y de octubre.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251010_WoodDuckHen%22&FORM=HPQUIZ",
+  "hash": "36916a4cce694f5c91a313cfdf4b823d",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.WoodDuckHen_ES-ES1058654365_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.WoodDuckHen_ES-ES1058654365_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.WoodDuckHen_ES-ES1058654365_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.WoodDuckHen_ES-ES1058654365_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251010",
+    "endDate": "20251011",
+    "fullStartDateTime": "202510102200"
+  },
+  "createdAt": "202510150000",
+  "originalUrlBase": "/th?id=OHR.WoodDuckHen_ES-ES1058654365"
+}

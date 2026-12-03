@@ -3,7 +3,6 @@
 using System.Collections.ObjectModel;
 using BinggoWallpapers.Core.DTOs;
 using BinggoWallpapers.Core.Services;
-using BinggoWallpapers.WinUI.Notifications;
 using BinggoWallpapers.WinUI.Services;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
@@ -15,8 +14,8 @@ namespace BinggoWallpapers.WinUI.ViewModels;
 
 public partial class DetailViewModel(
     IImageExportService exportService,
+    IImageCacheService imageCacheService,
     IDownloadService downloadService,
-    IInAppNotificationService inAppNotificationService,
     IManagementService managementService,
     ILogger<DetailViewModel> logger) : ObservableRecipient, INavigationAware
 {
@@ -67,10 +66,15 @@ public partial class DetailViewModel(
 
     public void OnNavigatedFrom()
     {
+        CreateResourcesCommand.Cancel();
+        LoadedCommand.Cancel();
+
+        IsInitialized = false;
         Wallpaper = null;
 
-        WallpaperImage?.Dispose();
+        var imageToDispose = WallpaperImage;
         WallpaperImage = null;
+        imageToDispose?.Dispose();
     }
 
     public void OnNavigatedTo(object parameter)
@@ -82,11 +86,6 @@ public partial class DetailViewModel(
         }
         else
         {
-            inAppNotificationService.ShowError(
-                message: "无效的壁纸信息",
-                title: "导航错误",
-                details: "无法获取壁纸详情信息"
-            );
             logger.LogWarning("导航到壁纸详情页时参数无效");
         }
     }
@@ -116,9 +115,17 @@ public partial class DetailViewModel(
             IsInitialized = false;
             logger.LogInformation($"开始加载壁纸预览: {Wallpaper.Title}");
 
-            WallpaperImage?.Dispose();
-            WallpaperImage = await LoadImageAsync(Wallpaper.Url, canvasControl, logger);
-            IsInitialized = true;
+            var bitmap = await LoadImageAsync(Wallpaper.Url, canvasControl, cancellationToken);
+            if (cancellationToken.IsCancellationRequested)
+            {
+                bitmap?.Dispose();
+                return;
+            }
+
+            var oldImage = WallpaperImage;
+            WallpaperImage = bitmap;
+            oldImage?.Dispose();
+            IsInitialized = bitmap is not null;
         }
         catch (Exception ex)
         {
@@ -138,8 +145,6 @@ public partial class DetailViewModel(
         try
         {
             IsDownloading = true;
-            inAppNotificationService.ShowInfo($"开始后台下载壁纸: {Wallpaper.Title}");
-
             logger.LogInformation($"开始后台下载壁纸: {Wallpaper.Title}");
 
             var downloadId = await downloadService.DownloadAsync(Wallpaper, resolution, cancellation);
@@ -186,12 +191,12 @@ public partial class DetailViewModel(
                  CornerRadius);
             if (success)
             {
-                inAppNotificationService.ShowSuccess($"导出壁纸: {Wallpaper.Title}");
+                //发送通知
             }
         }
         catch (Exception ex)
         {
-            inAppNotificationService.ShowError($"导出壁纸失败: {ex.Message}");
+            //发送通知
             logger.LogError(ex, "导出壁纸失败");
         }
         finally
@@ -201,15 +206,30 @@ public partial class DetailViewModel(
     }
 
     #region Private Methods
-    private static async Task<CanvasBitmap> LoadImageAsync(string uri, CanvasControl canvasControl, ILogger<DetailViewModel> logger)
+    private async Task<CanvasBitmap?> LoadImageAsync(string uri, CanvasControl canvasControl, CancellationToken cancellationToken)
     {
         try
         {
+            var cachedPath = await imageCacheService.GetFileFromCacheAsync(uri, cancellationToken);
+            if (cancellationToken.IsCancellationRequested)
+            {
+                return null;
+            }
+
+            if (!string.IsNullOrEmpty(cachedPath))
+            {
+                return await CanvasBitmap.LoadAsync(canvasControl, cachedPath);
+            }
+
             return await CanvasBitmap.LoadAsync(canvasControl, new Uri(uri));
+        }
+        catch (OperationCanceledException)
+        {
+            return null;
         }
         catch (Exception ex)
         {
-            logger.LogError(ex, $"加载图片失败: {ex.Message}");
+            logger.LogError(ex, "加载图片失败: {Message}", ex.Message);
             return null;
         }
     }

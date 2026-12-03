@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 29, 2025",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "O gostinho de Pienza",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Cidade de Pienza, na Toscana, Itália (© zpagistock/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Pienza+na+Toscana&form=hpcapt&mkt=pt-br",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250928_PienzaItaly%22&FORM=HPQUIZ",
+  "hash": "8ef73d57b895672f4875f926ed12a75e",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.PienzaItaly_PT-BR0767999929_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.PienzaItaly_PT-BR0767999929_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.PienzaItaly_PT-BR0767999929_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.PienzaItaly_PT-BR0767999929_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250928",
+    "endDate": "20250929",
+    "fullStartDateTime": "202509280300"
+  },
+  "createdAt": "202509290000",
+  "originalUrlBase": "/th?id=OHR.PienzaItaly_PT-BR0767999929"
+}

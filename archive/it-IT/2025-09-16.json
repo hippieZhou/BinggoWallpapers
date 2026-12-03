@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 17, 2025",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "Ho visto un re?",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Giovane alce maschio nel Parco Nazionale di Denali, Alaska, USA (© Grant Ordelheide/TANDEM Stills + Motion)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Alce+Alaska&form=hpcapt",
+  "description": "Giovane alce maschio nel Parco Nazionale di Denali, Alaska, USA",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250916_YoungMoose%22&FORM=HPQUIZ",
+  "hash": "6b433c9bed4d33219ad1b875a8444230",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.YoungMoose_IT-IT1966102379_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.YoungMoose_IT-IT1966102379_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.YoungMoose_IT-IT1966102379_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.YoungMoose_IT-IT1966102379_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250916",
+    "endDate": "20250917",
+    "fullStartDateTime": "202509162200"
+  },
+  "createdAt": "202509170000",
+  "originalUrlBase": "/th?id=OHR.YoungMoose_IT-IT1966102379"
+}

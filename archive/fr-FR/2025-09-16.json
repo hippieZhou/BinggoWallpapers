@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 17, 2025",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Le souffle calme de la force",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Jeune élan mâle, parc national de Denali, Alaska, États-Unis (© Grant Ordelheide/TANDEM Stills + Motion)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=%C3%A9lan+d%27Alaska&form=hpcapt&filters=HpDate%3a%2220250916_2200%22",
+  "description": "Jeune élan mâle, parc national de Denali, Alaska, États-Unis",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250916_YoungMoose%22&FORM=HPQUIZ",
+  "hash": "df6c9f949e559444810353e7183313d4",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.YoungMoose_FR-FR2257077158_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.YoungMoose_FR-FR2257077158_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.YoungMoose_FR-FR2257077158_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.YoungMoose_FR-FR2257077158_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250916",
+    "endDate": "20250917",
+    "fullStartDateTime": "202509162200"
+  },
+  "createdAt": "202509170000",
+  "originalUrlBase": "/th?id=OHR.YoungMoose_FR-FR2257077158"
+}

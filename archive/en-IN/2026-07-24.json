@@ -1,0 +1,43 @@
+﻿{
+  "date": "Jul 25, 2026",
+  "country": "India",
+  "marketCode": "en-IN",
+  "title": "Into Galicia's hidden arches",
+  "bsTitle": "Into Galicia's hidden arches",
+  "caption": "Praia das Catedrais, Galicia, Spain",
+  "copyright": "Praia das Catedrais, Galicia, Spain (© Tui De Roy/Amazing Aerial Agency/Abobe Stock)",
+  "copyrightOnly": "© Tui De Roy/Amazing Aerial Agency/Abobe Stock",
+  "copyrightLink": "/search?q=Galicia+Spain&form=hpcapt&filters=HpDate%3a%2220260724_1830%22",
+  "description": "In Spain's far northwest, Galicia meets the Atlantic with force—its long coastline carved by waves into cliffs, inlets and wave-cut platforms. Rain-fed hills and dense forests spill towards the sea, creating a landscape that feels closer to Ireland than southern Spain, with shifting skies and a distinctly Atlantic mood.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260724_GaliciaBeach%22&FORM=HPQUIZ",
+  "hash": "02e4be539b644aec3e5f19a3fc53c8a6",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.GaliciaBeach_EN-IN8935924229_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.GaliciaBeach_EN-IN8935924229_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.GaliciaBeach_EN-IN8935924229_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.GaliciaBeach_EN-IN8935924229_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260724",
+    "fullStartDateTime": "202607241830",
+    "endDate": "20260725"
+  },
+  "createdAt": "202607250357",
+  "originalUrlBase": "/th?id=OHR.GaliciaBeach_EN-IN8935924229"
+}

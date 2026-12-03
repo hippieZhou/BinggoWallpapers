@@ -1,25 +1,30 @@
 // Copyright (c) hippieZhou. All rights reserved.
 
 using System.Diagnostics;
-using BinggoWallpapers.Core.DataAccess.Repositories;
+using BinggoWallpapers.Core.DataAccess;
 using BinggoWallpapers.Core.DTOs;
 using BinggoWallpapers.Core.Http.Configuration;
 using BinggoWallpapers.Core.Http.Models;
 using BinggoWallpapers.Core.Http.Services;
 using BinggoWallpapers.Core.Mappers;
+using Microsoft.Data.Sqlite;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
+using Polly;
 
 namespace BinggoWallpapers.Core.Services.Impl;
 
 /// <summary>
-/// 必应壁纸管理服务实现
-/// 提供壁纸收集、查询和统计功能
+/// 基于本地 SQLite（EF Core）的必应壁纸管理服务实现
 /// </summary>
 public class ManagementService(
     IServiceScopeFactory serviceScopeFactory,
+    IDbContextFactory<ApplicationDbContext> dbContextFactory,
     ILogger<ManagementService> logger) : IManagementService
 {
+    private readonly ResiliencePipeline _databaseRetryPipeline = ResilienceConfiguration.CreateDatabaseRetryPipeline();
+
     public async Task RunCollectionAsync(CancellationToken cancellationToken = default)
     {
         var stopwatch = Stopwatch.StartNew();
@@ -27,21 +32,17 @@ public class ManagementService(
         {
             logger.LogInformation("开始执行壁纸收集命令...");
 
-            // 运行壁纸收集服务
             using var scope = serviceScopeFactory.CreateScope();
-            var bingWallpaperService= scope.ServiceProvider.GetRequiredService<IBingWallpaperService>();
-            var collectedWallpapers = await bingWallpaperService.CollectAsync(cancellationToken);
+            var bingWallpaperService = scope.ServiceProvider.GetRequiredService<IBingWallpaperService>();
+            var collectedWallpapers = (await bingWallpaperService.CollectAsync(cancellationToken)).ToList();
 
-            // 处理收集到的壁纸信息，存储到数据库
-            if (collectedWallpapers.Any())
+            if (collectedWallpapers.Count > 0)
             {
                 await ProcessCollectedWallpapersAsync(collectedWallpapers, cancellationToken);
             }
 
             stopwatch.Stop();
-
-            logger.LogInformation("壁纸收集命令执行完成: 总计 {Total}, 耗时 {Duration}ms", collectedWallpapers.Count(), stopwatch.ElapsedMilliseconds);
-
+            logger.LogInformation("壁纸收集命令执行完成: 总计 {Total}, 耗时 {Duration}ms", collectedWallpapers.Count, stopwatch.ElapsedMilliseconds);
         }
         catch (Exception ex)
         {
@@ -57,23 +58,28 @@ public class ManagementService(
         try
         {
             logger.LogInformation("正在获取 {MarketCode} 的最新壁纸信息", marketCode);
-            using var scope = serviceScopeFactory.CreateScope();
-            var wallpaperRepository = scope.ServiceProvider.GetRequiredService<IWallpaperRepository>();
-            var wallpaperEntities = await wallpaperRepository.GetLatestAsync(
-                marketCode, 1, cancellationToken);
-            if (wallpaperEntities.Any() == false)
+            var entity = await _databaseRetryPipeline.ExecuteAsync(async ct =>
+            {
+                await using var dbContext = await dbContextFactory.CreateDbContextAsync(ct);
+                return await dbContext.Wallpapers
+                    .AsNoTracking()
+                    .Where(w => w.MarketCode == marketCode)
+                    .OrderByDescending(w => w.ActualDate)
+                    .FirstOrDefaultAsync(ct);
+            }, cancellationToken);
+
+            if (entity is null)
             {
                 logger.LogWarning("未找到 {MarketCode} 的最新壁纸信息", marketCode);
                 return null;
             }
 
             logger.LogInformation("成功获取 {MarketCode} 的最新壁纸信息", marketCode);
-            return WallpaperMapper.MapToDto(wallpaperEntities.First());
+            return WallpaperMapper.MapToDto(entity);
         }
         catch (Exception ex)
         {
-            logger.LogError(ex, "获取 {MarketCode} 最新壁纸信息时发生错误: {Message}",
-                marketCode, ex.Message);
+            logger.LogError(ex, "获取 {MarketCode} 最新壁纸信息时发生错误: {Message}", marketCode, ex.Message);
             throw;
         }
     }
@@ -84,24 +90,30 @@ public class ManagementService(
         int pageSize = 20,
         CancellationToken cancellationToken = default)
     {
+        ArgumentNullException.ThrowIfNull(market);
         ArgumentOutOfRangeException.ThrowIfNegativeOrZero(pageNumber, nameof(pageNumber));
         ArgumentOutOfRangeException.ThrowIfNegativeOrZero(pageSize, nameof(pageSize));
 
         var marketCode = market.Code;
-
         try
         {
             logger.LogInformation("正在获取 {MarketCode} 的壁纸信息，页码: {PageNumber}，页大小: {PageSize}",
                 marketCode, pageNumber, pageSize);
 
-            using var scope = serviceScopeFactory.CreateScope();
-            var wallpaperRepository = scope.ServiceProvider.GetRequiredService<IWallpaperRepository>();
-            var wallpaperEntities = await wallpaperRepository.GetByMarketCodeAsync(
-                marketCode, pageNumber, pageSize, cancellationToken);
+            var entities = await _databaseRetryPipeline.ExecuteAsync(async ct =>
+            {
+                await using var dbContext = await dbContextFactory.CreateDbContextAsync(ct);
+                return await dbContext.Wallpapers
+                    .AsNoTracking()
+                    .Where(w => w.MarketCode == marketCode)
+                    .OrderByDescending(w => w.ActualDate)
+                    .Skip((pageNumber - 1) * pageSize)
+                    .Take(pageSize)
+                    .ToListAsync(ct);
+            }, cancellationToken);
 
-            logger.LogInformation("成功获取 {MarketCode} 的 {Count} 条壁纸信息", marketCode, wallpaperEntities.Count());
-
-            return wallpaperEntities.Select(WallpaperMapper.MapToDto);
+            logger.LogInformation("成功获取 {MarketCode} 的 {Count} 条壁纸信息", marketCode, entities.Count);
+            return entities.Select(WallpaperMapper.MapToDto);
         }
         catch (Exception ex)
         {
@@ -110,71 +122,36 @@ public class ManagementService(
         }
     }
 
-    public async Task<IEnumerable<MarketInfoDto>> GetSupportedMarketCodesAsync(CancellationToken cancellationToken = default)
+    public Task<IEnumerable<MarketInfoDto>> GetSupportedMarketCodesAsync(CancellationToken cancellationToken = default)
     {
-        try
-        {
-            logger.LogInformation("获取所有支持的市场代码");
-
-            // 获取所有MarketCode枚举值
-            var marketCodes = HTTPConstants.GetSupportedMarketCodes();
-
-            logger.LogInformation("成功获取 {Count} 个市场代码", marketCodes.Length);
-
-            return await Task.FromResult(marketCodes.Select(WallpaperMapper.MapToMarketDto));
-        }
-        catch (Exception ex)
-        {
-            logger.LogError(ex, "获取市场代码时发生错误: {Message}", ex.Message);
-            throw;
-        }
+        var marketCodes = HTTPConstants.GetSupportedMarketCodes();
+        return Task.FromResult<IEnumerable<MarketInfoDto>>(marketCodes.Select(WallpaperMapper.MapToMarketDto).ToArray());
     }
 
-    public async Task<IEnumerable<ResolutionInfoDto>> GetSupportedResolutionsAsync(CancellationToken cancellationToken = default)
+    public Task<IEnumerable<ResolutionInfoDto>> GetSupportedResolutionsAsync(CancellationToken cancellationToken = default)
     {
-        try
-        {
-            logger.LogInformation("获取所有支持的壁纸分辨率");
-
-            // 获取所有ResolutionCode枚举值
-            var resolutionCodes = HTTPConstants.GetSupportedResolutions();
-
-            logger.LogInformation("成功获取 {Count} 个分辨率代码", resolutionCodes.Length);
-
-            return await Task.FromResult(resolutionCodes.Select(WallpaperMapper.ResolutionInfoDto));
-        }
-        catch (Exception ex)
-        {
-            logger.LogError(ex, "获取壁纸分辨率时发生错误: {Message}", ex.Message);
-            throw;
-        }
+        var resolutionCodes = HTTPConstants.GetSupportedResolutions();
+        return Task.FromResult<IEnumerable<ResolutionInfoDto>>(resolutionCodes.Select(WallpaperMapper.ResolutionInfoDto).ToArray());
     }
 
     public async Task<string> GetMoreDetailsAsync(Guid id, CancellationToken cancellationToken = default)
     {
-        using var scope = serviceScopeFactory.CreateScope();
-        var wallpaperRepository = scope.ServiceProvider.GetRequiredService<IWallpaperRepository>();
-        var entity = await wallpaperRepository.GetAsync(id, cancellationToken);
-        return entity is not null ? entity.InfoJson : string.Empty;
+        return await _databaseRetryPipeline.ExecuteAsync(async ct =>
+        {
+            await using var dbContext = await dbContextFactory.CreateDbContextAsync(ct);
+            var infoJson = await dbContext.Wallpapers
+                .AsNoTracking()
+                .Where(x => x.Id == id)
+                .Select(x => x.InfoJson)
+                .FirstOrDefaultAsync(ct);
+            return infoJson ?? string.Empty;
+        }, cancellationToken);
     }
 
-    /// <summary>
-    /// 处理收集到的壁纸信息，存储到数据库
-    /// </summary>
-    /// <param name="collectedWallpapers">收集到的壁纸信息列表</param>
-    /// <param name="cancellationToken">取消令牌</param>
     private async Task ProcessCollectedWallpapersAsync(
-        IEnumerable<CollectedWallpaperInfo> collectedWallpapers,
-        CancellationToken cancellationToken = default)
+        IReadOnlyCollection<CollectedWallpaperInfo> collectedWallpapers,
+        CancellationToken cancellationToken)
     {
-        if (collectedWallpapers.Any() == false)
-        {
-            logger.LogInformation("没有成功的壁纸需要存储");
-            return;
-        }
-
-        logger.LogInformation("开始处理 {Count} 个成功收集的壁纸信息", collectedWallpapers.Count());
-
         var savedCount = 0;
         var skippedCount = 0;
         var errorCount = 0;
@@ -183,9 +160,7 @@ public class ManagementService(
         {
             try
             {
-                // 验证壁纸信息
-                var validationResult = TryValidateWallpaperInfo(collectedWallpaper.WallpaperInfo!, out var errorMessage);
-                if (!validationResult)
+                if (!TryValidateWallpaperInfo(collectedWallpaper.WallpaperInfo, out var errorMessage))
                 {
                     logger.LogWarning("壁纸信息验证失败: {MarketCode} - {Date} - {Error}",
                         collectedWallpaper.MarketCode, collectedWallpaper.CollectionDate.Date, errorMessage);
@@ -193,27 +168,33 @@ public class ManagementService(
                     continue;
                 }
 
-                // 保存到数据库（使用原子性保存，避免重复）
-                var wallpaperEntity = WallpaperMapper.MapToEntity(
+                var entity = WallpaperMapper.MapToEntity(
                     collectedWallpaper.WallpaperInfo,
                     collectedWallpaper.MarketCode,
                     collectedWallpaper.CollectionDate.DateTime);
 
-                using var scope = serviceScopeFactory.CreateScope();
-                var wallpaperRepository = scope.ServiceProvider.GetRequiredService<IWallpaperRepository>();
-                var saved = await wallpaperRepository.SaveIfNotExistsAsync(wallpaperEntity, cancellationToken);
+                var saved = await _databaseRetryPipeline.ExecuteAsync(async ct =>
+                {
+                    await using var dbContext = await dbContextFactory.CreateDbContextAsync(ct);
+                    try
+                    {
+                        await dbContext.Wallpapers.AddAsync(entity, ct);
+                        await dbContext.SaveChangesAsync(ct);
+                        return true;
+                    }
+                    catch (DbUpdateException ex) when (IsUniqueConstraintViolation(ex))
+                    {
+                        return false;
+                    }
+                }, cancellationToken);
 
                 if (saved)
                 {
                     savedCount++;
-                    logger.LogDebug("成功保存壁纸: {MarketCode} - {Title} - {Date}",
-                        collectedWallpaper.MarketCode, wallpaperEntity.Info.Title, collectedWallpaper.CollectionDate.Date);
                 }
                 else
                 {
                     skippedCount++;
-                    logger.LogDebug("壁纸已存在，跳过保存: {MarketCode} - {Title} - {Date}",
-                        collectedWallpaper.MarketCode, wallpaperEntity.Info.Title, collectedWallpaper.CollectionDate.Date);
                 }
             }
             catch (Exception ex)
@@ -255,5 +236,23 @@ public class ManagementService(
 
         errorMessage = string.Empty;
         return true;
+    }
+
+    private static bool IsUniqueConstraintViolation(DbUpdateException ex)
+    {
+        const int SqliteConstraintViolation = 19;
+        const int SqliteConstraintUnique = 2067;
+        const int SqliteConstraintPrimaryKey = 1555;
+
+        if (ex.InnerException is SqliteException sqliteEx)
+        {
+            return sqliteEx.SqliteErrorCode == SqliteConstraintViolation ||
+                   sqliteEx.SqliteExtendedErrorCode == SqliteConstraintUnique ||
+                   sqliteEx.SqliteExtendedErrorCode == SqliteConstraintPrimaryKey;
+        }
+
+        var errorMessage = ex.InnerException?.Message ?? ex.Message;
+        return errorMessage.Contains("UNIQUE constraint failed", StringComparison.OrdinalIgnoreCase) ||
+               errorMessage.Contains("PRIMARY KEY must be unique", StringComparison.OrdinalIgnoreCase);
     }
 }

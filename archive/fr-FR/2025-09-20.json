@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 21, 2025",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Une cathédrale de pierre et de mer",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "L’aiguille et la Porte d’Aval, falaises d’Étretat, Normandie (© Luis Henrique Boucault/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Falaises+d%E2%80%99%C3%89tretat&form=hpcapt&filters=HpDate%3a%2220250920_2200%22",
+  "description": "L’aiguille et la Porte d’Aval, falaises d’Étretat, Normandie",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250920_EtretatBeach%22&FORM=HPQUIZ",
+  "hash": "97a297e3cf5e9b7726577c438f7ce9f6",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.EtretatBeach_FR-FR4685460454_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.EtretatBeach_FR-FR4685460454_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.EtretatBeach_FR-FR4685460454_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.EtretatBeach_FR-FR4685460454_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250920",
+    "endDate": "20250921",
+    "fullStartDateTime": "202509202200"
+  },
+  "createdAt": "202509210000",
+  "originalUrlBase": "/th?id=OHR.EtretatBeach_FR-FR4685460454"
+}

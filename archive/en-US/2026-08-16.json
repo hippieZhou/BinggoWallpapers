@@ -1,0 +1,43 @@
+﻿{
+  "date": "Aug 16, 2026",
+  "country": "UnitedStates",
+  "marketCode": "en-US",
+  "title": "Where swans started a legend",
+  "bsTitle": "Where swans started a legend",
+  "caption": "Ross Errilly Friary, County Galway, Ireland",
+  "copyright": "Ruins of Ross Errilly Friary, County Galway, Ireland (© Maria Janus/Shutterstock)",
+  "copyrightOnly": "© Maria Janus/Shutterstock",
+  "copyrightLink": "/search?q=Ross+Errilly+Friary+Ireland&form=hpcapt&filters=HpDate%3a%2220260816_0700%22",
+  "description": "What do swans, secret hideaways, and a medieval fish tank have in common? They're all part of the story of Ross Errilly Friary. Founded around 1351, this well-preserved Franciscan friary in Ireland is often called Ross Abbey, though it never had an abbot because it was never an abbey.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260816_RossErrillyRuins%22&FORM=HPQUIZ",
+  "hash": "ed8ec5d1b07e4e18b8af0cf6615a159c",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.RossErrillyRuins_EN-US5729358123_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.RossErrillyRuins_EN-US5729358123_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.RossErrillyRuins_EN-US5729358123_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.RossErrillyRuins_EN-US5729358123_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260816",
+    "fullStartDateTime": "202608160700",
+    "endDate": "20260817"
+  },
+  "createdAt": "202608170214",
+  "originalUrlBase": "/th?id=OHR.RossErrillyRuins_EN-US5729358123"
+}

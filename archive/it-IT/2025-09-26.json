@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 27, 2025",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "Cieli immensi...",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Laghi Tank, Alpine Lakes Wilderness, Washington, USA (© Austin Trigg/TANDEM Stills + Motion)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Stato+di+Washington&form=hpcapt",
+  "description": "Laghi Tank, Alpine Lakes Wilderness, Washington, USA",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250926_TankLakes%22&FORM=HPQUIZ",
+  "hash": "f596d12ae57c9452c8fbb32064862b30",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.TankLakes_IT-IT8921224847_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.TankLakes_IT-IT8921224847_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.TankLakes_IT-IT8921224847_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.TankLakes_IT-IT8921224847_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250926",
+    "endDate": "20250927",
+    "fullStartDateTime": "202509262200"
+  },
+  "createdAt": "202509270000",
+  "originalUrlBase": "/th?id=OHR.TankLakes_IT-IT8921224847"
+}

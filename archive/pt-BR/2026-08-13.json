@@ -1,0 +1,43 @@
+﻿{
+  "date": "",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "Desejos à velocidade da luz",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Meteoros Perseidas sobre o Observatório do Teide, Tenerife, Espanha (© Westend61/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=chuva+de+meteoros+Perseidas&form=hpcapt&mkt=pt-br",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260813_PerseidasTenerife%22&FORM=HPQUIZ",
+  "hash": "f84a7df6afe3bcdf2b173d679b10e93c",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.PerseidasTenerife_PT-BR3896657935_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.PerseidasTenerife_PT-BR3896657935_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.PerseidasTenerife_PT-BR3896657935_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.PerseidasTenerife_PT-BR3896657935_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260813",
+    "fullStartDateTime": "202608130300",
+    "endDate": "20260814"
+  },
+  "createdAt": "202608130322",
+  "originalUrlBase": "/th?id=OHR.PerseidasTenerife_PT-BR3896657935"
+}
