@@ -1,0 +1,48 @@
+{
+  "date": "4 de dic de 2026",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "Un lugar duradero para la vida salvaje",
+  "bsTitle": "Un lugar duradero para la vida salvaje",
+  "caption": "Día Internacional del Guepardo",
+  "copyright": "Hembra de guepardo y su cría, Samburu, Kenia (© Andy Rouse/Nature Picture Library)",
+  "copyrightOnly": "© Andy Rouse/Nature Picture Library",
+  "copyrightLink": "/search?q=d%c3%ada+internacional+del+guepardo&form=hpcapt&filters=HpDate%3a%2220261203_2300%22",
+  "description": "Como los animales terrestres más rápidos del mundo, los guepardos están hechos para la velocidad. Su cuerpo esbelto, sus garras semirretráctiles y sus largas patas y cola les ayudan con el equilibrio, la tracción y los giros bruscos. Pueden acelerar de 0 a 97 km/h en solo unos segundos, más rápido que muchos coches deportivos. Los guepardos no rugen: se comunican mediante chirridos, ronroneos, gruñidos y gañidos, y se les puede oír a kilómetros de distancia. Por muy extraordinarios que sean, también son uno de los grandes felinos más amenazados del mundo.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261203_CheetahLove%22&FORM=HPQUIZ",
+  "hash": "d9a8dc8eac452b2288d9b9b643637829",
+  "imageResolutions": [
+    {
+      "resolution": "Standard",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD4K",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261203",
+    "fullStartDateTime": "202612032300",
+    "endDate": "20261204"
+  },
+  "createdAt": "202612040137",
+  "originalUrlBase": "/th?id=OHR.CheetahLove_ES-ES7886653547"
+}

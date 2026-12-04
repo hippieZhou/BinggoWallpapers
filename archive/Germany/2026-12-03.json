@@ -1,0 +1,48 @@
+{
+  "date": "4. Dez.. 2026",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Schnell wie der Blitz",
+  "bsTitle": "Schnell wie der Blitz",
+  "caption": "Internationaler Tag des Geparden",
+  "copyright": "Gepardenweibchen mit Jungtier, Samburu, Kenia (© Andy Rouse/Nature Picture Library)",
+  "copyrightOnly": "© Andy Rouse/Nature Picture Library",
+  "copyrightLink": "/search?q=Internationaler+Tag+des+Geparden&form=hpcapt&filters=HpDate%3a%2220261203_2300%22",
+  "description": "Als die schnellsten Landtiere der Welt sind Geparden auf Geschwindigkeit ausgelegt. Ihre schlanken Körper, halb einziehbaren Krallen sowie ihre langen Beine und Schwänze verleihen ihnen Gleichgewicht, Bodenhaftung und ermöglichen scharfe Kurven. Sie können in nur wenigen Sekunden von 0 auf 100 km/h beschleunigen – schneller als viele Sportwagen. Geparden brüllen nicht, sondern kommunizieren durch Zwitschern, Schnurren, Knurren und Jaulen, das man schon aus kilometerweiter Entfernung hören kann. Trotz ihrer erstaunlichen Fähigkeiten gehören Geparden zu den am stärksten gefährdeten Großkatzen der Welt.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261203_CheetahLove%22&FORM=HPQUIZ",
+  "hash": "80211b840569078bb4e2a5294cb9c570",
+  "imageResolutions": [
+    {
+      "resolution": "Standard",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD4K",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261203",
+    "fullStartDateTime": "202612032300",
+    "endDate": "20261204"
+  },
+  "createdAt": "202612040137",
+  "originalUrlBase": "/th?id=OHR.CheetahLove_DE-DE0745931439"
+}
