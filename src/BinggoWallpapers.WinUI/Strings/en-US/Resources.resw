@@ -153,7 +153,7 @@
     <value>App theme</value>
   </data>
   <data name="SettingsPage_ThemeExpander.Description" xml:space="preserve">
-    <value>Select a theme that suits your mood and preferences. You can choose from dark, light, or system theme.</value>
+    <value>Choose between light, dark, or following the Windows system theme</value>
   </data>
   <data name="SettingsPage_ThemeLight.Content" xml:space="preserve">
     <value>Light</value>
@@ -162,43 +162,49 @@
     <value>Dark</value>
   </data>
   <data name="SettingsPage_ThemeDefault.Content" xml:space="preserve">
-    <value>Use Windows default</value>
+    <value>Follow system</value>
   </data>
   <data name="SettingsPage_LanguageExpander.Header" xml:space="preserve">
     <value>App language</value>
   </data>
   <data name="SettingsPage_LanguageExpander.Description" xml:space="preserve">
-    <value>Select the language for the app to display. The app needs to be restarted for the change to take effect.</value>
+    <value>Choose the display language for the interface (requires app restart)</value>
   </data>
   <data name="SettingsPage_LanguageZhCN.Content" xml:space="preserve">
-    <value>Simplified Chinese</value>
+    <value>简体中文</value>
   </data>
   <data name="SettingsPage_LanguageEnUS.Content" xml:space="preserve">
     <value>English (United States)</value>
+  </data>
+  <data name="SettingsPage_GeneralSection.Text" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="SettingsPage_StorageSection.Text" xml:space="preserve">
+    <value>Storage &amp; data</value>
   </data>
   <data name="SettingsPage_AdvancedSection.Text" xml:space="preserve">
     <value>Advanced</value>
   </data>
   <data name="SettingsPage_StartupExpander.Header" xml:space="preserve">
-    <value>Startup</value>
+    <value>Launch at startup</value>
   </data>
   <data name="SettingsPage_StartupExpander.Description" xml:space="preserve">
-    <value>Set the app to run automatically when the system starts</value>
+    <value>Automatically start the app when you sign in to Windows</value>
   </data>
   <data name="SettingsPage_SyncCard.Header" xml:space="preserve">
-    <value>Sync data</value>
+    <value>Sync archive data</value>
   </data>
   <data name="SettingsPage_SyncCard.Description" xml:space="preserve">
-    <value>Get the archived dataset maintained by the author</value>
+    <value>Sync historical wallpaper metadata from the GitHub archive repository</value>
   </data>
   <data name="SettingsPage_SyncButton.Content" xml:space="preserve">
-    <value>Sync</value>
+    <value>Sync now</value>
   </data>
   <data name="SettingsPage_DownloadExpander.Header" xml:space="preserve">
-    <value>Image download</value>
+    <value>Download location</value>
   </data>
   <data name="SettingsPage_DownloadExpander.Description" xml:space="preserve">
-    <value>Download and save images to your local device for easy access</value>
+    <value>Choose the local folder where downloaded wallpapers are saved</value>
   </data>
   <data name="SettingsPage_DownloadChangeButton.Content" xml:space="preserve">
     <value>Change</value>
@@ -207,46 +213,52 @@
     <value>Reset</value>
   </data>
   <data name="SettingsPage_LogExpander.Header" xml:space="preserve">
-    <value>App logs</value>
+    <value>Diagnostic logs</value>
   </data>
   <data name="SettingsPage_LogExpander.Description" xml:space="preserve">
-    <value>Records the app's feature updates, bug fixes, and optimizations</value>
+    <value>Record runtime diagnostics and error logs to help troubleshoot issues</value>
   </data>
   <data name="SettingsPage_LogClearButton.Content" xml:space="preserve">
-    <value>Clear</value>
+    <value>Clear logs</value>
   </data>
   <data name="SettingsPage_TrayIconExpander.Header" xml:space="preserve">
     <value>System tray icon</value>
   </data>
   <data name="SettingsPage_TrayIconExpander.Description" xml:space="preserve">
-    <value>Display the app icon in the system tray for quick access</value>
+    <value>Keep the app accessible in the system tray when closing the window</value>
   </data>
   <data name="SettingsPage_DefaultMarketCard.Header" xml:space="preserve">
-    <value>Default Region</value>
+    <value>Wallpaper region</value>
   </data>
   <data name="SettingsPage_DefaultMarketCard.Description" xml:space="preserve">
-    <value>Select the default wallpaper region, which affects the wallpaper content displayed on the home page</value>
+    <value>Choose the country or region for daily Bing wallpapers</value>
   </data>
   <data name="SettingsPage_AboutSection.Text" xml:space="preserve">
     <value>About</value>
   </data>
   <data name="SettingsPage_AboutExpander.Description" xml:space="preserve">
-    <value>© 2025. All rights reserved.</value>
+    <value>© 2025–2026 hippieZhou. All rights reserved.</value>
   </data>
   <data name="SettingsPage_CloneRepoCard.Header" xml:space="preserve">
-    <value>Clone repository</value>
+    <value>Source repository</value>
+  </data>
+  <data name="SettingsPage_CloneRepoCard.Description" xml:space="preserve">
+    <value>Click to copy the Git clone command</value>
   </data>
   <data name="SettingsPage_FeedbackCard.Header" xml:space="preserve">
-    <value>Feedback</value>
+    <value>Send feedback</value>
+  </data>
+  <data name="SettingsPage_FeedbackCard.Description" xml:space="preserve">
+    <value>Report an issue or suggest a feature via email</value>
   </data>
   <data name="SettingsPage_DependenciesCard.Header" xml:space="preserve">
-    <value>Dependencies &amp; References</value>
+    <value>Open-source dependencies</value>
   </data>
   <data name="SettingsPage_DisclaimerCard.Header" xml:space="preserve">
     <value>THIS CODE AND INFORMATION IS PROVIDED 'AS IS' WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY AND/OR FITNESS FOR A PARTICULAR PURPOSE.</value>
   </data>
   <data name="SettingsPage_PrivacyStatementLink.Content" xml:space="preserve">
-    <value>Application Privacy Statement</value>
+    <value>Privacy statement</value>
   </data>
   <data name="DownloadPage_MoreOptions.ToolTipService.ToolTip" xml:space="preserve">
     <value>More Options</value>
@@ -276,13 +288,16 @@
     <value>Please go to the wallpaper details page to download</value>
   </data>
   <data name="CustomFooter_Message.Text" xml:space="preserve">
-    <value>No wallpaper yet</value>
+    <value>No wallpapers yet</value>
   </data>
   <data name="CustomFooter_Action.Text" xml:space="preserve">
-    <value>Click the refresh button to get the latest wallpapers.</value>
+    <value>Refresh to fetch the latest daily wallpapers.</value>
   </data>
   <data name="CustomFooter_Loading.Text" xml:space="preserve">
-    <value>Data loading...</value>
+    <value>Loading wallpapers...</value>
+  </data>
+  <data name="CustomFooter_RefreshButton.Text" xml:space="preserve">
+    <value>Refresh</value>
   </data>
   <data name="LoadingButton_Action.ToolTipService.ToolTip" xml:space="preserve">
     <value>Fetch data</value>
@@ -346,5 +361,47 @@
   </data>
   <data name="DownloadProgressList_Clear.Text" xml:space="preserve">
     <value>Clear history</value>
+  </data>
+  <data name="TitleBarActions_QuickActionsButton.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Downloads and countries</value>
+  </data>
+  <data name="TitleBarActions_DownloadsTab.Text" xml:space="preserve">
+    <value>Downloads</value>
+  </data>
+  <data name="TitleBarActions_CountriesTab.Text" xml:space="preserve">
+    <value>Countries</value>
+  </data>
+  <data name="TitleBarActions_ManageDownloads.Content" xml:space="preserve">
+    <value>Manage wallpapers</value>
+  </data>
+  <data name="TitleBarActions_SettingsButton.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="SettingsDialog.Title" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="SettingsDialog.CloseButtonText" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="RestartDialog_Title" xml:space="preserve">
+    <value>Restart required</value>
+  </data>
+  <data name="RestartDialog_Content" xml:space="preserve">
+    <value>The language setting has changed and requires restarting the app to take effect. Would you like to restart now?</value>
+  </data>
+  <data name="RestartDialog_PrimaryButton" xml:space="preserve">
+    <value>Restart now</value>
+  </data>
+  <data name="RestartDialog_CloseButton" xml:space="preserve">
+    <value>Later</value>
+  </data>
+  <data name="SettingsPage_CacheExpander.Header" xml:space="preserve">
+    <value>Image cache</value>
+  </data>
+  <data name="SettingsPage_CacheExpander.Description" xml:space="preserve">
+    <value>Cache viewed wallpaper images locally for faster loading and smoother transitions</value>
+  </data>
+  <data name="SettingsPage_CacheClearButton.Content" xml:space="preserve">
+    <value>Clear cache</value>
   </data>
 </root>

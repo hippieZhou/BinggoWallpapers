@@ -1,0 +1,43 @@
+﻿{
+  "date": "",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "Abóboras que contam histórias",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Fazenda de abóboras na Carolina do Norte, EUA (© Matthew H Irvin/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=planta%c3%a7%c3%a3o+de+ab%c3%b3boras&form=hpcapt&mkt=pt-br",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251026_PumpkinFarm%22&FORM=HPQUIZ",
+  "hash": "e27603216b397971b9031ffcf069a2a9",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.PumpkinFarm_PT-BR8901400722_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.PumpkinFarm_PT-BR8901400722_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.PumpkinFarm_PT-BR8901400722_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.PumpkinFarm_PT-BR8901400722_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251026",
+    "fullStartDateTime": "202510260300",
+    "endDate": "20251027"
+  },
+  "createdAt": "202510270245",
+  "originalUrlBase": "/th?id=OHR.PumpkinFarm_PT-BR8901400722"
+}

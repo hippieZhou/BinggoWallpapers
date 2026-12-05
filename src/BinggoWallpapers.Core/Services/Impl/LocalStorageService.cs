@@ -10,13 +10,13 @@ public class LocalStorageService : ILocalStorageService
     public async Task<T> ReadAsync<T>(string folderPath, string fileName)
     {
         var path = Path.Combine(folderPath, fileName);
-        if (File.Exists(path))
+        if (!File.Exists(path))
         {
-            var json = File.ReadAllText(path);
-            return await Json.ToObjectAsync<T>(json);
+            return default;
         }
 
-        return default;
+        var json = await File.ReadAllTextAsync(path, Encoding.UTF8);
+        return Json.ToObject<T>(json);
     }
 
     public async Task SaveAsync<T>(string folderPath, string fileName, T content)
@@ -26,8 +26,8 @@ public class LocalStorageService : ILocalStorageService
             Directory.CreateDirectory(folderPath);
         }
 
-        var fileContent = await Json.StringifyAsync(content);
-        File.WriteAllText(Path.Combine(folderPath, fileName), fileContent, Encoding.UTF8);
+        var fileContent = Json.Stringify(content);
+        await File.WriteAllTextAsync(Path.Combine(folderPath, fileName), fileContent, Encoding.UTF8);
     }
 
     public void Delete(string folderPath, string fileName)

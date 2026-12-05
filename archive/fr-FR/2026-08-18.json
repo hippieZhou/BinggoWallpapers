@@ -1,0 +1,43 @@
+﻿{
+  "date": "19 août 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Un chemin entre les vagues",
+  "bsTitle": "Un chemin entre les vagues",
+  "caption": "Whytecliff Park, West Vancouver, Colombie-Britannique, Canada",
+  "copyright": "Whytecliff Park, West Vancouver, Colombie-Britannique, Canada (© Aolin Chen/Getty Images)",
+  "copyrightOnly": "© Aolin Chen/Getty Images",
+  "copyrightLink": "/search?q=Whytecliff+Park+Colombie-Britannique&form=hpcapt&filters=HpDate%3a%2220260818_2200%22",
+  "description": "À marée basse, la nature trace ici un chemin éphémère. Depuis Whytecliff Park, sur la côte de West Vancouver (Canada), une bande rocheuse émerge progressivement et relie le rivage à Whyte Islet. Quelques heures plus tard, l’océan reprend discrètement possession du passage. Cette traversée exige prudence et respect, car les pierres humides rappellent que le paysage demeure vivant. Au terme de la traversée, la récompense est saisissante\u202F: une vue dégagée sur la plage, les eaux du détroit et les maisons accrochées aux collines de Gleneagles.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260818_WhyteCliffP%22&FORM=HPQUIZ",
+  "hash": "19a58b61a3f4208d5579375f2be5963c",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.WhyteCliffP_FR-FR1858775924_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.WhyteCliffP_FR-FR1858775924_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.WhyteCliffP_FR-FR1858775924_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.WhyteCliffP_FR-FR1858775924_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260818",
+    "fullStartDateTime": "202608182200",
+    "endDate": "20260819"
+  },
+  "createdAt": "202608190213",
+  "originalUrlBase": "/th?id=OHR.WhyteCliffP_FR-FR1858775924"
+}

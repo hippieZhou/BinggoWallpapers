@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 20, 2025",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "O’zapft is!",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Hacker-Festzelt auf dem Oktoberfest, München, Bayern (© Westend61/Getty Images Plus)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Oktoberfest+M%C3%BCnchen&form=hpcapt&filters=HpDate%3a%2220250919_2200%22",
+  "description": "Hacker-Festzelt auf dem Oktoberfest, München, Bayern",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250919_OktoberfestHackerFestzelt%22&FORM=HPQUIZ",
+  "hash": "8e60ba714b1b5df1d5330ad8c8ce9ebf",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.OktoberfestHackerFestzelt_DE-DE2583035265_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.OktoberfestHackerFestzelt_DE-DE2583035265_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.OktoberfestHackerFestzelt_DE-DE2583035265_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.OktoberfestHackerFestzelt_DE-DE2583035265_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250919",
+    "endDate": "20250920",
+    "fullStartDateTime": "202509192200"
+  },
+  "createdAt": "202509200000",
+  "originalUrlBase": "/th?id=OHR.OktoberfestHackerFestzelt_DE-DE2583035265"
+}

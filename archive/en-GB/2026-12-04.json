@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 4, 2026",
+  "country": "UnitedKingdom",
+  "marketCode": "en-GB",
+  "title": "A lasting spot in the wild",
+  "bsTitle": "A lasting spot in the wild",
+  "caption": "International Cheetah Day",
+  "copyright": "Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)",
+  "copyrightOnly": "© Andy Rouse/Nature Picture Library",
+  "copyrightLink": "/search?q=international+cheetah+day&form=hpcapt&filters=HpDate%3a%2220261204_0000%22",
+  "description": "As the world's fastest land animals, cheetahs are built for speed. Their slender bodies, semi-retractable claws, long legs and tails help with balance, traction and sharp turns. They can accelerate from 0–60 mph in just a few seconds – faster than many sports cars. Cheetahs don't roar; instead, they communicate through chirps, purrs, growls and yelps. As remarkable as cheetahs are, they're also among the world's most threatened big cats.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261204_CheetahLove%22&FORM=HPQUIZ",
+  "hash": "47cdebbb4e21b5cb5094404926304476",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-GB3627847747_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-GB3627847747_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-GB3627847747_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-GB3627847747_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-GB3627847747_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261204",
+    "fullStartDateTime": "202612040000",
+    "endDate": "20261205"
+  },
+  "createdAt": "202612040137",
+  "originalUrlBase": "/th?id=OHR.CheetahLove_EN-GB3627847747"
+}

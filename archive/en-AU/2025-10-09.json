@@ -1,0 +1,43 @@
+﻿{
+  "date": "Oct 10, 2025",
+  "country": "Australia",
+  "marketCode": "en-AU",
+  "title": "Info",
+  "bsTitle": "Info",
+  "caption": "Pillars of Creation",
+  "copyright": "The Pillars of Creation viewed by the James Webb Space Telescope (© NASA)",
+  "copyrightOnly": "© NASA",
+  "copyrightLink": "/search?q=Pillars+of+Creation&form=hpcapt&filters=HpDate%3a%2220251009_0700%22",
+  "description": "Picture clouds—not drifting across our skies, but stretching across space itself, cradling the birth of new stars. That's exactly what NASA's James Webb Space Telescope has revealed in its view of the Pillars of Creation—shown here—with colours and details unlike anything seen before.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251009_WebbPillars%22&FORM=HPQUIZ",
+  "hash": "38e756070cd56ea2084ac949df05cc1e",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.WebbPillars_ROW9564633470_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.WebbPillars_ROW9564633470_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.WebbPillars_ROW9564633470_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.WebbPillars_ROW9564633470_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251009",
+    "endDate": "20251010",
+    "fullStartDateTime": "202510090700"
+  },
+  "createdAt": "202510150000",
+  "originalUrlBase": "/th?id=OHR.WebbPillars_ROW9564633470"
+}

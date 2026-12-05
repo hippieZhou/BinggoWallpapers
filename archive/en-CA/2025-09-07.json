@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep. 8, 2025",
+  "country": "Canada",
+  "marketCode": "en-CA",
+  "title": "Pastel dreams and still waters",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Gdańsk on the banks of the Motława river, Poland (© Oscar Dominguez/TANDEM Stills + Motion)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Gdansk+poland&form=hpcapt&filters=HpDate%3a%2220250907_0400%22",
+  "description": "Gdańsk on the banks of the Motława river, Poland",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250907_BlueGdansk%22&FORM=HPQUIZ",
+  "hash": "456e38c8962382b9229880ec342ffc84",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BlueGdansk_EN-CA5626237578_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BlueGdansk_EN-CA5626237578_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BlueGdansk_EN-CA5626237578_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BlueGdansk_EN-CA5626237578_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250907",
+    "endDate": "20250908",
+    "fullStartDateTime": "202509070400"
+  },
+  "createdAt": "202509080000",
+  "originalUrlBase": "/th?id=OHR.BlueGdansk_EN-CA5626237578"
+}

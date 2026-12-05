@@ -1,0 +1,43 @@
+﻿{
+  "date": "Oct. 4, 2025",
+  "country": "Canada",
+  "marketCode": "en-CA",
+  "title": "All art, all night",
+  "bsTitle": "All art, all night",
+  "caption": "Nuit Blanche Toronto",
+  "copyright": "'Inside Out' by JR at the Nathan Phillips Square, Nuit Blanche 2015, Toronto (© Melissa Renwick/Contributor/Getty Images)",
+  "copyrightOnly": "© Melissa Renwick/Contributor/Getty Images",
+  "copyrightLink": "/search?q=Nuit+Blanche+Toronto&form=hpcapt&filters=HpDate%3a%2220251004_0400%22",
+  "description": "Hit pause on your plans—tonight, Toronto trades the usual nightlife for art you can walk through. Nuit Blanche Toronto returns for its 19th edition, taking place overnight from October 4 into the morning of October 5. This year, the cultural event invites artists to 'translate the city' by exploring the intersections of language, history and identity within an ever-evolving urban landscape. Artist Ellen Pau's 'The Eye of Wisdom' appears as a large-scale projection incorporating Hong Kong Sign Language as a public love letter. Head downtown and explore curator Charlene K. Lau's 'Poetic Justice,' which delves into land, treaties and the city's layered past. Look up and you might spot Cassils' project 'Undersight,' flashing 'deemed suspect' words into the evening sky using Morse code just like a Bat-Signal.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251004_InsideOutNB%22&FORM=HPQUIZ",
+  "hash": "4ab81b4f4581863f3fa20de2a7563b10",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.InsideOutNB_EN-CA6818912564_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.InsideOutNB_EN-CA6818912564_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.InsideOutNB_EN-CA6818912564_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.InsideOutNB_EN-CA6818912564_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251004",
+    "endDate": "20251005",
+    "fullStartDateTime": "202510040400"
+  },
+  "createdAt": "202510050000",
+  "originalUrlBase": "/th?id=OHR.InsideOutNB_EN-CA6818912564"
+}

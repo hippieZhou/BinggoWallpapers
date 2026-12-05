@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 29, 2025",
+  "country": "China",
+  "marketCode": "zh-CN",
+  "title": "彩虹骑行与宁静氛围",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "豪滕镇的彩虹屋, 荷兰 (© George Pachantouris/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=%e8%b1%aa%e6%bb%95%e9%95%87%e8%8d%b7%e5%85%b0&form=hpcapt&mkt=zh-cn",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250928_HoutenHouses%22&FORM=HPQUIZ",
+  "hash": "2ba0847a55fa1d24bb9447f0bdc6f9a3",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.HoutenHouses_ZH-CN6776452438_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.HoutenHouses_ZH-CN6776452438_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.HoutenHouses_ZH-CN6776452438_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.HoutenHouses_ZH-CN6776452438_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250928",
+    "endDate": "20250929",
+    "fullStartDateTime": "202509281600"
+  },
+  "createdAt": "202509290000",
+  "originalUrlBase": "/th?id=OHR.HoutenHouses_ZH-CN6776452438"
+}

@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "La Valletta al risveglio",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "La Valletta, città storica, Malta (© RudyBalasko/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=La+Valletta+Malta&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261201_ValettaSunrise%22&FORM=HPQUIZ",
+  "hash": "c75d9af0553de1525c3e79b15267e50d",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_IT-IT6961262669_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_IT-IT6961262669_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_IT-IT6961262669_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_IT-IT6961262669_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_IT-IT6961262669_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261201",
+    "fullStartDateTime": "202612012300",
+    "endDate": "20261202"
+  },
+  "createdAt": "202612022214",
+  "originalUrlBase": "/th?id=OHR.ValettaSunrise_IT-IT6961262669"
+}

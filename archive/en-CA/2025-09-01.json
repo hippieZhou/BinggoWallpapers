@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep. 2, 2025",
+  "country": "Canada",
+  "marketCode": "en-CA",
+  "title": "From volcanic roots to river routes",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Calcite Springs Overlook and Yellowstone River, Yellowstone National Park, Wyoming (© Rebecca L. Latson/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Yellowstone+National+Park&form=hpcapt&filters=HpDate%3a%2220250901_0400%22",
+  "description": "Calcite Springs Overlook and Yellowstone River, Yellowstone National Park, Wyoming",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250901_YellowstoneRiver%22&FORM=HPQUIZ",
+  "hash": "eb53e72451014e23cdf331afd6f008bd",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.YellowstoneRiver_EN-CA9627036432_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.YellowstoneRiver_EN-CA9627036432_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.YellowstoneRiver_EN-CA9627036432_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.YellowstoneRiver_EN-CA9627036432_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250901",
+    "endDate": "20250902",
+    "fullStartDateTime": "202509010400"
+  },
+  "createdAt": "202509020000",
+  "originalUrlBase": "/th?id=OHR.YellowstoneRiver_EN-CA9627036432"
+}

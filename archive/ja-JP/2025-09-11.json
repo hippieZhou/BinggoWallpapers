@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 12, 2025",
+  "country": "Japan",
+  "marketCode": "ja-JP",
+  "title": "今日は宇宙の日",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "種子島宇宙センター, 鹿児島県 (© norinori303/Adobe Stock)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=%E7%A8%AE%E5%AD%90%E5%B3%B6%E5%AE%87%E5%AE%99%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC&form=hpcapt&filters=HpDate%3a%2220250911_1500%22",
+  "description": "種子島宇宙センター, 鹿児島県",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250911_SpaceDay2025%22&FORM=HPQUIZ",
+  "hash": "6d11ee8a79381e323d9970582f974681",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SpaceDay2025_JA-JP8112086826_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SpaceDay2025_JA-JP8112086826_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SpaceDay2025_JA-JP8112086826_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SpaceDay2025_JA-JP8112086826_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250911",
+    "endDate": "20250912",
+    "fullStartDateTime": "202509111500"
+  },
+  "createdAt": "202509120000",
+  "originalUrlBase": "/th?id=OHR.SpaceDay2025_JA-JP8112086826"
+}

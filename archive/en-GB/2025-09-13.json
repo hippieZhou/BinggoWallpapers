@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 14, 2025",
+  "country": "UnitedKingdom",
+  "marketCode": "en-GB",
+  "title": "Moss and mist",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "A waterfall in Olympic National Park, Washington, United States (© Chris Moore/TANDEM Stills + Motion)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Olympic+National+Park+Washington&form=hpcapt&filters=HpDate%3a%2220250913_2300%22",
+  "description": "A waterfall in Olympic National Park, Washington, United States",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250913_HohWaterfall%22&FORM=HPQUIZ",
+  "hash": "06e653ce2811309c1ac3c97911dd6db7",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.HohWaterfall_EN-GB2323691969_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.HohWaterfall_EN-GB2323691969_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.HohWaterfall_EN-GB2323691969_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.HohWaterfall_EN-GB2323691969_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250913",
+    "endDate": "20250914",
+    "fullStartDateTime": "202509132300"
+  },
+  "createdAt": "202509140000",
+  "originalUrlBase": "/th?id=OHR.HohWaterfall_EN-GB2323691969"
+}

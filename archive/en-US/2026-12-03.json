@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 3, 2026",
+  "country": "UnitedStates",
+  "marketCode": "en-US",
+  "title": "Rooted in history",
+  "bsTitle": "Rooted in history",
+  "caption": "Indian banyan tree on ruin, Rajasthan, India",
+  "copyright": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)",
+  "copyrightOnly": "© Vincent Grafhorst/Minden Pictures",
+  "copyrightLink": "/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261203_0800%22",
+  "description": "Deep within Ranthambore National Park, Indian banyan trees take root. Let the other trees grow from the ground up; banyan seeds sprout on branches, buildings, or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over huge areas, providing fruit and shelter for wildlife, and welcome shade for people.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261203_FicasBenghalensis%22&FORM=HPQUIZ",
+  "hash": "124bbf1f32fca2f9cc8f5bf188f6885c",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261203",
+    "fullStartDateTime": "202612030800",
+    "endDate": "20261204"
+  },
+  "createdAt": "202612040137",
+  "originalUrlBase": "/th?id=OHR.FicasBenghalensis_EN-US7128870149"
+}

@@ -1,0 +1,186 @@
+<Page
+    x:Class="BinggoWallpapers.WinUI.Views.Pages.HomePage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:animations="using:CommunityToolkit.WinUI.Animations"
+    xmlns:appControls="using:BinggoWallpapers.WinUI.Controls"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:dto="using:BinggoWallpapers.Core.DTOs"
+    xmlns:i="using:Microsoft.Xaml.Interactivity"
+    xmlns:local="using:BinggoWallpapers.WinUI.Views.Pages"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:uc="using:BinggoWallpapers.WinUI.Views.Controls"
+    xmlns:ui="using:CommunityToolkit.WinUI"
+    mc:Ignorable="d">
+
+    <Page.Resources>
+        <!--  Fluent Design 2 elevated floating action button style  -->
+        <Style
+            x:Key="FloatingActionButtonStyle"
+            BasedOn="{StaticResource DefaultButtonStyle}"
+            TargetType="Button">
+            <Setter Property="Width" Value="44" />
+            <Setter Property="Height" Value="44" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="CornerRadius" Value="22" />
+            <Setter Property="Background" Value="{ThemeResource AcrylicBackgroundFillColorDefaultBrush}" />
+            <Setter Property="BorderBrush" Value="{ThemeResource ControlElevationBorderBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+        </Style>
+    </Page.Resources>
+
+    <i:Interaction.Behaviors>
+        <i:EventTriggerBehavior EventName="Loaded">
+            <i:InvokeCommandAction Command="{x:Bind ViewModel.LoadedCommand}" />
+        </i:EventTriggerBehavior>
+    </i:Interaction.Behaviors>
+
+    <Grid x:Name="RootGrid">
+        <!--  Non-shifting loading indicator  -->
+        <ProgressBar
+            Height="3"
+            VerticalAlignment="Bottom"
+            Canvas.ZIndex="10"
+            IsHitTestVisible="False"
+            IsIndeterminate="{x:Bind ViewModel.IsLoading, Mode=OneWay}"
+            Visibility="{x:Bind ViewModel.IsLoading, Mode=OneWay}" />
+
+        <!--  Unified page scroll container hosting Hero, ItemsView, and Footer  -->
+        <ScrollViewer
+            x:Name="PageScrollViewer"
+            HorizontalScrollBarVisibility="Disabled"
+            HorizontalScrollMode="Disabled"
+            VerticalScrollBarVisibility="Auto"
+            VerticalScrollMode="Enabled"
+            ViewChanged="OnPageScrollViewerViewChanged"
+            ZoomMode="Disabled">
+            <StackPanel
+                x:Name="PageContentPanel"
+                Padding="24,8,24,40"
+                Spacing="16">
+                <uc:HeroBanner
+                    x:Name="HeroHeader"
+                    Title="{x:Bind local:HomePage.FormatDateTime(ViewModel.Today.Fullstartdate), Mode=OneWay}"
+                    Height="320"
+                    Source="{x:Bind ViewModel.Today.Url, Mode=OneWay}"
+                    Subtitle="{x:Bind ViewModel.Today.Title, Mode=OneWay}"
+                    Tapped="OnHeroHeaderTapped" />
+
+                <appControls:AdaptiveItemsView
+                    x:Name="GalleryView"
+                    HorizontalAlignment="Stretch"
+                    ColumnSpacing="12"
+                    DesiredWidth="280"
+                    DisableInternalScrolling="True"
+                    ItemAspectRatio="1.7778"
+                    ItemClickCommand="{x:Bind ViewModel.WallpaperSelectedCommand}"
+                    ItemsSource="{x:Bind ViewModel.Wallpapers, Mode=OneWay}"
+                    RowSpacing="12"
+                    SelectedItem="{x:Bind ViewModel.SelectedWallpaper, Mode=OneWay}"
+                    SelectionMode="None">
+                    <appControls:AdaptiveItemsView.ItemTemplate>
+                        <DataTemplate x:DataType="dto:WallpaperInfoDto">
+                            <ItemContainer CornerRadius="{ThemeResource OverlayCornerRadius}">
+                                <uc:WallpaperCard Model="{x:Bind}" />
+                            </ItemContainer>
+                        </DataTemplate>
+                    </appControls:AdaptiveItemsView.ItemTemplate>
+                </appControls:AdaptiveItemsView>
+
+                <uc:GalleryFooter
+                    Margin="0,8,0,0"
+                    IsEmpty="{x:Bind ViewModel.IsEmpty, Mode=OneWay}"
+                    IsLoading="{x:Bind ViewModel.IsLoading, Mode=OneWay}"
+                    RefreshCommand="{x:Bind ViewModel.RefreshCommand}" />
+            </StackPanel>
+        </ScrollViewer>
+
+        <!--  Floating action controls  -->
+        <StackPanel
+            x:Name="FloatingActionsPanel"
+            Margin="0,0,24,24"
+            HorizontalAlignment="Right"
+            VerticalAlignment="Bottom"
+            Spacing="8">
+            <StackPanel.ChildrenTransitions>
+                <TransitionCollection>
+                    <RepositionThemeTransition IsStaggeringEnabled="False" />
+                </TransitionCollection>
+            </StackPanel.ChildrenTransitions>
+
+            <Button
+                x:Name="RefreshButton"
+                ui:VisualExtensions.NormalizedCenterPoint="0.5,0.5"
+                AutomationProperties.Name="Refresh wallpapers"
+                Command="{x:Bind ViewModel.RefreshCommand}"
+                Content="{ui:FontIcon Glyph=&#xE72C;,
+                                      FontSize=16}"
+                Style="{StaticResource FloatingActionButtonStyle}"
+                ToolTipService.ToolTip="Refresh"
+                Translation="0,0,32">
+                <Button.Shadow>
+                    <ThemeShadow />
+                </Button.Shadow>
+                <animations:Implicit.ShowAnimations>
+                    <animations:TranslationAnimation
+                        EasingMode="EaseOut"
+                        EasingType="Cubic"
+                        From="0,16,0"
+                        To="0,0,0"
+                        Duration="0:0:0.25" />
+                    <animations:ScaleAnimation
+                        EasingMode="EaseOut"
+                        EasingType="Cubic"
+                        From="0.85"
+                        To="1"
+                        Duration="0:0:0.25" />
+                    <animations:OpacityAnimation
+                        EasingMode="EaseOut"
+                        EasingType="Cubic"
+                        From="0"
+                        To="1"
+                        Duration="0:0:0.25" />
+                </animations:Implicit.ShowAnimations>
+            </Button>
+        </StackPanel>
+
+        <!--  Adaptive responsive states (Fluent Design 2 breakpoints)  -->
+        <VisualStateManager.VisualStateGroups>
+            <VisualStateGroup x:Name="WindowSizeStates">
+                <VisualState x:Name="WideLayout">
+                    <VisualState.StateTriggers>
+                        <AdaptiveTrigger MinWindowWidth="1400" />
+                    </VisualState.StateTriggers>
+                    <VisualState.Setters>
+                        <Setter Target="PageContentPanel.Padding" Value="36,8,36,48" />
+                        <Setter Target="PageContentPanel.Spacing" Value="20" />
+                        <Setter Target="HeroHeader.Height" Value="400" />
+                        <Setter Target="FloatingActionsPanel.Margin" Value="0,0,32,32" />
+                    </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="MediumLayout">
+                    <VisualState.StateTriggers>
+                        <AdaptiveTrigger MinWindowWidth="900" />
+                    </VisualState.StateTriggers>
+                    <VisualState.Setters>
+                        <Setter Target="PageContentPanel.Padding" Value="24,8,24,40" />
+                        <Setter Target="PageContentPanel.Spacing" Value="16" />
+                        <Setter Target="HeroHeader.Height" Value="320" />
+                        <Setter Target="FloatingActionsPanel.Margin" Value="0,0,24,24" />
+                    </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="CompactLayout">
+                    <VisualState.StateTriggers>
+                        <AdaptiveTrigger MinWindowWidth="0" />
+                    </VisualState.StateTriggers>
+                    <VisualState.Setters>
+                        <Setter Target="PageContentPanel.Padding" Value="16,4,16,32" />
+                        <Setter Target="PageContentPanel.Spacing" Value="12" />
+                        <Setter Target="HeroHeader.Height" Value="240" />
+                        <Setter Target="FloatingActionsPanel.Margin" Value="0,0,16,16" />
+                    </VisualState.Setters>
+                </VisualState>
+            </VisualStateGroup>
+        </VisualStateManager.VisualStateGroups>
+    </Grid>
+</Page>

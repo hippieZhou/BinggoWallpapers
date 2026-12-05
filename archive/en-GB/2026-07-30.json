@@ -1,0 +1,43 @@
+﻿{
+  "date": "Jul 31, 2026",
+  "country": "UnitedKingdom",
+  "marketCode": "en-GB",
+  "title": "Trailing through time",
+  "bsTitle": "Trailing through time",
+  "caption": "Virginia Creeper Trail, Damascus, Virginia, United States",
+  "copyright": "Aerial view of the Virginia Creeper Trail, Damascus, Virginia, United States (© Eifel Kreutz/Getty Images)",
+  "copyrightOnly": "© Eifel Kreutz/Getty Images",
+  "copyrightLink": "/search?q=Virginia+Creeper+Trail&form=hpcapt&filters=HpDate%3a%2220260730_2300%22",
+  "description": "Some railways retire. The Virginia Creeper Trail in the United States simply changed gears. Stretching 34.3 miles through southwest Virginia, this trail follows a former rail line once used to haul lumber and iron ore through the Appalachian Mountains. Its unusual name traces back to the steam locomotives that laboured up steep grades in the early 1900s.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260730_VirginiaTrail%22&FORM=HPQUIZ",
+  "hash": "8657687a0a42ba0ea785ba7348d3c0e8",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.VirginiaTrail_EN-GB6394833598_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.VirginiaTrail_EN-GB6394833598_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.VirginiaTrail_EN-GB6394833598_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.VirginiaTrail_EN-GB6394833598_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260730",
+    "fullStartDateTime": "202607302300",
+    "endDate": "20260731"
+  },
+  "createdAt": "202607310416",
+  "originalUrlBase": "/th?id=OHR.VirginiaTrail_EN-GB6394833598"
+}

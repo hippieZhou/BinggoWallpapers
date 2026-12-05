@@ -1,0 +1,43 @@
+﻿{
+  "date": "Aug 21, 2026",
+  "country": "India",
+  "marketCode": "en-IN",
+  "title": "The climb is calling",
+  "bsTitle": "The climb is calling",
+  "caption": "Winding road of Julier Pass, Switzerland",
+  "copyright": "Winding road of Julier Pass, Switzerland (© Westend61/Getty Images)",
+  "copyrightOnly": "© Westend61/Getty Images",
+  "copyrightLink": "/search?q=Julier+Pass+Switzerland&form=hpcapt&filters=HpDate%3a%2220260820_1830%22",
+  "description": "Some mountain roads become destinations in their own right, and Julier Pass is one of them. Rising to 2,284 metres, this Swiss mountain pass has linked Alpine valleys for nearly 2,000 years. Long before modern traffic, Roman travellers, merchants and messengers crossed its summit. Archaeological discoveries, including hundreds of Roman coins and the remains of two stone columns, suggest there was once a sanctuary or resting place for those making the climb. The summit also marks the major European watershed dividing the Rhine and Danube river basins.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260820_JulierPass%22&FORM=HPQUIZ",
+  "hash": "08f6c08f084b0ddde7305f83f1614c92",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.JulierPass_EN-IN9398665018_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.JulierPass_EN-IN9398665018_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.JulierPass_EN-IN9398665018_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.JulierPass_EN-IN9398665018_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260820",
+    "fullStartDateTime": "202608201830",
+    "endDate": "20260821"
+  },
+  "createdAt": "202608210218",
+  "originalUrlBase": "/th?id=OHR.JulierPass_EN-IN9398665018"
+}

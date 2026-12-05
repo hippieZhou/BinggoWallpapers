@@ -1,0 +1,43 @@
+﻿{
+  "date": "31 oct. 2025",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Sortez vos gousses d’ail, vos pieux et vos cols roulés !",
+  "bsTitle": "Sortez vos gousses d’ail, vos pieux et vos cols roulés !",
+  "caption": "Fête d’Halloween",
+  "copyright": "Entrée du château de Bran, Brașov, Roumanie (© blue sky in my pocket/Getty Images) Caption URL:",
+  "copyrightOnly": "© blue sky in my pocket/Getty Images",
+  "copyrightLink": "/search?q=Bran%2c+Bra%c8%99ov%2c+Roumanie&form=hpcapt&filters=HpDate%3a%2220251030_2300%22",
+  "description": "Sous un ciel chargé de nuages en cette soirée d'octobre, les murs du château de Bran, en Roumanie, se dressent comme une silhouette hors du temps. Construit au XIVe siècle, il a résisté aux guerres et aux empires, mais c’est dans le souffle des légendes qu’il puise sa véritable force. Aux confins de la Transylvanie et de la Valachie, jadis marquée par le règne impitoyable de Vlad III, celui qui inspira le Dracula de Bram Stoker, l’ombre du château se confond avec le mythe.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251030_BranCastle%22&FORM=HPQUIZ",
+  "hash": "48d6900c00a3c205db67771c46bcac70",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BranCastle_FR-FR2815069618_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BranCastle_FR-FR2815069618_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BranCastle_FR-FR2815069618_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BranCastle_FR-FR2815069618_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251030",
+    "fullStartDateTime": "202510302300",
+    "endDate": "20251031"
+  },
+  "createdAt": "202510310227",
+  "originalUrlBase": "/th?id=OHR.BranCastle_FR-FR2815069618"
+}

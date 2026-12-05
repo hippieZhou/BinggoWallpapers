@@ -1,0 +1,43 @@
+﻿{
+  "date": "18. Aug.. 2026",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Geometrie einer Sternenstadt",
+  "bsTitle": "Geometrie einer Sternenstadt",
+  "caption": "Luftaufnahme von Palmanova, einer Festungsstadt in Friaul, Italien",
+  "copyright": "Luftaufnahme von Palmanova, einer Festungsstadt in Friaul, Italien (© Riccardo Saponi/Getty Images)",
+  "copyrightOnly": "© Riccardo Saponi/Getty Images",
+  "copyrightLink": "/search?q=Palmanova+Italien&form=hpcapt&filters=HpDate%3a%2220260817_2200%22",
+  "description": "Palmanova gilt als eines der außergewöhnlichsten Beispiele europäischer Stadtplanung. Die Festungsstadt liegt in der italienischen Region Friaul-Julisch Venetien und wurde 1593 von der Republik Venedig gegründet. Sie entstand nach einem streng geometrischen Plan und wirkt aus der Luft wie ein perfekter Stern mit neun Zacken. Umgeben von mächtigen Wällen und Verteidigungsanlagen sollte die Stadt die nordöstliche Grenze des venezianischen Herrschaftsgebiets schützen und zugleich die Vorstellungen einer idealen Stadt verwirklichen.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260817_Palmanova%22&FORM=HPQUIZ",
+  "hash": "ecb66b3054f251f812c6415a97ab9546",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.Palmanova_DE-DE7108374282_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.Palmanova_DE-DE7108374282_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.Palmanova_DE-DE7108374282_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.Palmanova_DE-DE7108374282_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260817",
+    "fullStartDateTime": "202608172200",
+    "endDate": "20260818"
+  },
+  "createdAt": "202608180210",
+  "originalUrlBase": "/th?id=OHR.Palmanova_DE-DE7108374282"
+}

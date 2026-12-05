@@ -1,0 +1,43 @@
+﻿{
+  "date": "Nov 20, 2025",
+  "country": "Australia",
+  "marketCode": "en-AU",
+  "title": "Info",
+  "bsTitle": "Info",
+  "caption": "Chapada Diamantina, Bahia, Brazil",
+  "copyright": "Chapada Diamantina, Bahia, Brazil (© Marcio Dufranc/Getty Images)",
+  "copyrightOnly": "© Marcio Dufranc/Getty Images",
+  "copyrightLink": "/search?q=Chapada+Diamantina&form=hpcapt&filters=HpDate%3a%2220251120_0800%22",
+  "description": "Chapada Diamantina is a natural beauty that seems to have emerged straight from a dream. Established in 1985, Chapada Diamantina National Park in Brazil celebrates 40 years of preservation this year. Located in the heart of the state of Bahia, the park is one of the most impressive ecotourism destinations, covering approximately 152,000 hectares of inspiring landscapes.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251120_PondCave%22&FORM=HPQUIZ",
+  "hash": "229a1c41eaced1ab265701ffab669c7d",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.PondCave_ROW8757145455_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.PondCave_ROW8757145455_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.PondCave_ROW8757145455_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.PondCave_ROW8757145455_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251120",
+    "fullStartDateTime": "202511200800",
+    "endDate": "20251121"
+  },
+  "createdAt": "202511210226",
+  "originalUrlBase": "/th?id=OHR.PondCave_ROW8757145455"
+}

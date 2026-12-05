@@ -1,0 +1,43 @@
+﻿{
+  "date": "",
+  "country": "China",
+  "marketCode": "zh-CN",
+  "title": "珊瑚礁上的黄金地段",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "海葵中的三条眼斑双锯鱼，卡比劳岛，薄荷省，菲律宾 (© Franco Banfi/Nature Picture Library)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=%e7%9c%bc%e6%96%91%e5%8f%8c%e9%94%af%e9%b1%bc&form=hpcapt&mkt=zh-cn",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260816_CabilaoClowns%22&FORM=HPQUIZ",
+  "hash": "6cc04d34456d5ae48f6f3939ad45af3c",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.CabilaoClowns_ZH-CN0147033898_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.CabilaoClowns_ZH-CN0147033898_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.CabilaoClowns_ZH-CN0147033898_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.CabilaoClowns_ZH-CN0147033898_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260816",
+    "fullStartDateTime": "202608161600",
+    "endDate": "20260817"
+  },
+  "createdAt": "202608170214",
+  "originalUrlBase": "/th?id=OHR.CabilaoClowns_ZH-CN0147033898"
+}

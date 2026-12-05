@@ -1,0 +1,43 @@
+﻿{
+  "date": "Aug 31, 2025",
+  "country": "SouthKorea",
+  "marketCode": "ko-KR",
+  "title": "Info",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Whale shark off the coast of Alifu Dhaalu Atoll, Maldives (© Bachir Moukarzel/Amazing Aerial Agency)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Whale+shark&form=hpcapt",
+  "description": "Whale shark off the coast of Alifu Dhaalu Atoll, Maldives",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250830_MaldivesWhaleShark%22&FORM=HPQUIZ",
+  "hash": "ad36cb2561d47c866cc3f8b17888e014",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.MaldivesWhaleShark_ROW7272953722_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.MaldivesWhaleShark_ROW7272953722_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.MaldivesWhaleShark_ROW7272953722_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.MaldivesWhaleShark_ROW7272953722_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250830",
+    "endDate": "20250831",
+    "fullStartDateTime": "202508300700"
+  },
+  "createdAt": "202508310000",
+  "originalUrlBase": "/th?id=OHR.MaldivesWhaleShark_ROW7272953722"
+}

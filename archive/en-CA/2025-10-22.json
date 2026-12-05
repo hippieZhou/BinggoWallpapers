@@ -1,0 +1,43 @@
+﻿{
+  "date": "Oct. 22, 2025",
+  "country": "Canada",
+  "marketCode": "en-CA",
+  "title": "Set in stone",
+  "bsTitle": "Set in stone",
+  "caption": "Belogradchik Rocks, Bulgaria",
+  "copyright": "Belogradchik Rocks, Bulgaria (© EvaL Miko/Shutterstock)",
+  "copyrightOnly": "© EvaL Miko/Shutterstock",
+  "copyrightLink": "/search?q=Belogradchik+Rocks&form=hpcapt&filters=HpDate%3a%2220251022_0400%22",
+  "description": "In Bulgaria, on the western slopes of the Balkan Mountains, the Belogradchik Rocks stand like a natural gallery where every formation tells a tale. Shaped over millions of years by erosion, these sandstone and limestone pillars twist and tower into outlines that locals swear resemble people, animals and even entire scenes. That's why names like 'The Horseman,' 'The Schoolgirl' and 'The Monks' have stuck—it's a landscape where spotting shapes feels a bit like playing nature's version of charades.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251022_BulgariaRocks%22&FORM=HPQUIZ",
+  "hash": "0d529fc77194b4ad5975975780b2dfc1",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BulgariaRocks_EN-CA8455831888_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BulgariaRocks_EN-CA8455831888_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BulgariaRocks_EN-CA8455831888_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BulgariaRocks_EN-CA8455831888_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251022",
+    "fullStartDateTime": "202510220400",
+    "endDate": "20251023"
+  },
+  "createdAt": "202510241332",
+  "originalUrlBase": "/th?id=OHR.BulgariaRocks_EN-CA8455831888"
+}

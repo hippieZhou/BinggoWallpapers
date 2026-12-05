@@ -1,0 +1,43 @@
+﻿{
+  "date": "",
+  "country": "China",
+  "marketCode": "zh-CN",
+  "title": "那座铭记往昔的山丘",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "西尔布利山的新石器时代遗址，蒂尔斯黑德，威尔特郡，英国 (© dbstockphotoa/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=%e5%9b%bd%e9%99%85%e8%80%83%e5%8f%a4%e6%97%a5&form=hpcapt&mkt=zh-cn",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251017_SilburyHill%22&FORM=HPQUIZ",
+  "hash": "79da91399f168cf29f23d597453e565b",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SilburyHill_ZH-CN6666447580_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SilburyHill_ZH-CN6666447580_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SilburyHill_ZH-CN6666447580_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SilburyHill_ZH-CN6666447580_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251017",
+    "fullStartDateTime": "202510171600",
+    "endDate": "20251018"
+  },
+  "createdAt": "202510241332",
+  "originalUrlBase": "/th?id=OHR.SilburyHill_ZH-CN6666447580"
+}

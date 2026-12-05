@@ -1,0 +1,48 @@
+﻿{
+  "date": "5 de dic de 2026",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "La vida a la orilla del agua",
+  "bsTitle": "La vida a la orilla del agua",
+  "caption": "Canal de manglares de Bowman's Beach, Isla de Sanibel",
+  "copyright": "Canal de manglares de Bowman's Beach, Isla de Sanibel, Florida, EE. UU. (© Diana Robinson Photography/Getty Images)",
+  "copyrightOnly": "© Diana Robinson Photography/Getty Images",
+  "copyrightLink": "/search?q=Canal+de+Manglares+de+Bowmans+Beach+Isla+Sanibel+Florida&form=hpcapt&filters=HpDate%3a%2220261204_2300%22",
+  "description": "En Bowman's Beach, un tranquilo canal serpentea por un exuberante paisaje costero. Los manglares prosperan a la orilla del agua, estabilizan la costa y filtran el agua. Sus intrincados sistemas de raíces crean un valioso hábitat para peces, caimanes y algún que otro manatí, a la vez que protegen el litoral de la erosión, las olas y las marejadas ciclónicas. Sus ramas superiores acogen aves como águilas pescadoras, garzas y garcetas. En la imagen de hoy, el canal en calma refleja en el cielo un baño de rosa, púrpura y azul, y crea una vista serena y colorida de la costa de Florida.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261204_SanibelMangroves%22&FORM=HPQUIZ",
+  "hash": "c5b9602fa6556bf1bfa969e59dccf466",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_ES-ES6056121075_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_ES-ES6056121075_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_ES-ES6056121075_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_ES-ES6056121075_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_ES-ES6056121075_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261204",
+    "fullStartDateTime": "202612042300",
+    "endDate": "20261205"
+  },
+  "createdAt": "202612050839",
+  "originalUrlBase": "/th?id=OHR.SanibelMangroves_ES-ES6056121075"
+}

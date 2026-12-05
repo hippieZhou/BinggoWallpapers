@@ -1,0 +1,43 @@
+﻿{
+  "date": "",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "Trilhas moderadas, beleza profunda",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Rock River Falls, Península Superior, Michigan, EUA (© Matt Anderson Photography/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Michigan&form=hpcapt&mkt=pt-br",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251017_RockRiverFalls%22&FORM=HPQUIZ",
+  "hash": "f0618e598c665319a9af80a2593b0d47",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.RockRiverFalls_PT-BR6243828889_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.RockRiverFalls_PT-BR6243828889_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.RockRiverFalls_PT-BR6243828889_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.RockRiverFalls_PT-BR6243828889_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251017",
+    "fullStartDateTime": "202510170300",
+    "endDate": "20251018"
+  },
+  "createdAt": "202510241332",
+  "originalUrlBase": "/th?id=OHR.RockRiverFalls_PT-BR6243828889"
+}

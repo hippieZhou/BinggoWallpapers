@@ -1,0 +1,43 @@
+﻿{
+  "date": "Aug 28, 2025",
+  "country": "UnitedKingdom",
+  "marketCode": "en-GB",
+  "title": "This egret has no regrets",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Great white egret, Hungary (© Markus Varesvuo/Nature Picture Library)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Great+white+egret&form=hpcapt&filters=HpDate%3a%2220250827_2300%22",
+  "description": "Great white egret, Hungary",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250827_WhiteEgret%22&FORM=HPQUIZ",
+  "hash": "9439fc95442e41d282be30f298f58cc8",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.WhiteEgret_EN-GB9754251340_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.WhiteEgret_EN-GB9754251340_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.WhiteEgret_EN-GB9754251340_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.WhiteEgret_EN-GB9754251340_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250827",
+    "endDate": "20250828",
+    "fullStartDateTime": "202508272300"
+  },
+  "createdAt": "202508280000",
+  "originalUrlBase": "/th?id=OHR.WhiteEgret_EN-GB9754251340"
+}

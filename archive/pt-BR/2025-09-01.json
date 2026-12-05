@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 02, 2025",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "O trigo que nasceu do gelo",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Colinas onduladas de Palouse, Washington, EUA (© svetlana57/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Palouse&form=hpcapt&mkt=pt-br",
+  "description": "Colinas onduladas de Palouse, Washington, EUA",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250901_PalouseWA%22&FORM=HPQUIZ",
+  "hash": "e834ac6a51bce762ea7607028dd50126",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.PalouseWA_PT-BR8269290462_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.PalouseWA_PT-BR8269290462_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.PalouseWA_PT-BR8269290462_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.PalouseWA_PT-BR8269290462_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250901",
+    "endDate": "20250902",
+    "fullStartDateTime": "202509010300"
+  },
+  "createdAt": "202509020000",
+  "originalUrlBase": "/th?id=OHR.PalouseWA_PT-BR8269290462"
+}

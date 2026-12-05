@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 16, 2025",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "La couche d’ozone, un succès environnemental",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Vue nocturne des États américains bordant le golfe du Mexique, depuis 360 kilomètres au-dessus de la Terre (© Stocktrek Images/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Protection+de+la+couche+d%27ozone&form=hpcapt&filters=HpDate%3a%2220250915_2200%22",
+  "description": "Vue nocturne des États américains bordant le golfe du Mexique, depuis 360 kilomètres au-dessus de la Terre",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250915_OzoneEarth%22&FORM=HPQUIZ",
+  "hash": "f6deeeaa3df60cf17601cd12ebae204f",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.OzoneEarth_FR-FR6213796059_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.OzoneEarth_FR-FR6213796059_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.OzoneEarth_FR-FR6213796059_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.OzoneEarth_FR-FR6213796059_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250915",
+    "endDate": "20250916",
+    "fullStartDateTime": "202509152200"
+  },
+  "createdAt": "202509160000",
+  "originalUrlBase": "/th?id=OHR.OzoneEarth_FR-FR6213796059"
+}

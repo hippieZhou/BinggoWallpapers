@@ -1,16 +1,12 @@
 using System.Runtime.InteropServices;
 using BinggoWallpapers.WinUI.Activation;
 using BinggoWallpapers.WinUI.Models;
-using BinggoWallpapers.WinUI.Notifications;
-using BinggoWallpapers.WinUI.Notifications.Impl;
 using BinggoWallpapers.WinUI.Options;
 using BinggoWallpapers.WinUI.Selectors;
 using BinggoWallpapers.WinUI.Selectors.Impl;
 using BinggoWallpapers.WinUI.Services;
 using BinggoWallpapers.WinUI.Services.Impl;
 using BinggoWallpapers.WinUI.ViewModels;
-using BinggoWallpapers.WinUI.Views;
-using BinggoWallpapers.WinUI.Views.TrayIcon;
 using CommunityToolkit.Mvvm.Messaging;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -24,13 +20,13 @@ namespace BinggoWallpapers.WinUI;
 
 public static class ServiceCollectionExtensions
 {
-    public static IServiceCollection AddLogging(this IServiceCollection services, IConfiguration configuration, string appSettingsFileName = "appsettings.json")
+    public static IServiceCollection AddLogging(this IServiceCollection services, IConfiguration configuration)
     {
         var logBaseDir = AppInfo.AppLogsPath;
         services.AddSerilog(loggerConfig =>
         {
             // 从配置文件读取日志选项
-            var options = configuration.GetSection(nameof(LoggingOptions)).Get<LoggingOptions>();
+            var options = configuration.GetSection(nameof(LoggingOptions)).Get<LoggingOptions>() ?? new LoggingOptions();
 
             // 解析最小日志级别
             var minimumLevel = Enum.TryParse<LogEventLevel>(options.MinimumLevel, true, out var level)
@@ -144,16 +140,14 @@ public static class ServiceCollectionExtensions
 
     public static IServiceCollection AddMvvm(this IServiceCollection services)
     {
-        services.AddTransient<SettingsViewModel>();
-        services.AddTransient<SettingsPage>();
-        services.AddTransient<HomeViewModel>();
-        services.AddTransient<HomePage>();
-        services.AddTransient<DetailViewModel>();
-        services.AddTransient<DetailPage>();
-        services.AddTransient<ShellViewModel>();
+        // Singleton ViewModels preserving cross-navigation state
+        services.AddSingleton<ShellViewModel>();
+        services.AddSingleton<HomeViewModel>();
+        services.AddSingleton<DownloadsViewModel>();
 
-        services.AddSingleton<DefaultTrayIconFlyout>();
-        services.AddSingleton<DefaultTrayIconFlyoutViewModel>();
+        // Transient ViewModels (fresh instance per navigation / dialog)
+        services.AddTransient<DetailViewModel>();
+        services.AddTransient<SettingsViewModel>();
         return services;
     }
 
@@ -174,25 +168,22 @@ public static class ServiceCollectionExtensions
         services.AddSingleton<IActivationService, ActivationService>();
         services.AddSingleton<IPageService, PageService>();
         services.AddSingleton<INavigationService, NavigationService>();
-        services.AddSingleton<INavigationViewService, NavigationViewService>();
         services.AddSingleton<IImageRenderService, ImageRenderService>();
         services.AddSingleton<IImageExportService, ImageExportService>();
-        services.AddSingleton<ITrayIconSelectorService, TrayIconSelectorService>();
+        services.AddSingleton<IImageCacheService, ImageCacheService>();
+        services.AddHttpClient("ImageCache");
 
         // Dispatcher Queue
         services.AddSingleton(dispatcherQueue);
         services.AddSingleton<IUIDispatcher, UIDispatcher>();
 
         // Notification
-        services.AddActivatedSingleton<IAppNotificationService, AppNotificationService>();
-        services.AddActivatedSingleton<IInAppNotificationService, InAppNotificationService>();
         services.AddSingleton<IMessenger, WeakReferenceMessenger>();
 
         // Default Activation Handler
         services.AddTransient<ActivationHandler<LaunchActivatedEventArgs>, DefaultActivationHandler>();
 
         // Other Activation Handlers
-        services.AddTransient<IActivationHandler, AppNotificationActivationHandler>();
 
         return services;
     }

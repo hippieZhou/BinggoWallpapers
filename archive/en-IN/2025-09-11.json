@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 12, 2025",
+  "country": "India",
+  "marketCode": "en-IN",
+  "title": "Swim wild, swim free",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Spinner dolphin pod in the Red Sea, Marsa Alam, Egypt (© Franco Banfi/Nature Picture Library)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=World+Dolphin+Day&form=hpcapt&filters=HpDate%3a%2220250911_1830%22",
+  "description": "Spinner dolphin pod in the Red Sea, Marsa Alam, Egypt",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250911_SpinnerDolphins%22&FORM=HPQUIZ",
+  "hash": "5b019489377d1289fcd56f28d0639003",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SpinnerDolphins_EN-IN0873508505_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SpinnerDolphins_EN-IN0873508505_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SpinnerDolphins_EN-IN0873508505_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SpinnerDolphins_EN-IN0873508505_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250911",
+    "endDate": "20250912",
+    "fullStartDateTime": "202509111830"
+  },
+  "createdAt": "202509120000",
+  "originalUrlBase": "/th?id=OHR.SpinnerDolphins_EN-IN0873508505"
+}

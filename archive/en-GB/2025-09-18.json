@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 19, 2025",
+  "country": "UnitedKingdom",
+  "marketCode": "en-GB",
+  "title": "A thousand reasons to visit",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Thousand Islands region, St Lawrence River, USA-Canada border (© benedek/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Thousand+Islands+region&form=hpcapt&filters=HpDate%3a%2220250918_2300%22",
+  "description": "Thousand Islands region, St Lawrence River, USA-Canada border",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250918_ThousandIslands%22&FORM=HPQUIZ",
+  "hash": "c7612db3d768a2440145d3767f0e1d3b",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.ThousandIslands_EN-GB1501665871_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.ThousandIslands_EN-GB1501665871_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.ThousandIslands_EN-GB1501665871_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.ThousandIslands_EN-GB1501665871_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250918",
+    "endDate": "20250919",
+    "fullStartDateTime": "202509182300"
+  },
+  "createdAt": "202509190000",
+  "originalUrlBase": "/th?id=OHR.ThousandIslands_EN-GB1501665871"
+}

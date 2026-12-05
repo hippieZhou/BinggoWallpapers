@@ -1,0 +1,43 @@
+﻿{
+  "date": "16 Oct 2025",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "El gato fantasma",
+  "bsTitle": "El gato fantasma",
+  "caption": "Lince euroasiático, Siberia",
+  "copyright": "Lince euroasiático, Siberia (© Mario Plechaty Photograph/Shutterstock)",
+  "copyrightOnly": "© Mario Plechaty Photograph/Shutterstock",
+  "copyrightLink": "/search?q=Lince+euroasi%c3%a1tico&form=hpcapt&filters=HpDate%3a%2220251015_2200%22",
+  "description": "Piense en un gato que puede desaparecer en el bosque sin hacer ruido: ese es el lince euroasiático. Con sus orejas copetudas y mirada penetrante, es el más grande de las cuatro especies de lince. Sus patas acolchadas no solo le permiten escabullirse; actúan como raquetas de nieve, distribuyendo su peso para perseguir presas en profundas derivas invernales. Principalmente nocturno, pasa el día escondido en matorrales o guaridas rocosas, saliendo de noche a acechar ciervos, liebres o ardillas.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251015_SiberianLynx%22&FORM=HPQUIZ",
+  "hash": "56e84b8c374ced84df71c47317ea2e6b",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SiberianLynx_ES-ES1284959959_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SiberianLynx_ES-ES1284959959_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SiberianLynx_ES-ES1284959959_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SiberianLynx_ES-ES1284959959_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251015",
+    "endDate": "20251016",
+    "fullStartDateTime": "202510152200"
+  },
+  "createdAt": "202510150000",
+  "originalUrlBase": "/th?id=OHR.SiberianLynx_ES-ES1284959959"
+}

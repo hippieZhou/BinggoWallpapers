@@ -1,0 +1,43 @@
+﻿{
+  "date": "14. Oct. 2025",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Träume in Blau und Weiß gemalt",
+  "bsTitle": "Träume in Blau und Weiß gemalt",
+  "caption": "Oia, Santorin, Griechenland",
+  "copyright": "Oia, Santorin, Griechenland (© f9photos/Getty Images)",
+  "copyrightOnly": "© f9photos/Getty Images",
+  "copyrightLink": "/search?q=Oia+Griechenland&form=hpcapt&filters=HpDate%3a%2220251013_2200%22",
+  "description": "Das Dorf Oia auf der griechischen Insel Santorin wirkt wie aus einer anderen Welt. Kein Wunder, dass es als Kulisse für Filme wie „Tomb Raider“ oder „Eine für 4“ diente. Die würfelförmigen Häuser mit flachen Dächern und weiß-blauer Fassade stammen aus dem 19. Jahrhundert und wurden teilweise direkt in die Vulkanfelsen gebaut – ein architektonisches Zeugnis der Anpassung an die Landschaft. So blieben sie im Sommer kühl und im Winter warm. Die Kalkfarbe diente nicht nur ästhetischen Zwecken: Regenwasser konnte so besser abfließen und gesammelt werden. Heute schlendern Besucher durch enge Gassen, besuchen das Schifffahrtsmuseum oder genießen den Sonnenuntergang an der Burgruine Agios Nikolaos. Oia, auch „Adlernest“ genannt, bietet Ausblicke auf die Vulkaninseln Nea und Palia Kameni – Überreste einer der größten Eruptionen der Menschheitsgeschichte. Ein Ort, der Naturgewalt und Schönheit vereint – und auch bei deutschen Reisenden sehr beliebt ist.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251013_OiaSantorini%22&FORM=HPQUIZ",
+  "hash": "ef8c73fe0f683045405b87f076d4fcb7",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.OiaSantorini_DE-DE3882296731_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.OiaSantorini_DE-DE3882296731_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.OiaSantorini_DE-DE3882296731_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.OiaSantorini_DE-DE3882296731_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251013",
+    "endDate": "20251014",
+    "fullStartDateTime": "202510132200"
+  },
+  "createdAt": "202510150000",
+  "originalUrlBase": "/th?id=OHR.OiaSantorini_DE-DE3882296731"
+}

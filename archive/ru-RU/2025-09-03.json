@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 04, 2025",
+  "country": "Russia",
+  "marketCode": "ru-RU",
+  "title": "Info",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Boundary Waters Canoe Area Wilderness, Minnesota, United States (© s.tomas/Shutterstock)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Boundary+Waters+Canoe+Area+Wilderness&form=hpcapt",
+  "description": "Boundary Waters Canoe Area Wilderness, Minnesota, United States",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250903_MinnesotaWaters%22&FORM=HPQUIZ",
+  "hash": "efbd9497e7de0bf3387ccfc186a9c64a",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.MinnesotaWaters_ROW7698043966_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.MinnesotaWaters_ROW7698043966_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.MinnesotaWaters_ROW7698043966_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.MinnesotaWaters_ROW7698043966_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250903",
+    "endDate": "20250904",
+    "fullStartDateTime": "202509030700"
+  },
+  "createdAt": "202509040000",
+  "originalUrlBase": "/th?id=OHR.MinnesotaWaters_ROW7698043966"
+}

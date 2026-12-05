@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 4, 2026",
+  "country": "India",
+  "marketCode": "en-IN",
+  "title": "A lasting spot in the wild",
+  "bsTitle": "A lasting spot in the wild",
+  "caption": "International Cheetah Day",
+  "copyright": "Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)",
+  "copyrightOnly": "© Andy Rouse/Nature Picture Library",
+  "copyrightLink": "/search?q=international+cheetah+day&form=hpcapt&filters=HpDate%3a%2220261203_1830%22",
+  "description": "As the world's fastest land animals, cheetahs are built for speed. Their slender bodies, semi-retractable claws and long legs and tails help with balance, traction and sharp turns. They can accelerate from 0 to 100 kilometres per hour in just a few seconds – faster than many sports cars. Cheetahs don't roar, instead communicating through chirps, purrs, growls and yelps and can be heard from kilometres away. As remarkable as cheetahs are, they're also one of the most endangered big cats in the world.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261203_CheetahLove%22&FORM=HPQUIZ",
+  "hash": "4dbb5f0509863dc628634e7075a22ff5",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-IN8834942764_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-IN8834942764_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-IN8834942764_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-IN8834942764_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-IN8834942764_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261203",
+    "fullStartDateTime": "202612031830",
+    "endDate": "20261204"
+  },
+  "createdAt": "202612040137",
+  "originalUrlBase": "/th?id=OHR.CheetahLove_EN-IN8834942764"
+}

@@ -1,0 +1,43 @@
+﻿{
+  "date": "Oct 1, 2025",
+  "country": "UnitedStates",
+  "marketCode": "en-US",
+  "title": "Echoes from the Clark Range",
+  "bsTitle": "Echoes from the Clark Range",
+  "caption": "Clark Range, Yosemite National Park, California",
+  "copyright": "Clark Range, Sierra Nevada, Yosemite National Park, California (© Robb Hirsch/TANDEM Stills + Motion)",
+  "copyrightOnly": "© Robb Hirsch/TANDEM Stills + Motion",
+  "copyrightLink": "/search?q=Yosemite+National+Park&form=hpcapt&filters=HpDate%3a%2220251001_0700%22",
+  "description": "This year marks another milestone in the legacy of Yosemite National Park, a sanctuary protected since 1864 and celebrated for its awe-inspiring grandeur and ecological significance. Nestled in the heart of the Sierra Nevada, Yosemite's nearly 1,200 square miles cradle granite giants, cascading waterfalls, and ancient sequoias. Among its lesser-known treasures lies the Clark Range—the rugged, high-elevation spine seen in today's image. It was named after Galen Clark, Yosemite's first guardian and a pioneer of conservation.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251001_YosemiteClark%22&FORM=HPQUIZ",
+  "hash": "dd877929fe694df326c0ce08cd330a7e",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.YosemiteClark_EN-US8503376225_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.YosemiteClark_EN-US8503376225_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.YosemiteClark_EN-US8503376225_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.YosemiteClark_EN-US8503376225_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251001",
+    "endDate": "20251002",
+    "fullStartDateTime": "202510010700"
+  },
+  "createdAt": "202510020000",
+  "originalUrlBase": "/th?id=OHR.YosemiteClark_EN-US8503376225"
+}

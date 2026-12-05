@@ -1,0 +1,43 @@
+﻿{
+  "date": "Oct 14, 2025",
+  "country": "Australia",
+  "marketCode": "en-AU",
+  "title": "Info",
+  "bsTitle": "Info",
+  "caption": "Waterfall at Wimbachklamm Gorge, Bavaria, Germany",
+  "copyright": "Waterfall at Wimbachklamm Gorge, Bavaria, Germany (© EyeEm Mobile GmbH/Getty Images)",
+  "copyrightOnly": "© EyeEm Mobile GmbH/Getty Images",
+  "copyrightLink": "/search?q=Wimbachklamm&form=hpcapt&filters=HpDate%3a%2220251013_0700%22",
+  "description": "With its steep rocky walls, cascading streams and scenery that looks painted by nature itself, the Wimbachklamm near Ramsau, in Berchtesgaden National Park, ranks among Bavaria's most stunning gorges. In today's photo, the Wimbach carves its way through narrow rock formations over a stretch of about 200 metres, tumbling down in small waterfalls and sculpting impressive patterns into the stone over time. The colourful layers of rock reveal geological processes that date back thousands of years.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251013_HinterseeWaterfall%22&FORM=HPQUIZ",
+  "hash": "c509a1c41c3c1bd1d395c88a60c9a70e",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.HinterseeWaterfall_ROW0045640204_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.HinterseeWaterfall_ROW0045640204_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.HinterseeWaterfall_ROW0045640204_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.HinterseeWaterfall_ROW0045640204_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251013",
+    "endDate": "20251014",
+    "fullStartDateTime": "202510130700"
+  },
+  "createdAt": "202510150000",
+  "originalUrlBase": "/th?id=OHR.HinterseeWaterfall_ROW0045640204"
+}

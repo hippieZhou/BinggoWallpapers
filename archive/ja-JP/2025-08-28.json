@@ -1,0 +1,43 @@
+﻿{
+  "date": "Aug 29, 2025",
+  "country": "Japan",
+  "marketCode": "ja-JP",
+  "title": "歴史的な長方形の広場",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "マヨール広場, スペイン (© AirPano LLC/Amazing Aerial Agency)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=%E3%83%9E%E3%83%A8%E3%83%BC%E3%83%AB%E5%BA%83%E5%A0%B4&form=hpcapt&filters=HpDate%3a%2220250828_1500%22",
+  "description": "マヨール広場, スペイン",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250828_PlazaMayor%22&FORM=HPQUIZ",
+  "hash": "04d649c1b45b9a716b3cc1dfeba7d5ec",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.PlazaMayor_JA-JP5661212297_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.PlazaMayor_JA-JP5661212297_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.PlazaMayor_JA-JP5661212297_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.PlazaMayor_JA-JP5661212297_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250828",
+    "endDate": "20250829",
+    "fullStartDateTime": "202508281500"
+  },
+  "createdAt": "202508290000",
+  "originalUrlBase": "/th?id=OHR.PlazaMayor_JA-JP5661212297"
+}

@@ -1,0 +1,43 @@
+﻿{
+  "date": "2025年10月14日",
+  "country": "China",
+  "marketCode": "zh-CN",
+  "title": "蓝与白的梦境",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "伊亚镇，圣托里尼岛，希腊 (© f9photos/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=%e5%b8%8c%e8%85%8a%e4%bc%8a%e4%ba%9a%e9%95%87&form=hpcapt&mkt=zh-cn",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251013_OiaSantorini%22&FORM=HPQUIZ",
+  "hash": "f0c73d9f1890a8b28df705ae01bc892c",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.OiaSantorini_ZH-CN0531650189_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.OiaSantorini_ZH-CN0531650189_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.OiaSantorini_ZH-CN0531650189_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.OiaSantorini_ZH-CN0531650189_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251013",
+    "endDate": "20251014",
+    "fullStartDateTime": "202510131600"
+  },
+  "createdAt": "202510150000",
+  "originalUrlBase": "/th?id=OHR.OiaSantorini_ZH-CN0531650189"
+}

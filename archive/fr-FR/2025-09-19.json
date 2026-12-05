@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 20, 2025",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "À vos pintes, prêts, trinquez !",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Carrousel à balançoires à l’Oktoberfest de Munich, Bavière, Allemagne (© LOOK-foto/Alamy)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Oktoberfest+Allemagne&form=hpcapt&filters=HpDate%3a%2220250919_2200%22",
+  "description": "Carrousel à balançoires à l’Oktoberfest de Munich, Bavière, Allemagne",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250919_OktoberfestSwing%22&FORM=HPQUIZ",
+  "hash": "b5167146bdaf2a05d669285e25aeab02",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.OktoberfestSwing_FR-FR4212024061_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.OktoberfestSwing_FR-FR4212024061_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.OktoberfestSwing_FR-FR4212024061_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.OktoberfestSwing_FR-FR4212024061_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250919",
+    "endDate": "20250920",
+    "fullStartDateTime": "202509192200"
+  },
+  "createdAt": "202509200000",
+  "originalUrlBase": "/th?id=OHR.OktoberfestSwing_FR-FR4212024061"
+}

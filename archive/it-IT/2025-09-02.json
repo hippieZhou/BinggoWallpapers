@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 03, 2025",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "Luce sulle rovine",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Tempio della Concordia, Agrigento, Sicilia (© Wirestock/iStock)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Tempio+della+Concordia&form=hpcapt",
+  "description": "Tempio della Concordia, Agrigento, Sicilia",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250902_AgrigentoSicilia%22&FORM=HPQUIZ",
+  "hash": "29de630cba0f7135c551d31e626145ba",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.AgrigentoSicilia_IT-IT0162455126_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.AgrigentoSicilia_IT-IT0162455126_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.AgrigentoSicilia_IT-IT0162455126_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.AgrigentoSicilia_IT-IT0162455126_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250902",
+    "endDate": "20250903",
+    "fullStartDateTime": "202509022200"
+  },
+  "createdAt": "202509030000",
+  "originalUrlBase": "/th?id=OHR.AgrigentoSicilia_IT-IT0162455126"
+}

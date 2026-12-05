@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sept 6, 2026",
+  "country": "India",
+  "marketCode": "en-IN",
+  "title": "A reservoir of reflections",
+  "bsTitle": "A reservoir of reflections",
+  "caption": "Lake Fyans, Grampians National Park, Victoria, Australia",
+  "copyright": "Lake Fyans, Grampians National Park, Victoria, Australia (© tracielouise/Getty Images)",
+  "copyrightOnly": "© tracielouise/Getty Images",
+  "copyrightLink": "/search?q=Grampians+National+Park+Victoria&form=hpcapt&filters=HpDate%3a%2220260905_1830%22",
+  "description": "At first glance, today's image looks more like a drowned woodland than a lake. Bare tree trunks emerge from the water, their reflections stretching across the surface as the Grampians glow in the distance. This is Lake Fyans, a man-made off-stream reservoir at the foot of the Grampians (Gariwerd) National Park in Victoria, Australia. Part of the regional Wimmera-Mallee water supply system, it also draws anglers with its brown and rainbow trout and trophy-sized redfin.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260905_LakeFyans%22&FORM=HPQUIZ",
+  "hash": "60d41551bb4957ce8bbe235a8c93c8e9",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LakeFyans_EN-IN6678174820_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LakeFyans_EN-IN6678174820_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LakeFyans_EN-IN6678174820_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LakeFyans_EN-IN6678174820_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260905",
+    "fullStartDateTime": "202609051830",
+    "endDate": "20260906"
+  },
+  "createdAt": "202609060520",
+  "originalUrlBase": "/th?id=OHR.LakeFyans_EN-IN6678174820"
+}

@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 08, 2025",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Lesen bringt Wesen",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "library@orchard, Singapur (© Darwin Fan/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Weltalphabetisierungstag&form=hpcapt&filters=HpDate%3a%2220250907_2200%22",
+  "description": "library@orchard, Singapur",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250907_OrchardLibrary%22&FORM=HPQUIZ",
+  "hash": "dd3fe74d534719f6ac23062eaef21019",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.OrchardLibrary_DE-DE1336292524_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.OrchardLibrary_DE-DE1336292524_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.OrchardLibrary_DE-DE1336292524_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.OrchardLibrary_DE-DE1336292524_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250907",
+    "endDate": "20250908",
+    "fullStartDateTime": "202509072200"
+  },
+  "createdAt": "202509080000",
+  "originalUrlBase": "/th?id=OHR.OrchardLibrary_DE-DE1336292524"
+}

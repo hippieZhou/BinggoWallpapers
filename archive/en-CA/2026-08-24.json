@@ -1,0 +1,43 @@
+﻿{
+  "date": "Aug 24, 2026",
+  "country": "Canada",
+  "marketCode": "en-CA",
+  "title": "Crossing into history",
+  "bsTitle": "Crossing into history",
+  "caption": "Brooklyn Bridge, New York City, United States",
+  "copyright": "Brooklyn Bridge, New York City, United States (© shayes17/Getty Images)",
+  "copyrightOnly": "© shayes17/Getty Images",
+  "copyrightLink": "/search?q=Brooklyn+Bridge&form=hpcapt&filters=HpDate%3a%2220260824_0400%22",
+  "description": "The Brooklyn Bridge doesn't just connect Manhattan and Brooklyn—it bridges history, engineering and a few surprising stories too. Opened in 1883 after 14 years of construction, it became the world's first steel-wire suspension bridge, forever changing the way New Yorkers crossed the East River.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260824_BKBridge%22&FORM=HPQUIZ",
+  "hash": "68a469cf4d31a86590e4278b67b71f1f",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BKBridge_EN-CA9847334652_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BKBridge_EN-CA9847334652_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BKBridge_EN-CA9847334652_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BKBridge_EN-CA9847334652_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260824",
+    "fullStartDateTime": "202608240400",
+    "endDate": "20260825"
+  },
+  "createdAt": "202608250213",
+  "originalUrlBase": "/th?id=OHR.BKBridge_EN-CA9847334652"
+}

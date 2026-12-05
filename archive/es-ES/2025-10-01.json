@@ -1,0 +1,43 @@
+﻿{
+  "date": "2 de oct. de 2025",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "Salvaje por ley",
+  "bsTitle": "Salvaje por ley",
+  "caption": "Oxbow Bend en el río Snake, Parque Nacional Grand Teton, Wyoming, EE. UU.",
+  "copyright": "Oxbow Bend en el río Snake, Parque Nacional Grand Teton, Wyoming, EE. UU. (© DanitaDelimont.com/AWL Images/SuperStock)",
+  "copyrightOnly": "© DanitaDelimont.com/AWL Images/SuperStock",
+  "copyrightLink": "/search?q=Parque+Nacional+Grand+Teton&form=hpcapt&filters=HpDate%3a%2220251001_2200%22",
+  "description": "Más allá del agua, los ríos llevan vida e historias. Son la contribución constante de la naturaleza a nuestros paisajes, fluyendo a través de la tierra y del tiempo. Una de estas joyas es el río Snake, que serpentea por el Parque Nacional Grand Teton, en Wyoming, Estados Unidos. Un lugar especialmente impresionante a lo largo del río es Oxbow Bend, donde las aguas tranquilas reflejan la imponente cordillera Teton y prospera la vida silvestre, como alces y águilas calvas. Aquí, el agua corre libremente, sin límites de hormigón ni comercio, protegida por la Ley de Ríos Salvajes y Escénicos, firmada un 2 de septiembre de 1968.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251001_OxbowBend%22&FORM=HPQUIZ",
+  "hash": "0ee6002ab3690a2c88007e1546c3c4a1",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.OxbowBend_ES-ES2093724420_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.OxbowBend_ES-ES2093724420_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.OxbowBend_ES-ES2093724420_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.OxbowBend_ES-ES2093724420_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251001",
+    "endDate": "20251002",
+    "fullStartDateTime": "202510012200"
+  },
+  "createdAt": "202510020000",
+  "originalUrlBase": "/th?id=OHR.OxbowBend_ES-ES2093724420"
+}

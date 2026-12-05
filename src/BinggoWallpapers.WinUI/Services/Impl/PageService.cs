@@ -1,7 +1,7 @@
 // Copyright (c) hippieZhou. All rights reserved.
 
 using BinggoWallpapers.WinUI.ViewModels;
-using BinggoWallpapers.WinUI.Views;
+using BinggoWallpapers.WinUI.Views.Pages;
 using CommunityToolkit.Mvvm.ComponentModel;
 
 using Microsoft.UI.Xaml.Controls;
@@ -16,7 +16,6 @@ public class PageService : IPageService
     {
         Configure<HomeViewModel, HomePage>();
         Configure<DetailViewModel, DetailPage>();
-        Configure<SettingsViewModel, SettingsPage>();
     }
 
     public Type GetPageType(string key)

@@ -1,0 +1,43 @@
+﻿{
+  "date": "Oct 17, 2025",
+  "country": "India",
+  "marketCode": "en-IN",
+  "title": "Falling for Michigan",
+  "bsTitle": "Falling for Michigan",
+  "caption": "Rock River Falls, Upper Peninsula, Michigan, United States",
+  "copyright": "Rock River Falls, Upper Peninsula, Michigan, United States (© Matt Anderson Photography/Getty Images)",
+  "copyrightOnly": "© Matt Anderson Photography/Getty Images",
+  "copyrightLink": "/search?q=Rock+River+Wilderness+Michigan&form=hpcapt&filters=HpDate%3a%2220251016_1830%22",
+  "description": "Nestled within Michigan's Rock River Canyon Wilderness in the United States, Rock River Falls emerges amid a landscape shaped by glaciers, dense woods and layers of history. In the Upper Peninsula, humans have left their traces for millennia: Indigenous Algonquian-speaking peoples were followed by French and British explorers and waves of Finnish, Swedish and French-Canadian immigrants settled there during the 19th-century mining and logging booms. Today, this sparsely populated region hosts barely 3% of Michigan's residents, cradling its forests and waterfalls in near-natural serenity.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251016_RockRiverFalls%22&FORM=HPQUIZ",
+  "hash": "7b9c96297339bc4a50efa78bb0c582b6",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.RockRiverFalls_EN-IN5207367591_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.RockRiverFalls_EN-IN5207367591_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.RockRiverFalls_EN-IN5207367591_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.RockRiverFalls_EN-IN5207367591_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251016",
+    "fullStartDateTime": "202510161830",
+    "endDate": "20251017"
+  },
+  "createdAt": "202510241332",
+  "originalUrlBase": "/th?id=OHR.RockRiverFalls_EN-IN5207367591"
+}

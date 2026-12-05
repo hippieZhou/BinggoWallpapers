@@ -1,0 +1,43 @@
+﻿{
+  "date": "22. Okt.. 2025",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Felsen, die Geschichten erzählen",
+  "bsTitle": "Felsen, die Geschichten erzählen",
+  "caption": "Belogradtschik-Felsen, Bulgarien",
+  "copyright": "Belogradtschik-Felsen, Bulgarien (© EvaL Miko/Shutterstock)",
+  "copyrightOnly": "© EvaL Miko/Shutterstock",
+  "copyrightLink": "/search?q=Belogradchik-Felsen&form=hpcapt&filters=HpDate%3a%2220251021_2200%22",
+  "description": "Was erzählen uns Felsen, wenn wir genau hinsehen? An den westlichen Hängen des Balkangebirges nahe der bulgarischen Stadt Belogradtschik formen Wind und Zeit seit Jahrmillionen eine fantasievolle und geschichtsträchtige Landschaft. Die Belogradtschik-Felsen sehen aus wie Tiere, Menschen oder ganze Szenen. Kein Wunder also, dass sie Namen wie „Der Reiter“ oder „Die Schülerin“ tragen. Die Felsen erstrecken sich über 30 Kilometer und leuchten je nach Tageszeit in warmen Rottönen. Wer durch die Region wandert, entdeckt nicht nur bizarre Formen, sondern auch Geschichte: Die alte Festung von Belogradtschik wurde einst von Römern und Osmanen genutzt – die Felsen dienten dabei als natürliche Mauer.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251021_BulgariaRocks%22&FORM=HPQUIZ",
+  "hash": "972048a8fd61eb3bf480850a08e6bdd5",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BulgariaRocks_DE-DE9798723831_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BulgariaRocks_DE-DE9798723831_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BulgariaRocks_DE-DE9798723831_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BulgariaRocks_DE-DE9798723831_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251021",
+    "fullStartDateTime": "202510212200",
+    "endDate": "20251022"
+  },
+  "createdAt": "202510241332",
+  "originalUrlBase": "/th?id=OHR.BulgariaRocks_DE-DE9798723831"
+}

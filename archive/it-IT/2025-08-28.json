@@ -1,0 +1,43 @@
+﻿{
+  "date": "Aug 29, 2025",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "Geometria del potere",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Vista aerea di Plaza Mayor, Madrid, Spagna (© AirPano LLC/Amazing Aerial Agency)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Madrid+capitale+spagnola&form=hpcapt",
+  "description": "Vista aerea di Plaza Mayor, Madrid, Spagna",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250828_PlazaMayor%22&FORM=HPQUIZ",
+  "hash": "9a1214f83abb21953c9a653c85219d45",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.PlazaMayor_IT-IT9894137686_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.PlazaMayor_IT-IT9894137686_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.PlazaMayor_IT-IT9894137686_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.PlazaMayor_IT-IT9894137686_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250828",
+    "endDate": "20250829",
+    "fullStartDateTime": "202508282200"
+  },
+  "createdAt": "202508290000",
+  "originalUrlBase": "/th?id=OHR.PlazaMayor_IT-IT9894137686"
+}

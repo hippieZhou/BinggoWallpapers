@@ -1,0 +1,43 @@
+﻿{
+  "date": "Aug 23, 2026",
+  "country": "UnitedKingdom",
+  "marketCode": "en-GB",
+  "title": "Meet Katmai's fishing giants",
+  "bsTitle": "Meet Katmai's fishing giants",
+  "caption": "Brown bear, Katmai National Park, Alaska, United States",
+  "copyright": "Brown bear fishing in river, Katmai National Park, Alaska, United States (© Pal Hermansen/Nature Picture Library)",
+  "copyrightOnly": "© Pal Hermansen/Nature Picture Library",
+  "copyrightLink": "/search?q=Katmai+National+Park&form=hpcapt&filters=HpDate%3a%2220260822_2300%22",
+  "description": "At Katmai National Park, crowd-pleasers don't need a stage. Brown bears wait by the river, and when the salmon jump, the show begins.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260822_KatmaiBear%22&FORM=HPQUIZ",
+  "hash": "a34f36554b6b1a597b05a96bf7fa1b1f",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.KatmaiBear_EN-GB1247114173_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.KatmaiBear_EN-GB1247114173_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.KatmaiBear_EN-GB1247114173_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.KatmaiBear_EN-GB1247114173_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260822",
+    "fullStartDateTime": "202608222300",
+    "endDate": "20260823"
+  },
+  "createdAt": "202608230219",
+  "originalUrlBase": "/th?id=OHR.KatmaiBear_EN-GB1247114173"
+}

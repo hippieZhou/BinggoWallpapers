@@ -1,0 +1,43 @@
+﻿{
+  "date": "",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "Oro liquido",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Oliveto nella Serra de Tramuntana, Maiorca, Isole Baleari, Spagna (© cinoby/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Olivo&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251125_OliveGrove%22&FORM=HPQUIZ",
+  "hash": "54c54a8d35320e6e2c34954024be2e49",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.OliveGrove_IT-IT4529942950_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.OliveGrove_IT-IT4529942950_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.OliveGrove_IT-IT4529942950_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.OliveGrove_IT-IT4529942950_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251125",
+    "fullStartDateTime": "202511252300",
+    "endDate": "20251126"
+  },
+  "createdAt": "202511260241",
+  "originalUrlBase": "/th?id=OHR.OliveGrove_IT-IT4529942950"
+}

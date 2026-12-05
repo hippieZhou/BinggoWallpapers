@@ -1,0 +1,43 @@
+﻿{
+  "date": "Aug 30, 2025",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Faszinierend, friedlich, gefährdet",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Walhai vor der Küste des Alifu Dhaalu-Atolls, Malediven (© Bachir Moukarzel/Amazing Aerial Agency)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Internationaler+Tag+des+Walhais&form=hpcapt&filters=HpDate%3a%2220250829_2200%22",
+  "description": "Walhai vor der Küste des Alifu Dhaalu-Atolls, Malediven",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250829_MaldivesWhaleShark%22&FORM=HPQUIZ",
+  "hash": "f4cb107eb01dbf0223bacd90e6403010",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.MaldivesWhaleShark_DE-DE5305266157_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.MaldivesWhaleShark_DE-DE5305266157_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.MaldivesWhaleShark_DE-DE5305266157_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.MaldivesWhaleShark_DE-DE5305266157_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250829",
+    "endDate": "20250830",
+    "fullStartDateTime": "202508292200"
+  },
+  "createdAt": "202508300000",
+  "originalUrlBase": "/th?id=OHR.MaldivesWhaleShark_DE-DE5305266157"
+}

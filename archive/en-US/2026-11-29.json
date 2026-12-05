@@ -1,0 +1,48 @@
+﻿{
+  "date": "Nov 29, 2026",
+  "country": "UnitedStates",
+  "marketCode": "en-US",
+  "title": "Skimming the sea",
+  "bsTitle": "Skimming the sea",
+  "caption": "Sommarøy Bridge at dusk, Norway",
+  "copyright": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)",
+  "copyrightOnly": "© Roberto Moiola/Sysaworld/Getty Images",
+  "copyrightLink": "/search?q=Sommar%c3%b8y+Norway&form=hpcapt&filters=HpDate%3a%2220261129_0800%22",
+  "description": "Lit by streetlights as it crosses this narrow stretch of the Norwegian Sea, Sommarøy Bridge is the only road onto the small fishing island that shares its name. From a distance, with its white sand beaches and turquoise waters, you might think you were somewhere tropical. But Sommarøy sits north of the Arctic Circle, and those are icy waters you're crossing.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261129_SommaroyBridge%22&FORM=HPQUIZ",
+  "hash": "ba22046677ff5e2da30239284c8fcc0b",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261129",
+    "fullStartDateTime": "202611290800",
+    "endDate": "20261130"
+  },
+  "createdAt": "202611290809",
+  "originalUrlBase": "/th?id=OHR.SommaroyBridge_EN-US6643887924"
+}

@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 17, 2025",
+  "country": "Australia",
+  "marketCode": "en-AU",
+  "title": "Info",
+  "bsTitle": "Info",
+  "caption": "Info",
+  "copyright": "A nighttime view of the Gulf Coast states from 362 kilometres above Earth (© Stocktrek Images/Getty Images)",
+  "copyrightOnly": "© Stocktrek Images/Getty Images",
+  "copyrightLink": "https://www.bing.com/search?q=Ozone+layer&form=hpcapt&filters=HpDate%3a%2220250916_0700%22",
+  "description": "A nighttime view of the Gulf Coast states from 362 kilometres above Earth",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250916_OzoneEarth%22&FORM=HPQUIZ",
+  "hash": "64bd6a72d0d34c9c2bf3fe1e567f5472",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.OzoneEarth_ROW8045660515_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.OzoneEarth_ROW8045660515_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.OzoneEarth_ROW8045660515_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.OzoneEarth_ROW8045660515_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250916",
+    "endDate": "20250917",
+    "fullStartDateTime": "202509160700"
+  },
+  "createdAt": "202509170207",
+  "originalUrlBase": "/th?id=OHR.OzoneEarth_ROW8045660515"
+}

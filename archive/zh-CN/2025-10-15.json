@@ -1,0 +1,43 @@
+﻿{
+  "date": "2025年10月16日",
+  "country": "China",
+  "marketCode": "zh-CN",
+  "title": "幽灵之猫",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "欧亚猞猁，西伯利亚 (© Mario Plechaty Photograph/Shutterstock)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=%e6%ac%a7%e4%ba%9a%e7%8c%9e%e7%8c%81&form=hpcapt&mkt=zh-cn",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251015_SiberianLynx%22&FORM=HPQUIZ",
+  "hash": "2e6ff5f51fcb2e77da98b4dd9756bf9a",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SiberianLynx_ZH-CN0749166653_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SiberianLynx_ZH-CN0749166653_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SiberianLynx_ZH-CN0749166653_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SiberianLynx_ZH-CN0749166653_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251015",
+    "endDate": "20251016",
+    "fullStartDateTime": "202510151600"
+  },
+  "createdAt": "202510150000",
+  "originalUrlBase": "/th?id=OHR.SiberianLynx_ZH-CN0749166653"
+}

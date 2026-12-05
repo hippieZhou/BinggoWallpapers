@@ -1,0 +1,43 @@
+﻿{
+  "date": "2026 年 8月 月 20 日",
+  "country": "Japan",
+  "marketCode": "ja-JP",
+  "title": "雪山を望む海に現れたシャチ",
+  "bsTitle": "雪山を望む海に現れたシャチ",
+  "caption": "雪山を望む海に現れたシャチ",
+  "copyright": "シャチ, 米国 アラスカ州 (© John Hyde/Alamy)",
+  "copyrightOnly": "© John Hyde/Alamy",
+  "copyrightLink": "/search?q=%e3%82%b7%e3%83%a3%e3%83%81&form=hpcapt&filters=HpDate%3a%2220260819_1500%22",
+  "description": "ここは米国アラスカ南東部のリン運河。雪を頂くチルカット山脈を背景にシャチが力強く海面へ姿を現します。シャチは海を代表する捕食動物であり、マイルカ科の中では最大の種です。アラスカの冷たく栄養豊富な海はサケをはじめとする多様な生物を育み、シャチに豊かな餌場を提供しています。そしてシャチは、人間の方言のような群れごとに異なる鳴き声を持ち、家族の絆を大切にしながら暮す高い知能を持つ生物として知られています。リン運河は、そんなシャチたちを野生のまま観察できる貴重な場所です。",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260819_LynnCanalOrca%22&FORM=HPQUIZ",
+  "hash": "bf257559d25d81f94c7ff1ea805b567e",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LynnCanalOrca_JA-JP7810665550_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LynnCanalOrca_JA-JP7810665550_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LynnCanalOrca_JA-JP7810665550_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LynnCanalOrca_JA-JP7810665550_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260819",
+    "fullStartDateTime": "202608191500",
+    "endDate": "20260820"
+  },
+  "createdAt": "202608200212",
+  "originalUrlBase": "/th?id=OHR.LynnCanalOrca_JA-JP7810665550"
+}

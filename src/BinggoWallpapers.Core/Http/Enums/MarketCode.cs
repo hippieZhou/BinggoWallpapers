@@ -7,7 +7,6 @@ namespace BinggoWallpapers.Core.Http.Enums;
 /// <summary>
 /// 支持的国家/地区市场代码
 /// </summary>
-[Flags]
 public enum MarketCode
 {
     [MarketInfo("zh-CN", "中国", "China (Simplified)", "🇨🇳")]

@@ -1,0 +1,43 @@
+﻿{
+  "date": "17. Okt.. 2025",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Ein einzigartiger Panoramablick",
+  "bsTitle": "Ein einzigartiger Panoramablick",
+  "caption": "Saarschleife, Mettlach, Saarland",
+  "copyright": "Blick auf die Saar im Herbst, Saarschleife, Mettlach, Saarland (© Sus Bogaerts/Getty Images)",
+  "copyrightOnly": "© Sus Bogaerts/Getty Images",
+  "copyrightLink": "/search?q=Saarschleife&form=hpcapt&filters=HpDate%3a%2220251016_2200%22",
+  "description": "Diese eindrucksvolle Kulisse zeigt die Saarschleife bei Mettlach im Saarland – eines der bekanntesten Naturwunder Deutschlands. In einem engen Bogen windet sich die Saar durch das bewaldete Tal. Hoch über der Flussschleife bietet der Aussichtspunkt Cloef einen atemberaubenden Blick auf das grüne Umland. Besonders im Herbst, wenn sich das Laub bunt färbt, ist das Panorama ein unvergessliches Erlebnis. Ein besonderes Highlight ist der barrierefreie Baumwipfelpfad, der zu einer 42 Meter hohen Aussichtsplattform führt. Von dort aus eröffnet sich ein einzigartiger Rundblick über die schönste Flussschleife Deutschlands und den Naturpark Saar-Hunsrück – ein Erlebnis für Familien, Naturfreunde und Fotobegeisterte gleichermaßen.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251016_MettlachAutumn%22&FORM=HPQUIZ",
+  "hash": "01592fc73d46165bef0f311af15b0727",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.MettlachAutumn_DE-DE9026182741_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.MettlachAutumn_DE-DE9026182741_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.MettlachAutumn_DE-DE9026182741_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.MettlachAutumn_DE-DE9026182741_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251016",
+    "fullStartDateTime": "202510162200",
+    "endDate": "20251017"
+  },
+  "createdAt": "202510241332",
+  "originalUrlBase": "/th?id=OHR.MettlachAutumn_DE-DE9026182741"
+}

@@ -1,0 +1,43 @@
+﻿{
+  "date": "21 de nov. de 2025",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "El día de la cortesía",
+  "bsTitle": "El día de la cortesía",
+  "caption": "Día Mundial del Saludo",
+  "copyright": "Focas comunes en el Parque Estatal Robert Moses, Long Island, Nueva York, EE. UU. (© Vicki Jauron, Babylon and Beyond Photography/Getty Images)",
+  "copyrightOnly": "© Vicki Jauron, Babylon and Beyond Photography/Getty Images",
+  "copyrightLink": "/search?q=Long+Island&form=hpcapt&filters=HpDate%3a%2220251120_2300%22",
+  "description": "Esta foca común, fotografiada en el Parque Estatal Robert Moses, en Long Island, Nueva York (Estados Unidos), parece transmitir buenas vibraciones. Y es que su gesto encaja a la perfección con el espíritu del Día Mundial del Saludo, que se celebra cada 21 de noviembre. Esta alegre iniciativa comenzó en 1973 cuando los hermanos estadounidenses Brian y Michael McCormack enviaron 1.360 cartas en siete idiomas a líderes mundiales, invitándolos a participar en la primera celebración. Su mensaje era sencillo pero poderoso: la comunicación personal puede ayudar a preservar la paz. Hoy, personas de más de 180 países se suman a esta tradición.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251120_SealWaving%22&FORM=HPQUIZ",
+  "hash": "028e42a09d8229bb6fb5a1a0e73baab9",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SealWaving_ES-ES5901823197_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SealWaving_ES-ES5901823197_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SealWaving_ES-ES5901823197_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SealWaving_ES-ES5901823197_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251120",
+    "fullStartDateTime": "202511202300",
+    "endDate": "20251121"
+  },
+  "createdAt": "202511210226",
+  "originalUrlBase": "/th?id=OHR.SealWaving_ES-ES5901823197"
+}

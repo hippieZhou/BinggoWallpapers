@@ -1,6 +1,7 @@
 // Copyright (c) hippieZhou. All rights reserved.
 
 using BinggoWallpapers.Core.DTOs;
+using BinggoWallpapers.WinUI.Helpers;
 using BinggoWallpapers.WinUI.Services;
 using Windows.Globalization;
 
@@ -35,13 +36,18 @@ public class LanguageSelectorService(ILocalSettingsService localSettingsService)
 
     public Task SetRequestedLanguageAsync()
     {
-        ApplicationLanguages.PrimaryLanguageOverride = Language;
+        if (RuntimeHelper.IsMSIX)
+        {
+            ApplicationLanguages.PrimaryLanguageOverride = Language;
+        }
+
         return Task.CompletedTask;
     }
 
     public string GetMarketDisplayName(MarketInfoDto marketInfo)
     {
-        return string.Equals(Language, DefaultLanguage, StringComparison.OrdinalIgnoreCase) ?
-           marketInfo.EN : marketInfo.CN;
+        return string.Equals(Language, DefaultLanguage, StringComparison.OrdinalIgnoreCase)
+            ? marketInfo.EN
+            : marketInfo.CN;
     }
 }

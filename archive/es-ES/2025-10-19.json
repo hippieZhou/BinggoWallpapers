@@ -1,0 +1,43 @@
+﻿{
+  "date": "20 de oct. de 2025",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "La vida en el carril lento",
+  "bsTitle": "La vida en el carril lento",
+  "caption": "Día Internacional del Perezoso",
+  "copyright": "El perezoso didáctilo de Hoffmann, Ecuador (© Murray Cooper/Minden Pictures)",
+  "copyrightOnly": "© Murray Cooper/Minden Pictures",
+  "copyrightLink": "/search?q=Perezoso+did%c3%a1ctilo+de+Hoffmann&form=hpcapt&filters=HpDate%3a%2220251019_2200%22",
+  "description": "¿Te imaginas pasar el día sin hacer nada y disfrutarlo al máximo? Eso es exactamente lo que hacen los perezosos, y hoy los celebramos. El Día Internacional del Perezoso rinde homenaje a estas criaturas tranquilas y nos recuerda que no siempre hay que vivir con prisa.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251019_HoffmansSloth%22&FORM=HPQUIZ",
+  "hash": "0bf4a2fcc507519bffa76c16b0b2e1c9",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.HoffmansSloth_ES-ES9765798870_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.HoffmansSloth_ES-ES9765798870_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.HoffmansSloth_ES-ES9765798870_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.HoffmansSloth_ES-ES9765798870_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251019",
+    "fullStartDateTime": "202510192200",
+    "endDate": "20251020"
+  },
+  "createdAt": "202510241332",
+  "originalUrlBase": "/th?id=OHR.HoffmansSloth_ES-ES9765798870"
+}

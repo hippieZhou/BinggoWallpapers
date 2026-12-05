@@ -1,0 +1,43 @@
+﻿{
+  "date": "Aug 30, 2025",
+  "country": "UnitedStates",
+  "marketCode": "en-US",
+  "title": "The heart of the grid",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Aerial view of Plaza Mayor, Madrid, Spain (© AirPano LLC/Amazing Aerial Agency)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Plaza+Mayor+wiki&form=hpcapt&filters=HpDate%3a%2220250829_0700%22",
+  "description": "Aerial view of Plaza Mayor, Madrid, Spain",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250829_PlazaMayor%22&FORM=HPQUIZ",
+  "hash": "99f46c64882bb283347d1b684b8989d4",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.PlazaMayor_EN-US3692727880_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.PlazaMayor_EN-US3692727880_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.PlazaMayor_EN-US3692727880_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.PlazaMayor_EN-US3692727880_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250829",
+    "endDate": "20250830",
+    "fullStartDateTime": "202508290700"
+  },
+  "createdAt": "202508300000",
+  "originalUrlBase": "/th?id=OHR.PlazaMayor_EN-US3692727880"
+}

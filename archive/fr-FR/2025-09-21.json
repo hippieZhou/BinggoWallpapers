@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 22, 2025",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Peupliers faux-trembles… mais pas de peur !",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Peupliers faux-trembles en automne, forêt nationale de Fishlake, Utah, États-Unis (© Danita Delimont/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=%C3%A9quinoxe+automne+2025&form=hpcapt&filters=HpDate%3a%2220250921_2200%22",
+  "description": "Peupliers faux-trembles en automne, forêt nationale de Fishlake, Utah, États-Unis",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250921_AspenEquinox%22&FORM=HPQUIZ",
+  "hash": "30c7a759d7c0878f0db5375463866dea",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.AspenEquinox_FR-FR4843698159_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.AspenEquinox_FR-FR4843698159_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.AspenEquinox_FR-FR4843698159_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.AspenEquinox_FR-FR4843698159_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250921",
+    "endDate": "20250922",
+    "fullStartDateTime": "202509212200"
+  },
+  "createdAt": "202509220000",
+  "originalUrlBase": "/th?id=OHR.AspenEquinox_FR-FR4843698159"
+}

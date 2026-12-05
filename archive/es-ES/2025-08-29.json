@@ -1,0 +1,43 @@
+﻿{
+  "date": "Aug 30, 2025",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "Ese tiburón está ba-lleno",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Tiburón ballena frente a la costa del Atolón Alif Dhaal, Maldivas (© Bachir Moukarzel/Amazing Aerial Agency)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Tibur%C3%B3n+Ballena&form=hpcapt&filters=HpDate%3a%2220250829_2200%22",
+  "description": "Tiburón ballena frente a la costa del Atolón Alif Dhaal, Maldivas",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250829_MaldivesWhaleShark%22&FORM=HPQUIZ",
+  "hash": "4d9f62252e1b75896042a62692538c88",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.MaldivesWhaleShark_ES-ES8989429655_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.MaldivesWhaleShark_ES-ES8989429655_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.MaldivesWhaleShark_ES-ES8989429655_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.MaldivesWhaleShark_ES-ES8989429655_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250829",
+    "endDate": "20250830",
+    "fullStartDateTime": "202508292200"
+  },
+  "createdAt": "202508300000",
+  "originalUrlBase": "/th?id=OHR.MaldivesWhaleShark_ES-ES8989429655"
+}

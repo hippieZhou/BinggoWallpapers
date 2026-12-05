@@ -1,0 +1,43 @@
+﻿{
+  "date": "",
+  "country": "China",
+  "marketCode": "zh-CN",
+  "title": "大自然的秘密代码",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "马达加斯加菊石化石 (© ThomasLENNE/Shutterstock)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=%e6%96%90%e6%b3%a2%e9%82%a3%e5%a5%91%e6%95%b0%e5%88%97&form=hpcapt&mkt=zh-cn",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251122_MadgascarAmmonite%22&FORM=HPQUIZ",
+  "hash": "d34f4440180b71821b622b227a7183a3",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.MadgascarAmmonite_ZH-CN6497276091_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.MadgascarAmmonite_ZH-CN6497276091_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.MadgascarAmmonite_ZH-CN6497276091_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.MadgascarAmmonite_ZH-CN6497276091_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251122",
+    "fullStartDateTime": "202511221600",
+    "endDate": "20251123"
+  },
+  "createdAt": "202511230253",
+  "originalUrlBase": "/th?id=OHR.MadgascarAmmonite_ZH-CN6497276091"
+}

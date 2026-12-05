@@ -1,0 +1,43 @@
+﻿{
+  "date": "12. Oct. 2025",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Herbstidylle am See",
+  "bsTitle": "Herbstidylle am See",
+  "caption": "Saranac Lake, New York, USA",
+  "copyright": "Saranac Lake, Adirondack Mountains, New York, USA (© DenisTangneyJr/Getty Images)",
+  "copyrightOnly": "© DenisTangneyJr/Getty Images",
+  "copyrightLink": "/search?q=Saranac+Lake+Ort+USA&form=hpcapt&filters=HpDate%3a%2220251011_2200%22",
+  "description": "Was macht einen Ort zu etwas Besonderem, unabhängig von seiner Lage? Saranac Lake, gelegen in den Adirondack Mountains im US-Bundesstaat New York, ist ein Beispiel dafür. Obwohl das Dorf nicht direkt an den Saranac-Seen, sondern am Lake Flower liegt, zieht es seit dem 19. Jahrhundert Menschen an. Ursprünglich wurde die Gegend von indigenen Völkern als Jagd- und Reiseroute genutzt. Ende des 19. Jahrhunderts wurde Saranac Lake als Luftkurort bekannt. Dr. Edward Livingston Trudeau entwickelte hier die Frischlufttherapie gegen Tuberkulose – die historischen „Cure Cottages“ sind bis heute erhalten geblieben. Etwa zur gleichen Zeit erforschte der Bakteriologe Robert Koch in Deutschland den Erreger dieser Krankheit und erhielt dafür 1905 den Nobelpreis für Medizin.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251011_SaranacLake%22&FORM=HPQUIZ",
+  "hash": "f15c9487939bc8b7839082f50c5ef43b",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SaranacLake_DE-DE3608042378_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SaranacLake_DE-DE3608042378_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SaranacLake_DE-DE3608042378_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SaranacLake_DE-DE3608042378_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251011",
+    "endDate": "20251012",
+    "fullStartDateTime": "202510112200"
+  },
+  "createdAt": "202510150000",
+  "originalUrlBase": "/th?id=OHR.SaranacLake_DE-DE3608042378"
+}

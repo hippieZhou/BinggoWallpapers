@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep. 5, 2025",
+  "country": "Canada",
+  "marketCode": "en-CA",
+  "title": "TIFF turns 50",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "CN Tower illuminated at night in Toronto, Ontario (© R.M. Nunes/Shutterstock)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Toronto+International+Film+Festival&form=hpcapt&filters=HpDate%3a%2220250904_0400%22",
+  "description": "CN Tower illuminated at night in Toronto, Ontario",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250904_TiFF25%22&FORM=HPQUIZ",
+  "hash": "8db2eaf1b071e78b9fa70d17074bdd14",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.TiFF25_EN-CA4935162806_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.TiFF25_EN-CA4935162806_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.TiFF25_EN-CA4935162806_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.TiFF25_EN-CA4935162806_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250904",
+    "endDate": "20250905",
+    "fullStartDateTime": "202509040400"
+  },
+  "createdAt": "202509050000",
+  "originalUrlBase": "/th?id=OHR.TiFF25_EN-CA4935162806"
+}

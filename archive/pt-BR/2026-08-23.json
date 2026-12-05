@@ -1,0 +1,43 @@
+﻿{
+  "date": "",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "A pescaria mais famosa do Alasca",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Urso-pardo pescando em um rio no Parque Nacional de Katmai, Alasca, Estados Unidos (© Pal Hermansen/Nature Picture Library)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Parque+Nacional+de+Katmai+no+Alasca&form=hpcapt&mkt=pt-br",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260823_KatmaiBear%22&FORM=HPQUIZ",
+  "hash": "f65e6d00ca376de5e553d25a8d5b2c91",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.KatmaiBear_PT-BR9294561770_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.KatmaiBear_PT-BR9294561770_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.KatmaiBear_PT-BR9294561770_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.KatmaiBear_PT-BR9294561770_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20260823",
+    "fullStartDateTime": "202608230300",
+    "endDate": "20260824"
+  },
+  "createdAt": "202608240217",
+  "originalUrlBase": "/th?id=OHR.KatmaiBear_PT-BR9294561770"
+}

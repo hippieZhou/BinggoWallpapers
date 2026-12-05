@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 17, 2025",
+  "country": "UnitedStates",
+  "marketCode": "en-US",
+  "title": "A stratospheric success",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Nighttime view of the Gulf Coast states from 225 miles above Earth (© Stocktrek Images/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Ozone+Day&form=hpcapt&filters=HpDate%3a%2220250916_0700%22",
+  "description": "Nighttime view of the Gulf Coast states from 225 miles above Earth",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250916_OzoneEarth%22&FORM=HPQUIZ",
+  "hash": "215a6d1639aa7afc9717b73c37ae5403",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.OzoneEarth_EN-US9728527733_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.OzoneEarth_EN-US9728527733_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.OzoneEarth_EN-US9728527733_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.OzoneEarth_EN-US9728527733_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250916",
+    "endDate": "20250917",
+    "fullStartDateTime": "202509160700"
+  },
+  "createdAt": "202509170000",
+  "originalUrlBase": "/th?id=OHR.OzoneEarth_EN-US9728527733"
+}

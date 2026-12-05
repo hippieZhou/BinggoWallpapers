@@ -1,0 +1,43 @@
+﻿{
+  "date": "Oct 14, 2025",
+  "country": "Canada",
+  "marketCode": "en-CA",
+  "title": "Ontario's wild heart",
+  "bsTitle": "Ontario's wild heart",
+  "caption": "Happy Thanksgiving!",
+  "copyright": "River rapids in Algonquin Provincial Park, Ontario (© Pgiam/Getty Images)",
+  "copyrightOnly": "© Pgiam/Getty Images",
+  "copyrightLink": "/search?q=Canadian+Thanksgiving&form=hpcapt&filters=HpDate%3a%2220251013_0400%22",
+  "description": "What's on your plate today—turkey, pie, mashed potatoes and maybe a second helping of gratitude? Canadian Thanksgiving arrives each October to mark the autumn harvest. Long before it became official in 1879, explorers and settlers held feasts for safe journeys and full larders. The first nationwide Thanksgiving was once celebrated in November. Today, it's a three-day weekend of family dinners, walks, counting blessings and quiet reflection before winter.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251013_AlgonParkOnt%22&FORM=HPQUIZ",
+  "hash": "bee96fd135b46208464e143ecee5a1f9",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.AlgonParkOnt_EN-CA8810326454_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.AlgonParkOnt_EN-CA8810326454_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.AlgonParkOnt_EN-CA8810326454_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.AlgonParkOnt_EN-CA8810326454_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251013",
+    "endDate": "20251014",
+    "fullStartDateTime": "202510130400"
+  },
+  "createdAt": "202510150000",
+  "originalUrlBase": "/th?id=OHR.AlgonParkOnt_EN-CA8810326454"
+}

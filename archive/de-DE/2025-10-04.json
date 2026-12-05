@@ -1,0 +1,43 @@
+﻿{
+  "date": "5. Okt.. 2025",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Weisheit feiern",
+  "bsTitle": "Weisheit feiern",
+  "caption": "Tag des Lehrers",
+  "copyright": "Raufußkauz in einem Wald in Mitteleuropa (© Ondrej Prosicky/Alamy)",
+  "copyrightOnly": "© Ondrej Prosicky/Alamy",
+  "copyrightLink": "/search?q=Tag+des+Lehrers&form=hpcapt&filters=HpDate%3a%2220251004_2200%22",
+  "description": "Der Weltlehrertag wird jedes Jahr am 5. Oktober gefeiert und wurde 1994 von der UNESCO ins Leben gerufen, um die zentrale Rolle von Lehrkräften weltweit zu würdigen. Dieses Datum erinnert an die Unterzeichnung der gemeinsamen Empfehlung von UNESCO und IAO zur Lage des Lehrpersonals (1966), die Standards für deren Rechte und Pflichten festlegt. Lehrkräfte sind entscheidend für den Aufbau gerechter, inklusiver und nachhaltiger Gesellschaften. Persönlichkeiten wie Maria Montessori, Paulo Freire oder Gabriela Mistral gelten als Vorbilder für innovative Bildungsansätze und lebenslanges Engagement für das Lernen.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251004_TeacherOwl%22&FORM=HPQUIZ",
+  "hash": "2a1e25e2fb52e15158cb5015bebe1ac3",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.TeacherOwl_DE-DE2816959094_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.TeacherOwl_DE-DE2816959094_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.TeacherOwl_DE-DE2816959094_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.TeacherOwl_DE-DE2816959094_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251004",
+    "endDate": "20251005",
+    "fullStartDateTime": "202510042200"
+  },
+  "createdAt": "202510050000",
+  "originalUrlBase": "/th?id=OHR.TeacherOwl_DE-DE2816959094"
+}

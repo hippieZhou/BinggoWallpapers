@@ -1,0 +1,43 @@
+﻿{
+  "date": "Oct 23, 2025",
+  "country": "Australia",
+  "marketCode": "en-AU",
+  "title": "Info",
+  "bsTitle": "Info",
+  "caption": "Snow leopards, India",
+  "copyright": "Snow leopard with her cubs, Spiti Valley, Cold Desert Biosphere Reserve, India (© Oriol Alamany/naturepl.com)",
+  "copyrightOnly": "© Oriol Alamany/naturepl.com",
+  "copyrightLink": "/search?q=Snow+Leopard&form=hpcapt&filters=HpDate%3a%2220251023_0700%22",
+  "description": "Ever tried spotting a snow leopard in the wild? It's called the 'ghost of the mountains' for a reason—you're more likely to see its pawprints than the big cat itself. It is sturdy and short-legged compared to other big cats, standing over 55 centimetres at the shoulder and measuring 75 to 150 centimetres from head to body.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20251023_SnowLeopard%22&FORM=HPQUIZ",
+  "hash": "7f4ebfa0724a67602de8a64b7f915624",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SnowLeopard_ROW0153710664_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SnowLeopard_ROW0153710664_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SnowLeopard_ROW0153710664_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SnowLeopard_ROW0153710664_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20251023",
+    "fullStartDateTime": "202510230700",
+    "endDate": "20251024"
+  },
+  "createdAt": "202510241332",
+  "originalUrlBase": "/th?id=OHR.SnowLeopard_ROW0153710664"
+}

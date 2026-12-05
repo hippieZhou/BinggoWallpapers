@@ -70,31 +70,27 @@ public class ImageExportService(ILogger<ImageExportService> logger) : IImageExpo
             var highResWidth = (float)(imageSize.Width * scaleFactor);
             var highResHeight = (float)(imageSize.Height * scaleFactor);
 
-            // 创建离屏渲染目标
+            // 创建离屏渲染目标（使用原始 DPI，避免与 scaled 尺寸叠加导致 scaleFactor² 倍显存分配）
             using var renderTarget = new CanvasRenderTarget(
                 wallpaperImage.Device,
                 highResWidth,
                 highResHeight,
-                wallpaperImage.Dpi * scaleFactor);
+                wallpaperImage.Dpi);
 
-            // 在渲染目标上绘制壁纸并应用效果
             using (var session = renderTarget.CreateDrawingSession())
             {
-                // 清除背景（透明背景，以便圆角效果可见）
                 session.Clear(Windows.UI.Color.FromArgb(0, 0, 0, 0));
 
-                // 应用缩放变换
+                // Transform 已按 scaleFactor 缩放，圆角半径无需重复乘以 scaleFactor
                 session.Transform = System.Numerics.Matrix3x2.CreateScale(scaleFactor);
 
                 var imageRect = new Rect(0, 0, wallpaperImage.Size.Width, wallpaperImage.Size.Height);
-                var scaledCornerRadius = cornerRadius * scaleFactor;
-
-                // 绘制壁纸并应用效果和圆角（使用 Helper 方法）
-                ImageDrawingHelper.DrawImageWithEffects(session, wallpaperImage, effect, imageRect, imageRect, scaledCornerRadius);
+                ImageDrawingHelper.DrawImageWithEffects(session, wallpaperImage, effect, imageRect, imageRect, cornerRadius);
             }
 
-            // 导出到文件
+            // 覆盖保存前截断流，避免旧文件尾部残留脏字节
             using var stream = await file.OpenAsync(FileAccessMode.ReadWrite);
+            stream.Size = 0;
             await SaveRenderTargetToStreamAsync(renderTarget, stream, file.FileType);
 
             return true;

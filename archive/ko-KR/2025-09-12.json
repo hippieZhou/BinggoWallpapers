@@ -1,0 +1,43 @@
+﻿{
+  "date": "Sep 13, 2025",
+  "country": "SouthKorea",
+  "marketCode": "ko-KR",
+  "title": "Info",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Spinner dolphin pod in the Red Sea, Marsa Alam, Egypt (© Franco Banfi/Nature Picture Library)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Spinner+dolphin&form=hpcapt",
+  "description": "Spinner dolphin pod in the Red Sea, Marsa Alam, Egypt",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250912_SpinnerDolphins%22&FORM=HPQUIZ",
+  "hash": "27a024701cd42ce67b434aa0e2b1264a",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SpinnerDolphins_ROW7589569967_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SpinnerDolphins_ROW7589569967_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SpinnerDolphins_ROW7589569967_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SpinnerDolphins_ROW7589569967_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250912",
+    "endDate": "20250913",
+    "fullStartDateTime": "202509120700"
+  },
+  "createdAt": "202509130000",
+  "originalUrlBase": "/th?id=OHR.SpinnerDolphins_ROW7589569967"
+}

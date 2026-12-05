@@ -1,0 +1,43 @@
+﻿{
+  "date": "Aug 27, 2025",
+  "country": "UnitedKingdom",
+  "marketCode": "en-GB",
+  "title": "A lake above the ocean",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Sørvágsvatn lake, island of Vágar, Faroe Islands (© Anton Petrus/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=World+Lake+Day&form=hpcapt&filters=HpDate%3a%2220250826_2300%22",
+  "description": "Sørvágsvatn lake, island of Vágar, Faroe Islands",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20250826_FaroeLake%22&FORM=HPQUIZ",
+  "hash": "45ce06373d0aa6352288ac1f9fd23a8d",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.FaroeLake_EN-GB9601686603_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.FaroeLake_EN-GB9601686603_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.FaroeLake_EN-GB9601686603_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.FaroeLake_EN-GB9601686603_UHD.jpg",
+      "size": "3840x2160"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20250826",
+    "endDate": "20250827",
+    "fullStartDateTime": "202508262300"
+  },
+  "createdAt": "202508280000",
+  "originalUrlBase": "/th?id=OHR.FaroeLake_EN-GB9601686603"
+}
