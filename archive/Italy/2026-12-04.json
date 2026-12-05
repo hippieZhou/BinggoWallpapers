@@ -1,0 +1,48 @@
+{
+  "date": "",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "Dove l’acqua incontra la vita",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Canale tra le mangrovie, Bowman's Beach, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Canale+tra+Mangrovie+Bowmans+Beach+Sanibel+Island+Florida&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261204_SanibelMangroves%22&FORM=HPQUIZ",
+  "hash": "e71444f7796f86a62bfd44ca837eec4c",
+  "imageResolutions": [
+    {
+      "resolution": "Standard",
+      "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_IT-IT1241747655_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_IT-IT1241747655_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_IT-IT1241747655_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD4K",
+      "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_IT-IT1241747655_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_IT-IT1241747655_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261204",
+    "fullStartDateTime": "202612042300",
+    "endDate": "20261205"
+  },
+  "createdAt": "202612050839",
+  "originalUrlBase": "/th?id=OHR.SanibelMangroves_IT-IT1241747655"
+}
