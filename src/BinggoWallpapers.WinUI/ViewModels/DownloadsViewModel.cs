@@ -82,6 +82,12 @@ public sealed partial class DownloadsViewModel : ObservableObject
 
     private void UpdateOrInsertItem(DownloadInfoDto downloadInfo)
     {
+        // Ignore stale events for items already removed/cleared from the queue
+        if (_downloadService.GetDownloadById(downloadInfo.DownloadId) is null)
+        {
+            return;
+        }
+
         if (_itemsById.TryGetValue(downloadInfo.DownloadId, out var existing))
         {
             existing.UpdateFromDto();

@@ -1,4 +1,4 @@
-{
+﻿{
   "date": "Dec 3, 2026",
   "country": "UnitedStates",
   "marketCode": "en-US",
@@ -13,7 +13,7 @@
   "hash": "124bbf1f32fca2f9cc8f5bf188f6885c",
   "imageResolutions": [
     {
-      "resolution": "Standard",
+      "resolution": "HD",
       "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1366x768.jpg",
       "size": "1366x768"
     },
@@ -23,12 +23,12 @@
       "size": "1920x1080"
     },
     {
-      "resolution": "HD",
+      "resolution": "WUXGA",
       "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1920x1200.jpg",
       "size": "1920x1200"
     },
     {
-      "resolution": "UHD4K",
+      "resolution": "UHD",
       "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg",
       "size": "3840x2160"
     },

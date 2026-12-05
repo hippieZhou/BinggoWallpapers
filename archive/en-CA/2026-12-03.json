@@ -1,4 +1,4 @@
-{
+﻿{
   "date": "Dec 3, 2026",
   "country": "Canada",
   "marketCode": "en-CA",
@@ -13,7 +13,7 @@
   "hash": "fad28ee19e8d5378b1bc269716b6020b",
   "imageResolutions": [
     {
-      "resolution": "Standard",
+      "resolution": "HD",
       "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-CA9767595945_1366x768.jpg",
       "size": "1366x768"
     },
@@ -23,12 +23,12 @@
       "size": "1920x1080"
     },
     {
-      "resolution": "HD",
+      "resolution": "WUXGA",
       "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-CA9767595945_1920x1200.jpg",
       "size": "1920x1200"
     },
     {
-      "resolution": "UHD4K",
+      "resolution": "UHD",
       "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-CA9767595945_UHD.jpg",
       "size": "3840x2160"
     },

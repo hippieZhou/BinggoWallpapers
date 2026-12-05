@@ -1,4 +1,4 @@
-{
+﻿{
   "date": "",
   "country": "Italy",
   "marketCode": "it-IT",
@@ -13,7 +13,7 @@
   "hash": "8600624c02038784a670e2d7e9eb9925",
   "imageResolutions": [
     {
-      "resolution": "Standard",
+      "resolution": "HD",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_IT-IT8909260700_1366x768.jpg",
       "size": "1366x768"
     },
@@ -23,12 +23,12 @@
       "size": "1920x1080"
     },
     {
-      "resolution": "HD",
+      "resolution": "WUXGA",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_IT-IT8909260700_1920x1200.jpg",
       "size": "1920x1200"
     },
     {
-      "resolution": "UHD4K",
+      "resolution": "UHD",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_IT-IT8909260700_UHD.jpg",
       "size": "3840x2160"
     },

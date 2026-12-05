@@ -1,4 +1,4 @@
-{
+﻿{
   "date": "Dec 4, 2026",
   "country": "UnitedKingdom",
   "marketCode": "en-GB",
@@ -13,7 +13,7 @@
   "hash": "47cdebbb4e21b5cb5094404926304476",
   "imageResolutions": [
     {
-      "resolution": "Standard",
+      "resolution": "HD",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-GB3627847747_1366x768.jpg",
       "size": "1366x768"
     },
@@ -23,12 +23,12 @@
       "size": "1920x1080"
     },
     {
-      "resolution": "HD",
+      "resolution": "WUXGA",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-GB3627847747_1920x1200.jpg",
       "size": "1920x1200"
     },
     {
-      "resolution": "UHD4K",
+      "resolution": "UHD",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-GB3627847747_UHD.jpg",
       "size": "3840x2160"
     },

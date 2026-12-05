@@ -1,4 +1,4 @@
-{
+﻿{
   "date": "",
   "country": "China",
   "marketCode": "zh-CN",
@@ -13,7 +13,7 @@
   "hash": "fe0eab911d3fb715be427d5f0a9eb97e",
   "imageResolutions": [
     {
-      "resolution": "Standard",
+      "resolution": "HD",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1366x768.jpg",
       "size": "1366x768"
     },
@@ -23,12 +23,12 @@
       "size": "1920x1080"
     },
     {
-      "resolution": "HD",
+      "resolution": "WUXGA",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1920x1200.jpg",
       "size": "1920x1200"
     },
     {
-      "resolution": "UHD4K",
+      "resolution": "UHD",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg",
       "size": "3840x2160"
     },

@@ -1,4 +1,4 @@
-{
+﻿{
   "date": "2026 年 12月 月 4 日",
   "country": "Japan",
   "marketCode": "ja-JP",
@@ -13,7 +13,7 @@
   "hash": "957424cfdd2cba59cc2fd73b7575f511",
   "imageResolutions": [
     {
-      "resolution": "Standard",
+      "resolution": "HD",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_1366x768.jpg",
       "size": "1366x768"
     },
@@ -23,12 +23,12 @@
       "size": "1920x1080"
     },
     {
-      "resolution": "HD",
+      "resolution": "WUXGA",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_1920x1200.jpg",
       "size": "1920x1200"
     },
     {
-      "resolution": "UHD4K",
+      "resolution": "UHD",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_UHD.jpg",
       "size": "3840x2160"
     },

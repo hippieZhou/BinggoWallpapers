@@ -1,5 +1,6 @@
 // Copyright (c) hippieZhou. All rights reserved.
 
+using BinggoWallpapers.WinUI.Helpers;
 using BinggoWallpapers.WinUI.Services;
 using Microsoft.Extensions.Logging;
 using Windows.ApplicationModel;
@@ -63,6 +64,11 @@ public class StartupSelectorService(
     /// </summary>
     private async Task SetStartupTaskAsync(bool enable)
     {
+        if (!RuntimeHelper.IsMSIX)
+        {
+            return;
+        }
+
         try
         {
             var startupTask = await StartupTask.GetAsync(StartupTaskId);
@@ -112,6 +118,11 @@ public class StartupSelectorService(
     /// </summary>
     private async Task SyncStartupTaskStateAsync()
     {
+        if (!RuntimeHelper.IsMSIX)
+        {
+            return;
+        }
+
         try
         {
             var startupTask = await StartupTask.GetAsync(StartupTaskId);

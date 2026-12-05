@@ -2,6 +2,7 @@
 
 using BinggoWallpapers.Core.DTOs;
 using BinggoWallpapers.Core.Services;
+using BinggoWallpapers.WinUI.Helpers;
 using BinggoWallpapers.WinUI.Messages;
 using BinggoWallpapers.WinUI.Models;
 using BinggoWallpapers.WinUI.Selectors;
@@ -36,6 +37,9 @@ public partial class HomeViewModel : ObservableRecipient, INavigationAware, IRec
     public partial bool IsLoading { get; set; }
 
     [ObservableProperty]
+    public partial bool IsEmpty { get; set; } = true;
+
+    [ObservableProperty]
     public partial WallpaperInfoDto SelectedWallpaper { get; set; }
 
     public double SavedScrollOffset { get; set; }
@@ -67,6 +71,11 @@ public partial class HomeViewModel : ObservableRecipient, INavigationAware, IRec
     {
     }
 
+    partial void OnWallpapersChanged(IncrementalLoadingCollection<WallpaperInfoSource, WallpaperInfoDto> value)
+    {
+        IsEmpty = value is not { Count: > 0 };
+    }
+
     [RelayCommand(IncludeCancelCommand = true, AllowConcurrentExecutions = false)]
     private async Task OnLoaded(CancellationToken cancellationToken = default)
     {
@@ -76,33 +85,44 @@ public partial class HomeViewModel : ObservableRecipient, INavigationAware, IRec
             return;
         }
 
-        // Skip redundant reload when returning to the cached HomePage with the same market
         if (_loadedMarket == market && Today is not null && Wallpapers is not null)
         {
             return;
         }
 
-        _loadedMarket = market;
-        Today = await _managementService.GetLatestAsync(market, cancellationToken);
-        Wallpapers = _memoryCache.GetOrCreate(market, entry =>
+        var today = await _managementService.GetLatestAsync(market, cancellationToken);
+        var collection = _memoryCache.GetOrCreate(market, entry =>
         {
             return new IncrementalLoadingCollection<WallpaperInfoSource, WallpaperInfoDto>(
-                source: new WallpaperInfoSource(_marketSelectorService, _managementService),
+                source: new WallpaperInfoSource(market, _managementService),
                 itemsPerPage: 20,
                 onStartLoading: () => _ = _uiDispatcher.EnqueueAsync(() => IsLoading = true),
-                onEndLoading: () => _ = _uiDispatcher.EnqueueAsync(() => IsLoading = false),
+                onEndLoading: () => _ = _uiDispatcher.EnqueueAsync(() =>
+                {
+                    IsLoading = false;
+                    IsEmpty = Wallpapers is not { Count: > 0 };
+                }),
                 onError: ex =>
                 {
-                    _logger.LogError(ex, $"加载壁纸失败: {ex.Message}");
-                    _ = _uiDispatcher.EnqueueAsync(() => IsLoading = false);
+                    _logger.LogError(ex, "加载壁纸失败: {Message}", ex.Message);
+                    _ = _uiDispatcher.EnqueueAsync(() =>
+                    {
+                        IsLoading = false;
+                        IsEmpty = Wallpapers is not { Count: > 0 };
+                    });
                 });
         });
 
-        // ItemsView 不会自动触发 ISupportIncrementalLoading，首次加载时主动拉取第一页
+        Today = today;
+        Wallpapers = collection;
+
         if (Wallpapers is { Count: 0, HasMoreItems: true })
         {
             await Wallpapers.LoadMoreItemsAsync(20);
         }
+
+        IsEmpty = Wallpapers is not { Count: > 0 };
+        _loadedMarket = market;
     }
 
     public async Task LoadMoreAsync()
@@ -115,6 +135,7 @@ public partial class HomeViewModel : ObservableRecipient, INavigationAware, IRec
         try
         {
             await Wallpapers.LoadMoreItemsAsync(20);
+            IsEmpty = Wallpapers is not { Count: > 0 };
         }
         catch (Exception ex)
         {
@@ -126,8 +147,6 @@ public partial class HomeViewModel : ObservableRecipient, INavigationAware, IRec
     private void OnWallpaperSelected(WallpaperInfoDto wallpaper)
     {
         SelectedWallpaper = wallpaper;
-
-        // 导航到详情页
         _navigationService.NavigateTo<DetailViewModel>(wallpaper);
     }
 
@@ -137,27 +156,32 @@ public partial class HomeViewModel : ObservableRecipient, INavigationAware, IRec
         IsLoading = true;
         try
         {
-            BadgeNotificationManager.Current.SetBadgeAsGlyph(BadgeNotificationGlyph.Activity);
-
-            await Task.Run(async () =>
+            if (RuntimeHelper.IsMSIX)
             {
-                await _managementService.RunCollectionAsync(cancellationToken);
-                if (_memoryCache is MemoryCache memoryCache)
-                {
-                    memoryCache.Clear();
-                }
-            }, cancellationToken);
+                BadgeNotificationManager.Current.SetBadgeAsGlyph(BadgeNotificationGlyph.Activity);
+            }
+
+            await _managementService.RunCollectionAsync(cancellationToken);
+            if (_memoryCache is MemoryCache memoryCache)
+            {
+                memoryCache.Clear();
+            }
 
             _loadedMarket = null;
+            LoadedCommand.Cancel();
             await OnLoaded(cancellationToken);
         }
         catch (Exception ex)
         {
-            _logger.LogError(ex, ex.Message);
+            _logger.LogError(ex, "刷新壁纸失败: {Message}", ex.Message);
         }
         finally
         {
-            BadgeNotificationManager.Current.ClearBadge();
+            if (RuntimeHelper.IsMSIX)
+            {
+                BadgeNotificationManager.Current.ClearBadge();
+            }
+
             IsLoading = false;
         }
     }
@@ -165,6 +189,7 @@ public partial class HomeViewModel : ObservableRecipient, INavigationAware, IRec
     public void Receive(RefreshWallpapersCompletedMessage message)
     {
         _loadedMarket = null;
-        LoadedCommand.Execute(CancellationToken.None);
+        LoadedCommand.Cancel();
+        LoadedCommand.Execute(null);
     }
 }

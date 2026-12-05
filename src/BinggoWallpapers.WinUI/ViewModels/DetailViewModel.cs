@@ -64,13 +64,22 @@ public partial class DetailViewModel(
     [ObservableProperty]
     public partial bool EditMode { get; set; }
 
+    private bool _disposeImageAfterExport;
+
     public void OnNavigatedFrom()
     {
         CreateResourcesCommand.Cancel();
         LoadedCommand.Cancel();
+        ExportWallpaperCommand.Cancel();
 
         IsInitialized = false;
         Wallpaper = null;
+
+        if (IsExporting)
+        {
+            _disposeImageAfterExport = true;
+            return;
+        }
 
         var imageToDispose = WallpaperImage;
         WallpaperImage = null;
@@ -202,6 +211,13 @@ public partial class DetailViewModel(
         finally
         {
             IsExporting = false;
+            if (_disposeImageAfterExport)
+            {
+                _disposeImageAfterExport = false;
+                var imageToDispose = WallpaperImage;
+                WallpaperImage = null;
+                imageToDispose?.Dispose();
+            }
         }
     }
 
@@ -211,17 +227,12 @@ public partial class DetailViewModel(
         try
         {
             var cachedPath = await imageCacheService.GetFileFromCacheAsync(uri, cancellationToken);
-            if (cancellationToken.IsCancellationRequested)
+            if (cancellationToken.IsCancellationRequested || string.IsNullOrEmpty(cachedPath))
             {
                 return null;
             }
 
-            if (!string.IsNullOrEmpty(cachedPath))
-            {
-                return await CanvasBitmap.LoadAsync(canvasControl, cachedPath);
-            }
-
-            return await CanvasBitmap.LoadAsync(canvasControl, new Uri(uri));
+            return await CanvasBitmap.LoadAsync(canvasControl, cachedPath);
         }
         catch (OperationCanceledException)
         {

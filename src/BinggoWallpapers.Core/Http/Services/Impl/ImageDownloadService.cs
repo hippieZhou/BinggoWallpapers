@@ -14,7 +14,7 @@ namespace BinggoWallpapers.Core.Http.Services.Impl;
 /// </summary>
 public sealed class ImageDownloadService(
     IServiceScopeFactory serviceScopeFactory,
-    IOptions<CollectionOptions> options,
+    IOptions<RemoteArchiveOptions> options,
     ILogger<ImageDownloadService> logger) : IImageDownloadService, IDisposable
 {
     private readonly SemaphoreSlim _downloadSemaphore = new(
@@ -55,14 +55,10 @@ public sealed class ImageDownloadService(
 
             return filePath;
         }
-        catch (OperationCanceledException)
-        {
-            throw;
-        }
-        catch (Exception ex)
+        catch (Exception ex) when (ex is not OperationCanceledException)
         {
             logger.LogError(ex, "下载壁纸时发生错误: {ImageUrl}", imageUrl);
-            return null;
+            throw;
         }
         finally
         {

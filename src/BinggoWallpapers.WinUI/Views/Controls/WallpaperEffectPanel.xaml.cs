@@ -33,7 +33,7 @@ public sealed partial class WallpaperEffectPanel : UserControl
     [GeneratedDependencyProperty(DefaultValue = 0F)]
     public partial float Blur { get; set; }
 
-    [GeneratedDependencyProperty(DefaultValue = 0F)]
+    [GeneratedDependencyProperty(DefaultValue = 1F)]
     public partial float PixelScale { get; set; }
 
     [GeneratedDependencyProperty(DefaultValue = 0F)]

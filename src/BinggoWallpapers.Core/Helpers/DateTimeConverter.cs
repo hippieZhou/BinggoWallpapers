@@ -1,16 +1,17 @@
 // Copyright (c) hippieZhou. All rights reserved.
 
+using System.Globalization;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 
 namespace BinggoWallpapers.Core.Helpers;
 
-internal class DateTimeConverter(string format) : JsonConverter<DateTime>
+internal sealed class DateTimeConverter(string format) : JsonConverter<DateTime>
 {
     public override DateTime Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
     {
         if (reader.TokenType == JsonTokenType.String &&
-            DateTime.TryParseExact(reader.GetString(), format, null, System.Globalization.DateTimeStyles.None, out var date))
+            DateTime.TryParseExact(reader.GetString(), format, CultureInfo.InvariantCulture, DateTimeStyles.None, out var date))
         {
             return date;
         }
@@ -20,7 +21,6 @@ internal class DateTimeConverter(string format) : JsonConverter<DateTime>
 
     public override void Write(Utf8JsonWriter writer, DateTime value, JsonSerializerOptions options)
     {
-        writer.WriteStringValue(value.ToString(format));
+        writer.WriteStringValue(value.ToString(format, CultureInfo.InvariantCulture));
     }
 }
-

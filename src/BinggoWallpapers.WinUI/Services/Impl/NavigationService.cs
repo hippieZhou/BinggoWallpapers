@@ -103,8 +103,7 @@ public class NavigationService(IPageService pageService) : INavigationService
     {
         if (sender is Frame frame)
         {
-            var clearNavigation = (bool)frame.Tag;
-            if (clearNavigation)
+            if (frame.Tag is true)
             {
                 frame.BackStack.Clear();
             }

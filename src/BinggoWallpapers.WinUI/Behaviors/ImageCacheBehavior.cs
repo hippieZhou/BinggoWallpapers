@@ -28,11 +28,11 @@ public static class ImageCacheBehavior
             return;
         }
 
+        // Only cancel previous CTS here; its own finally block is responsible for disposing it
         if (PendingRequests.TryGetValue(imageEx, out var previousCts))
         {
             PendingRequests.Remove(imageEx);
             previousCts.Cancel();
-            previousCts.Dispose();
         }
 
         var url = e.NewValue as string;
@@ -56,17 +56,18 @@ public static class ImageCacheBehavior
         imageEx.Source = null;
 
         var cts = new CancellationTokenSource();
+        var token = cts.Token;
         PendingRequests.AddOrUpdate(imageEx, cts);
 
         try
         {
-            var bitmap = await cacheService.GetFromCacheAsync(url, throwOnError: false, cts.Token);
-            if (cts.IsCancellationRequested || !string.Equals(GetSource(imageEx), url, StringComparison.Ordinal))
+            var bitmap = await cacheService.GetFromCacheAsync(url, throwOnError: false, token);
+            if (token.IsCancellationRequested || !string.Equals(GetSource(imageEx), url, StringComparison.Ordinal))
             {
                 return;
             }
 
-            imageEx.Source = bitmap ?? (object)url;
+            imageEx.Source = bitmap;
         }
         catch (OperationCanceledException)
         {

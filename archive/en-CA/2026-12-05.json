@@ -1,4 +1,4 @@
-{
+﻿{
   "date": "Dec 5, 2026",
   "country": "Canada",
   "marketCode": "en-CA",
@@ -13,7 +13,7 @@
   "hash": "3dd9e023195132686f8fa12fc9125de4",
   "imageResolutions": [
     {
-      "resolution": "Standard",
+      "resolution": "HD",
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-CA0289941743_1366x768.jpg",
       "size": "1366x768"
     },
@@ -23,12 +23,12 @@
       "size": "1920x1080"
     },
     {
-      "resolution": "HD",
+      "resolution": "WUXGA",
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-CA0289941743_1920x1200.jpg",
       "size": "1920x1200"
     },
     {
-      "resolution": "UHD4K",
+      "resolution": "UHD",
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-CA0289941743_UHD.jpg",
       "size": "3840x2160"
     },

@@ -1,6 +1,5 @@
 // Copyright (c) hippieZhou. All rights reserved.
 
-using BinggoWallpapers.WinUI.Selectors;
 using BinggoWallpapers.WinUI.Services;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
@@ -9,14 +8,10 @@ using Microsoft.UI.Xaml.Navigation;
 
 namespace BinggoWallpapers.WinUI.ViewModels;
 
-public partial class ShellViewModel(
-    INavigationService navigationService,
-    ITrayIconSelectorService trayIconSelectorService) : ObservableRecipient
+public partial class ShellViewModel(INavigationService navigationService) : ObservableRecipient
 {
     [ObservableProperty]
     public partial bool IsBackEnabled { get; set; }
-
-    public bool IsTrayIconEnabled => trayIconSelectorService.IsEnabled;
 
     internal void Initialize(Frame navFrame)
     {

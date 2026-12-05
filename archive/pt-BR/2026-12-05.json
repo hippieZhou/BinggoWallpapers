@@ -1,4 +1,4 @@
-{
+﻿{
   "date": "",
   "country": "Brazil",
   "marketCode": "pt-BR",
@@ -13,7 +13,7 @@
   "hash": "fa2a598c7ea1fb3914e1473733d24af3",
   "imageResolutions": [
     {
-      "resolution": "Standard",
+      "resolution": "HD",
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_PT-BR5211681438_1366x768.jpg",
       "size": "1366x768"
     },
@@ -23,12 +23,12 @@
       "size": "1920x1080"
     },
     {
-      "resolution": "HD",
+      "resolution": "WUXGA",
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_PT-BR5211681438_1920x1200.jpg",
       "size": "1920x1200"
     },
     {
-      "resolution": "UHD4K",
+      "resolution": "UHD",
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_PT-BR5211681438_UHD.jpg",
       "size": "3840x2160"
     },

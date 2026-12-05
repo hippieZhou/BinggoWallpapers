@@ -1,4 +1,4 @@
-{
+﻿{
   "date": "Dec 5, 2026",
   "country": "India",
   "marketCode": "en-IN",
@@ -13,7 +13,7 @@
   "hash": "c282643ececf9d5cb905e83af7af243c",
   "imageResolutions": [
     {
-      "resolution": "Standard",
+      "resolution": "HD",
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-IN9001508760_1366x768.jpg",
       "size": "1366x768"
     },
@@ -23,12 +23,12 @@
       "size": "1920x1080"
     },
     {
-      "resolution": "HD",
+      "resolution": "WUXGA",
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-IN9001508760_1920x1200.jpg",
       "size": "1920x1200"
     },
     {
-      "resolution": "UHD4K",
+      "resolution": "UHD",
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-IN9001508760_UHD.jpg",
       "size": "3840x2160"
     },

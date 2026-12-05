@@ -1,10 +1,14 @@
 // Copyright (c) hippieZhou. All rights reserved.
 
+using System.Diagnostics;
 using BinggoWallpapers.WinUI.ViewModels;
 using BinggoWallpapers.WinUI.Views.Dialogs;
+using CommunityToolkit.WinUI;
 using Microsoft.Extensions.Logging;
 using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Controls;
+using Microsoft.Windows.AppLifecycle;
+using Windows.ApplicationModel.Core;
 
 namespace BinggoWallpapers.WinUI.Views.Controls;
 
@@ -36,10 +40,9 @@ public sealed partial class TitleBarActions : UserControl
             var dialog = new SettingsDialog { XamlRoot = xamlRoot };
             await dialog.ShowAsync();
 
-            if (dialog.ShouldOpenSyncDialog)
+            if (dialog.ShouldPromptRestart)
             {
-                var syncDialog = new ArchiveSyncDialog { XamlRoot = xamlRoot };
-                await syncDialog.ShowAsync();
+                await PromptRestartAsync(xamlRoot, dialog.ViewModel.CurrentTheme);
             }
         }
         catch (Exception ex)
@@ -49,6 +52,42 @@ public sealed partial class TitleBarActions : UserControl
         finally
         {
             _isSettingsDialogOpen = false;
+        }
+    }
+
+    private static async Task PromptRestartAsync(XamlRoot xamlRoot, ElementTheme theme)
+    {
+        var restartDialog = new ContentDialog
+        {
+            XamlRoot = xamlRoot,
+            RequestedTheme = theme,
+            Title = "RestartDialog_Title".GetLocalized(),
+            Content = "RestartDialog_Content".GetLocalized(),
+            PrimaryButtonText = "RestartDialog_PrimaryButton".GetLocalized(),
+            CloseButtonText = "RestartDialog_CloseButton".GetLocalized(),
+            DefaultButton = ContentDialogButton.Primary,
+            Style = Application.Current.Resources["DefaultContentDialogStyle"] as Style,
+        };
+
+        var result = await restartDialog.ShowAsync();
+        if (result == ContentDialogResult.Primary)
+        {
+            RestartApplication();
+        }
+    }
+
+    private static void RestartApplication()
+    {
+        var restartError = AppInstance.Restart(string.Empty);
+        if (restartError != AppRestartFailureReason.RestartPending)
+        {
+            var processPath = Environment.ProcessPath;
+            if (!string.IsNullOrEmpty(processPath))
+            {
+                Process.Start(new ProcessStartInfo(processPath) { UseShellExecute = true });
+            }
+
+            Application.Current.Exit();
         }
     }
 }

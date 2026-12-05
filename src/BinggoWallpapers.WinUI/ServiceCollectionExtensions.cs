@@ -7,7 +7,6 @@ using BinggoWallpapers.WinUI.Selectors.Impl;
 using BinggoWallpapers.WinUI.Services;
 using BinggoWallpapers.WinUI.Services.Impl;
 using BinggoWallpapers.WinUI.ViewModels;
-using BinggoWallpapers.WinUI.Views.Pages;
 using CommunityToolkit.Mvvm.Messaging;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -21,13 +20,13 @@ namespace BinggoWallpapers.WinUI;
 
 public static class ServiceCollectionExtensions
 {
-    public static IServiceCollection AddLogging(this IServiceCollection services, IConfiguration configuration, string appSettingsFileName = "appsettings.json")
+    public static IServiceCollection AddLogging(this IServiceCollection services, IConfiguration configuration)
     {
         var logBaseDir = AppInfo.AppLogsPath;
         services.AddSerilog(loggerConfig =>
         {
             // 从配置文件读取日志选项
-            var options = configuration.GetSection(nameof(LoggingOptions)).Get<LoggingOptions>();
+            var options = configuration.GetSection(nameof(LoggingOptions)).Get<LoggingOptions>() ?? new LoggingOptions();
 
             // 解析最小日志级别
             var minimumLevel = Enum.TryParse<LogEventLevel>(options.MinimumLevel, true, out var level)
@@ -146,12 +145,9 @@ public static class ServiceCollectionExtensions
         services.AddSingleton<HomeViewModel>();
         services.AddSingleton<DownloadsViewModel>();
 
-        // Transient ViewModels & Pages (fresh instance per navigation / dialog)
+        // Transient ViewModels (fresh instance per navigation / dialog)
         services.AddTransient<DetailViewModel>();
         services.AddTransient<SettingsViewModel>();
-        services.AddTransient<ArchiveSyncViewModel>();
-        services.AddTransient<HomePage>();
-        services.AddTransient<DetailPage>();
         return services;
     }
 
@@ -176,7 +172,6 @@ public static class ServiceCollectionExtensions
         services.AddSingleton<IImageExportService, ImageExportService>();
         services.AddSingleton<IImageCacheService, ImageCacheService>();
         services.AddHttpClient("ImageCache");
-        services.AddSingleton<ITrayIconSelectorService, TrayIconSelectorService>();
 
         // Dispatcher Queue
         services.AddSingleton(dispatcherQueue);

@@ -1,4 +1,4 @@
-{
+﻿{
   "date": "",
   "country": "Russia",
   "marketCode": "ru-RU",
@@ -13,7 +13,7 @@
   "hash": "de37e6ef7bb0079744cf7f45ffa62669",
   "imageResolutions": [
     {
-      "resolution": "Standard",
+      "resolution": "HD",
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_ROW8841407540_1366x768.jpg",
       "size": "1366x768"
     },
@@ -23,12 +23,12 @@
       "size": "1920x1080"
     },
     {
-      "resolution": "HD",
+      "resolution": "WUXGA",
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_ROW8841407540_1920x1200.jpg",
       "size": "1920x1200"
     },
     {
-      "resolution": "UHD4K",
+      "resolution": "UHD",
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_ROW8841407540_UHD.jpg",
       "size": "3840x2160"
     },

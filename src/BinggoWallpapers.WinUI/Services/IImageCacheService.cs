@@ -10,9 +10,19 @@ namespace BinggoWallpapers.WinUI.Services;
 public interface IImageCacheService
 {
     /// <summary>
+    /// Local directory storing cached wallpaper image files.
+    /// </summary>
+    string CacheDirectory { get; }
+
+    /// <summary>
     /// Lifetime duration of cached files on disk before they are considered expired.
     /// </summary>
     TimeSpan CacheDuration { get; set; }
+
+    /// <summary>
+    /// Returns the total size in bytes of all cached files currently stored on disk.
+    /// </summary>
+    long GetCacheSizeInBytes();
 
     /// <summary>
     /// Maximum number of decoded <see cref="BitmapImage"/> entries retained in memory (0 disables memory caching).

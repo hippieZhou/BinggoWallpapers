@@ -1,10 +1,8 @@
 // Copyright (c) hippieZhou. All rights reserved.
 
 using BinggoWallpapers.Core.DTOs;
-using BinggoWallpapers.WinUI.Models;
 using BinggoWallpapers.WinUI.ViewModels;
 using CommunityToolkit.WinUI;
-using CommunityToolkit.WinUI.Collections;
 using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Controls;
 using Microsoft.UI.Xaml.Input;
@@ -26,11 +24,6 @@ public sealed partial class HomePage : Page
         ViewModel = App.GetService<HomeViewModel>();
         InitializeComponent();
         Loaded += OnPageLoaded;
-    }
-
-    public static bool IsEmpty(IncrementalLoadingCollection<WallpaperInfoSource, WallpaperInfoDto>? items)
-    {
-        return items is null || !items.Any();
     }
 
     public static string FormatDateTime(DateTime? dateTime)

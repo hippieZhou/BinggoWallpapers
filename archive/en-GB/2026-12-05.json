@@ -1,4 +1,4 @@
-{
+﻿{
   "date": "Dec 5, 2026",
   "country": "UnitedKingdom",
   "marketCode": "en-GB",
@@ -13,7 +13,7 @@
   "hash": "b9c267d664c1b86cb9aba265283e82e9",
   "imageResolutions": [
     {
-      "resolution": "Standard",
+      "resolution": "HD",
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-GB6051247615_1366x768.jpg",
       "size": "1366x768"
     },
@@ -23,12 +23,12 @@
       "size": "1920x1080"
     },
     {
-      "resolution": "HD",
+      "resolution": "WUXGA",
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-GB6051247615_1920x1200.jpg",
       "size": "1920x1200"
     },
     {
-      "resolution": "UHD4K",
+      "resolution": "UHD",
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-GB6051247615_UHD.jpg",
       "size": "3840x2160"
     },

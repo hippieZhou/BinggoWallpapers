@@ -1,7 +1,6 @@
 // Copyright (c) hippieZhou. All rights reserved.
 
 using BinggoWallpapers.Core;
-using BinggoWallpapers.WinUI.Models;
 using BinggoWallpapers.WinUI.Services;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
@@ -53,10 +52,7 @@ public partial class App : Application
                 services.AddOptions();
 
                 services.AddApplicationLayer(DispatcherQueue.GetForCurrentThread());
-                services
-                    .AddCorelayer(AppInfo.AppDataPath)
-                    // 直接从远端仓库归档获取壁纸数据，无需本地数据库同步
-                    .UseRemoteManagementService();
+                services.AddCoreLayer();
             })
 #if DEBUG
             .UseEnvironment(Environments.Development)
@@ -73,27 +69,53 @@ public partial class App : Application
     protected async override void OnLaunched(LaunchActivatedEventArgs args)
     {
         base.OnLaunched(args);
-        await _host.StartAsync();
+        try
+        {
+            await _host.StartAsync();
 
-        var activation = GetService<IActivationService>();
-        await activation.ActivateAsync(args);
+            MainWindow.Closed += OnMainWindowClosed;
 
-        //var notification = GetService<IAppNotificationService>();
-        //notification.Show(string.Format("AppNotificationSamplePayload".GetLocalized(), AppContext.BaseDirectory));
+            var activation = GetService<IActivationService>();
+            await activation.ActivateAsync(args);
 
-        App.GetService<ILogger<App>>().LogInformation("The app has been launched successfully.");
+            GetService<ILogger<App>>().LogInformation("The app has been launched successfully.");
+        }
+        catch (Exception ex)
+        {
+            LogException("OnLaunched", ex);
+            throw;
+        }
+    }
+
+    private async void OnMainWindowClosed(object sender, WindowEventArgs args)
+    {
+        MainWindow.Closed -= OnMainWindowClosed;
+        try
+        {
+            await _host.StopAsync(TimeSpan.FromSeconds(5));
+        }
+        finally
+        {
+            _host.Dispose();
+        }
     }
 
     private async void OnActivated(object sender, AppActivationArguments e)
     {
-        var localArgsDataReference = e.Data;
-
-        var dispatcher = GetService<IUIDispatcher>();
-
-        await dispatcher.EnqueueAsync(async () =>
+        try
         {
-            await GetService<IActivationService>().ActivateAsync(localArgsDataReference);
-        });
+            var localArgsDataReference = e.Data;
+            var dispatcher = GetService<IUIDispatcher>();
+
+            await dispatcher.EnqueueAsync(async () =>
+            {
+                await GetService<IActivationService>().ActivateAsync(localArgsDataReference);
+            });
+        }
+        catch (Exception ex)
+        {
+            LogException("OnActivated", ex);
+        }
     }
 
     private void SetupGlobalExceptionHandlers()
@@ -132,6 +154,14 @@ public partial class App : Application
 
         message += $"\nStack: {ex?.StackTrace}";
 
-        GetService<ILogger<App>>().LogError(ex, message);
+        if (Current is App { _host: { } host } &&
+            host.Services.GetService(typeof(ILogger<App>)) is ILogger<App> logger)
+        {
+            logger.LogError(ex, message);
+        }
+        else
+        {
+            System.Diagnostics.Debug.WriteLine(message);
+        }
     }
 }

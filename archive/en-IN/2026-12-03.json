@@ -1,4 +1,4 @@
-{
+﻿{
   "date": "Dec 4, 2026",
   "country": "India",
   "marketCode": "en-IN",
@@ -13,7 +13,7 @@
   "hash": "4dbb5f0509863dc628634e7075a22ff5",
   "imageResolutions": [
     {
-      "resolution": "Standard",
+      "resolution": "HD",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-IN8834942764_1366x768.jpg",
       "size": "1366x768"
     },
@@ -23,12 +23,12 @@
       "size": "1920x1080"
     },
     {
-      "resolution": "HD",
+      "resolution": "WUXGA",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-IN8834942764_1920x1200.jpg",
       "size": "1920x1200"
     },
     {
-      "resolution": "UHD4K",
+      "resolution": "UHD",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-IN8834942764_UHD.jpg",
       "size": "3840x2160"
     },

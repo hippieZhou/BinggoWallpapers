@@ -1,4 +1,4 @@
-{
+﻿{
   "date": "4 de dic de 2026",
   "country": "Spain",
   "marketCode": "es-ES",
@@ -13,7 +13,7 @@
   "hash": "d9a8dc8eac452b2288d9b9b643637829",
   "imageResolutions": [
     {
-      "resolution": "Standard",
+      "resolution": "HD",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_1366x768.jpg",
       "size": "1366x768"
     },
@@ -23,12 +23,12 @@
       "size": "1920x1080"
     },
     {
-      "resolution": "HD",
+      "resolution": "WUXGA",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_1920x1200.jpg",
       "size": "1920x1200"
     },
     {
-      "resolution": "UHD4K",
+      "resolution": "UHD",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_UHD.jpg",
       "size": "3840x2160"
     },

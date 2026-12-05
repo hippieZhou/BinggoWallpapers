@@ -1,4 +1,4 @@
-{
+﻿{
   "date": "4 déc. 2026",
   "country": "France",
   "marketCode": "fr-FR",
@@ -13,7 +13,7 @@
   "hash": "eb736fe638d833a273a4483f0adc51b4",
   "imageResolutions": [
     {
-      "resolution": "Standard",
+      "resolution": "HD",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_FR-FR2952592865_1366x768.jpg",
       "size": "1366x768"
     },
@@ -23,12 +23,12 @@
       "size": "1920x1080"
     },
     {
-      "resolution": "HD",
+      "resolution": "WUXGA",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_FR-FR2952592865_1920x1200.jpg",
       "size": "1920x1200"
     },
     {
-      "resolution": "UHD4K",
+      "resolution": "UHD",
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_FR-FR2952592865_UHD.jpg",
       "size": "3840x2160"
     },

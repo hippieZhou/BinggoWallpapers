@@ -1,4 +1,4 @@
-{
+﻿{
   "date": "",
   "country": "SouthKorea",
   "marketCode": "ko-KR",
@@ -13,7 +13,7 @@
   "hash": "9a77a37d04a9c34773aa525aba4ce692",
   "imageResolutions": [
     {
-      "resolution": "Standard",
+      "resolution": "HD",
       "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_ROW3438820902_1366x768.jpg",
       "size": "1366x768"
     },
@@ -23,12 +23,12 @@
       "size": "1920x1080"
     },
     {
-      "resolution": "HD",
+      "resolution": "WUXGA",
       "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_ROW3438820902_1920x1200.jpg",
       "size": "1920x1200"
     },
     {
-      "resolution": "UHD4K",
+      "resolution": "UHD",
       "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_ROW3438820902_UHD.jpg",
       "size": "3840x2160"
     },

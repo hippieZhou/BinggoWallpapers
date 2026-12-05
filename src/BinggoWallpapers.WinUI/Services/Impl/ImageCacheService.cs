@@ -24,6 +24,8 @@ public sealed class ImageCacheService : IImageCacheService
     private readonly Dictionary<string, LinkedListNode<(string Key, BitmapImage Image)>> _memoryCache = new(StringComparer.OrdinalIgnoreCase);
     private readonly LinkedList<(string Key, BitmapImage Image)> _memoryLru = new();
 
+    public string CacheDirectory => _cacheDirectory;
+
     public TimeSpan CacheDuration { get; set; } = TimeSpan.FromDays(7);
 
     public int MaxMemoryCacheCount { get; set; } = 64;
@@ -38,7 +40,30 @@ public sealed class ImageCacheService : IImageCacheService
         Directory.CreateDirectory(_cacheDirectory);
 
         // Lazily prune expired disk entries in the background on startup
-        _ = Task.Run(() => ClearAsync(CacheDuration));
+        _ = ClearAsync(CacheDuration);
+    }
+
+    public long GetCacheSizeInBytes()
+    {
+        if (!Directory.Exists(_cacheDirectory))
+        {
+            return 0;
+        }
+
+        long totalBytes = 0;
+        foreach (var filePath in Directory.EnumerateFiles(_cacheDirectory))
+        {
+            try
+            {
+                totalBytes += new FileInfo(filePath).Length;
+            }
+            catch
+            {
+                // Ignore transient file access errors
+            }
+        }
+
+        return totalBytes;
     }
 
     public BitmapImage? TryGetFromMemoryCache(string? imageUrl)

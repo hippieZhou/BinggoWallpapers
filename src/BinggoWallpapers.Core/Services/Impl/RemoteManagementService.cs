@@ -21,31 +21,16 @@ using Microsoft.Extensions.Options;
 namespace BinggoWallpapers.Core.Services.Impl;
 
 /// <summary>
-/// 基于远端 GitHub 仓库归档（archive/{MarketCode}/{yyyy-MM-dd}.json）的壁纸管理服务实现。
-/// <para>
-/// 1. 通过 Git Trees API 一次性获取某个市场的归档索引（文件列表），并在内存中缓存；
-/// 2. 按需（分页）并发从 raw.githubusercontent.com（或配置的镜像）拉取归档文件，文件内容按会话缓存；
-/// 3. 当 GitHub API 不可用（如触发匿名限流）时，自动降级为按日期推算文件名直接拉取。
-/// </para>
-/// 无需本地数据库与同步过程，可显著加速客户端首屏数据获取。
+/// 基于远端静态归档（{BaseUrl}/archive/{marketCode}/index.json 与 {yyyy-MM-dd}.json）的壁纸管理服务实现。
 /// </summary>
 public sealed class RemoteManagementService(
     IServiceScopeFactory serviceScopeFactory,
     IOptions<RemoteArchiveOptions> options,
-    ILogger<RemoteManagementService> logger) : IManagementService
+    ILogger<RemoteManagementService> logger) : IManagementService, IDisposable
 {
     private const string ArchiveFileDateFormat = "yyyy-MM-dd";
     private const string ArchiveFileExtension = ".json";
-
-    /// <summary>
-    /// 查找最新壁纸时最多向前尝试的天数
-    /// </summary>
     private const int LatestLookupLimit = 7;
-
-    /// <summary>
-    /// 降级索引的缓存时长，过期后会重新尝试 GitHub API
-    /// </summary>
-    private static readonly TimeSpan _fallbackIndexCacheDuration = TimeSpan.FromMinutes(5);
 
     private readonly ConcurrentDictionary<MarketCode, Lazy<Task<ArchiveIndex>>> _indexes = new();
     private readonly ConcurrentDictionary<string, RemoteWallpaper> _wallpapers = new(StringComparer.OrdinalIgnoreCase);
@@ -53,10 +38,6 @@ public sealed class RemoteManagementService(
     private readonly ConcurrentDictionary<Guid, string> _details = new();
     private readonly SemaphoreSlim _throttler = new(Math.Max(1, options.Value.MaxConcurrentRequests));
 
-    /// <summary>
-    /// 远端数据由仓库的定时任务收集，客户端无需执行收集流程；
-    /// 这里仅清除索引缓存，使后续查询重新拉取最新的远端索引。
-    /// </summary>
     public Task RunCollectionAsync(CancellationToken cancellationToken = default)
     {
         _indexes.Clear();
@@ -70,30 +51,19 @@ public sealed class RemoteManagementService(
         ArgumentNullException.ThrowIfNull(market);
 
         var marketCode = market.Code;
+        var index = await GetIndexAsync(marketCode, cancellationToken);
 
-        try
+        foreach (var date in index.Dates.Take(LatestLookupLimit))
         {
-            logger.LogInformation("正在从远端仓库获取 {MarketCode} 的最新壁纸信息", marketCode);
-            var index = await GetIndexAsync(marketCode, cancellationToken);
-
-            foreach (var date in index.Dates.Take(LatestLookupLimit))
+            var wallpaper = await GetWallpaperAsync(marketCode, date, cancellationToken);
+            if (wallpaper is not null)
             {
-                var wallpaper = await GetWallpaperAsync(marketCode, date, cancellationToken);
-                if (wallpaper is not null)
-                {
-                    logger.LogInformation("成功从远端仓库获取 {MarketCode} 的最新壁纸信息: {Date}", marketCode, date);
-                    return wallpaper.Dto;
-                }
+                return wallpaper.Dto;
             }
+        }
 
-            logger.LogWarning("远端仓库中未找到 {MarketCode} 的最新壁纸信息", marketCode);
-            return null;
-        }
-        catch (Exception ex) when (ex is not OperationCanceledException)
-        {
-            logger.LogError(ex, "从远端仓库获取 {MarketCode} 最新壁纸信息时发生错误: {Message}", marketCode, ex.Message);
-            throw;
-        }
+        logger.LogWarning("远端归档中未找到 {MarketCode} 的最新壁纸信息", marketCode);
+        return null;
     }
 
     public async Task<IEnumerable<WallpaperInfoDto>> GetByMarketCodeAsync(
@@ -107,31 +77,16 @@ public sealed class RemoteManagementService(
         ArgumentOutOfRangeException.ThrowIfNegativeOrZero(pageSize, nameof(pageSize));
 
         var marketCode = market.Code;
-
-        try
+        var index = await GetIndexAsync(marketCode, cancellationToken);
+        var skip = (long)(pageNumber - 1) * pageSize;
+        if (skip >= index.Dates.Count)
         {
-            logger.LogInformation("正在从远端仓库获取 {MarketCode} 的壁纸信息，页码: {PageNumber}，页大小: {PageSize}",
-                marketCode, pageNumber, pageSize);
-
-            var index = await GetIndexAsync(marketCode, cancellationToken);
-            var skip = (long)(pageNumber - 1) * pageSize;
-            if (skip >= index.Dates.Count)
-            {
-                return [];
-            }
-
-            var dates = index.Dates.Skip((int)skip).Take(pageSize);
-            var wallpapers = await Task.WhenAll(dates.Select(date => GetWallpaperAsync(marketCode, date, cancellationToken)));
-            var result = wallpapers.Where(w => w is not null).Select(w => w.Dto).ToArray();
-
-            logger.LogInformation("成功从远端仓库获取 {MarketCode} 的 {Count} 条壁纸信息", marketCode, result.Length);
-            return result;
+            return [];
         }
-        catch (Exception ex) when (ex is not OperationCanceledException)
-        {
-            logger.LogError(ex, "从远端仓库获取 {MarketCode} 壁纸信息时发生错误: {Message}", marketCode, ex.Message);
-            throw;
-        }
+
+        var dates = index.Dates.Skip((int)skip).Take(pageSize);
+        var wallpapers = await Task.WhenAll(dates.Select(date => GetWallpaperAsync(marketCode, date, cancellationToken)));
+        return wallpapers.Where(w => w is not null).Select(w => w.Dto).ToArray();
     }
 
     public Task<IEnumerable<MarketInfoDto>> GetSupportedMarketCodesAsync(CancellationToken cancellationToken = default)
@@ -151,15 +106,27 @@ public sealed class RemoteManagementService(
         return Task.FromResult(_details.TryGetValue(id, out var json) ? json : string.Empty);
     }
 
+    public void Dispose() => _throttler.Dispose();
+
     #region Archive index
 
     private async Task<ArchiveIndex> GetIndexAsync(MarketCode marketCode, CancellationToken cancellationToken)
     {
         while (true)
         {
-            // Lazy 保证同一市场的索引在并发请求下只加载一次
             var lazy = _indexes.GetOrAdd(marketCode, code => new Lazy<Task<ArchiveIndex>>(() => LoadIndexAsync(code)));
-            var index = await lazy.Value.WaitAsync(cancellationToken);
+            ArchiveIndex index;
+            try
+            {
+                index = await lazy.Value.WaitAsync(cancellationToken);
+            }
+            catch
+            {
+                // 清理失败或已取消的缓存项，确保后续请求可重新拉取
+                _indexes.TryRemove(new KeyValuePair<MarketCode, Lazy<Task<ArchiveIndex>>>(marketCode, lazy));
+                throw;
+            }
+
             if (!index.IsExpired)
             {
                 return index;
@@ -171,8 +138,7 @@ public sealed class RemoteManagementService(
 
     private async Task<ArchiveIndex> LoadIndexAsync(MarketCode marketCode)
     {
-        var opts = options.Value;
-        var cacheDuration = TimeSpan.FromMinutes(Math.Max(1, opts.IndexCacheMinutes));
+        var cacheDuration = TimeSpan.FromMinutes(Math.Max(1, options.Value.IndexCacheMinutes));
 
         try
         {
@@ -189,32 +155,13 @@ public sealed class RemoteManagementService(
                 .ToArray();
 
             logger.LogInformation("成功获取 {MarketCode} 的远端归档索引，共 {Count} 个文件", marketCode, dates.Length);
-            return new ArchiveIndex(dates, DateTimeOffset.UtcNow + cacheDuration, IsFallback: false);
+            return new ArchiveIndex(dates, DateTimeOffset.UtcNow + cacheDuration);
         }
         catch (HttpRequestException ex) when (ex.StatusCode == HttpStatusCode.NotFound)
         {
-            logger.LogWarning("远端仓库中不存在 {MarketCode} 的归档目录", marketCode);
-            return new ArchiveIndex([], DateTimeOffset.UtcNow + cacheDuration, IsFallback: false);
+            logger.LogWarning("远端归档中不存在 {MarketCode} 的索引文件", marketCode);
+            return new ArchiveIndex([], DateTimeOffset.UtcNow + cacheDuration);
         }
-        catch (Exception ex)
-        {
-            // 常见原因：GitHub API 匿名访问限流（60 次/小时）、网络不可达等
-            logger.LogWarning(ex, "获取 {MarketCode} 的远端归档索引失败，降级为按日期推算文件名: {Message}", marketCode, ex.Message);
-            return new ArchiveIndex(BuildFallbackDates(opts.ArchiveStartDate), DateTimeOffset.UtcNow + _fallbackIndexCacheDuration, IsFallback: true);
-        }
-    }
-
-    private static DateOnly[] BuildFallbackDates(DateOnly startDate)
-    {
-        // 归档文件以壁纸开始日期命名，部分时区的“今天”比 UTC 早一天，因此从 UTC 明天开始倒推
-        var endDate = DateOnly.FromDateTime(DateTime.UtcNow).AddDays(1);
-        if (endDate < startDate)
-        {
-            return [];
-        }
-
-        var count = endDate.DayNumber - startDate.DayNumber + 1;
-        return Enumerable.Range(0, count).Select(offset => endDate.AddDays(-offset)).ToArray();
     }
 
     private static DateOnly? TryParseArchiveDate(string fileName)
@@ -263,7 +210,6 @@ public sealed class RemoteManagementService(
 
             if (string.IsNullOrWhiteSpace(json))
             {
-                // 最近两天的文件可能尚未生成，不做缺失缓存，以便后续重试
                 if (date < DateOnly.FromDateTime(DateTime.UtcNow).AddDays(-1))
                 {
                     _missingFiles.TryAdd(key, 0);
@@ -303,9 +249,6 @@ public sealed class RemoteManagementService(
         }
     }
 
-    /// <summary>
-    /// 根据归档路径生成稳定的 Id，保证同一壁纸在多次加载中 Id 一致
-    /// </summary>
     private static Guid CreateDeterministicId(string key)
     {
         var hash = SHA256.HashData(Encoding.UTF8.GetBytes(key));
@@ -314,7 +257,7 @@ public sealed class RemoteManagementService(
 
     #endregion
 
-    private sealed record ArchiveIndex(IReadOnlyList<DateOnly> Dates, DateTimeOffset ExpiresAt, bool IsFallback)
+    private sealed record ArchiveIndex(IReadOnlyList<DateOnly> Dates, DateTimeOffset ExpiresAt)
     {
         public bool IsExpired => DateTimeOffset.UtcNow >= ExpiresAt;
     }

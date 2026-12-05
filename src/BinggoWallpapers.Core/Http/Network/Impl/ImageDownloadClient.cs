@@ -8,235 +8,107 @@ using Microsoft.Extensions.Logging;
 namespace BinggoWallpapers.Core.Http.Network.Impl;
 
 /// <summary>
-/// 图片下载服务实现
+/// 图片下载客户端实现
 /// </summary>
 public sealed class ImageDownloadClient(HttpClient httpClient, ILogger<ImageDownloadClient> logger) : IImageDownloadClient
 {
-    /// <summary>
-    /// 下载单张图片
-    /// </summary>
-    /// <param name="request">下载请求</param>
-    /// <param name="progress">进度报告</param>
-    /// <param name="cancellationToken">取消令牌</param>
-    /// <returns>下载的图片文件路径，失败则返回null</returns>
     public async Task<string> DownloadImageAsync(
         FileDownloadRequest request,
         IProgress<FileDownloadProgress> progress = null,
         CancellationToken cancellationToken = default)
     {
-        var imageUrl = request.ImageUrl;
-        var country = request.Country;
-        var date = request.Date;
-        var resolution = request.Resolution;
-        var downloadDirectory = request.DownloadDirectory;
+        ArgumentNullException.ThrowIfNull(request);
+        ArgumentException.ThrowIfNullOrWhiteSpace(request.ImageUrl);
+        ArgumentException.ThrowIfNullOrWhiteSpace(request.DownloadDirectory);
+        ArgumentException.ThrowIfNullOrWhiteSpace(request.Country);
+        ArgumentException.ThrowIfNullOrWhiteSpace(request.Date);
+        ArgumentException.ThrowIfNullOrWhiteSpace(request.Resolution);
 
-        if (string.IsNullOrWhiteSpace(imageUrl))
-        {
-            logger.LogWarning("图片URL为空，跳过下载");
-            return null;
-        }
-
-        ArgumentException.ThrowIfNullOrEmpty(country);
-        ArgumentException.ThrowIfNullOrEmpty(date);
-        ArgumentException.ThrowIfNullOrEmpty(resolution);
-
-        // 解析文件扩展名
-        var uri = new Uri(imageUrl);
+        var uri = new Uri(request.ImageUrl);
         var fileName = Path.GetFileName(uri.LocalPath);
         if (string.IsNullOrWhiteSpace(fileName) || !Path.HasExtension(fileName))
         {
-            // 如果无法从URL获取文件名，使用默认命名
-            var extension = imageUrl.Contains(".jpg", StringComparison.InvariantCultureIgnoreCase) ? ".jpg" :
-                           imageUrl.Contains(".png", StringComparison.InvariantCultureIgnoreCase) ? ".png" : ".jpg";
-            fileName = $"{resolution}_wallpaper{extension}";
+            var extension = request.ImageUrl.Contains(".png", StringComparison.OrdinalIgnoreCase) ? ".png" : ".jpg";
+            fileName = $"{request.Resolution}_wallpaper{extension}";
         }
 
-        // 创建进度对象
-        var downloadProgress = new FileDownloadProgress
-        {
-            FileName = fileName,
-            Resolution = resolution,
-            Status = DownloadStatus.Waiting
-        };
+        ReportProgress(progress, fileName, request.Resolution, DownloadStatus.Waiting, 0, 0, null, 0, null);
 
-        // 汇报初始状态
-        progress?.Report(downloadProgress);
+        var imagesDir = Path.Combine(request.DownloadDirectory, request.Country, request.Date, HTTPConstants.ImagesSubDirectoryName);
+        Directory.CreateDirectory(imagesDir);
+
+        var filePath = Path.Combine(imagesDir, fileName);
+
+        if (File.Exists(filePath))
+        {
+            var existingInfo = new FileInfo(filePath);
+            if (existingInfo.Length > 0)
+            {
+                logger.LogDebug("图片文件已存在，跳过下载: {FilePath}", filePath);
+                ReportProgress(progress, fileName, request.Resolution, DownloadStatus.Completed, 100.0, existingInfo.Length, existingInfo.Length, 0, TimeSpan.Zero);
+                return filePath;
+            }
+
+            File.Delete(filePath);
+        }
+
+        logger.LogInformation("开始下载图片: {Resolution} - {FileName}", request.Resolution, fileName);
+        ReportProgress(progress, fileName, request.Resolution, DownloadStatus.InProgress, 0, 0, null, 0, null);
+
+        using var payload = new HttpRequestMessage(HttpMethod.Get, uri);
+        payload.Headers.TryAddWithoutValidation("Accept", HTTPConstants.HttpHeaders.AcceptImage);
+        payload.Headers.TryAddWithoutValidation("Cache-Control", HTTPConstants.HttpHeaders.CacheControl);
+
+        using var response = await httpClient.SendAsync(payload, HttpCompletionOption.ResponseHeadersRead, cancellationToken);
+        response.EnsureSuccessStatusCode();
+
+        var contentLength = response.Content.Headers.ContentLength;
+        var tempPath = $"{filePath}.{Guid.NewGuid():N}.tmp";
 
         try
         {
-            // 创建目录结构：Country/Date/Images/
-            var countryDir = Path.Combine(downloadDirectory, country);
-            var dateDir = Path.Combine(countryDir, date);
-            var imagesDir = Path.Combine(dateDir, HTTPConstants.ImagesSubDirectoryName);
-            Directory.CreateDirectory(imagesDir);
-
-            // 生成完整的文件路径
-            var filePath = Path.Combine(imagesDir, fileName);
-
-            // 检查文件是否已存在
-            if (File.Exists(filePath))
+            await using var contentStream = await response.Content.ReadAsStreamAsync(cancellationToken);
+            await using (var fileStream = new FileStream(tempPath, FileMode.Create, FileAccess.Write, FileShare.None, 81920, useAsync: true))
             {
-                var fileInfo = new FileInfo(filePath);
-                if (fileInfo.Length > 0)
-                {
-                    logger.LogDebug("📁 图片文件已存在，跳过下载: {FilePath}", filePath);
-
-                    // 汇报跳过状态
-                    downloadProgress.ErrorMessage = "文件已存在，跳过下载";
-                    downloadProgress.Status = DownloadStatus.Completed;
-                    downloadProgress.PercentageComplete = 100.0;
-                    downloadProgress.BytesDownloaded = fileInfo.Length;
-                    downloadProgress.TotalBytes = fileInfo.Length;
-                    progress?.Report(downloadProgress);
-
-                    return filePath;
-                }
-                else
-                {
-                    // 如果文件存在但大小为0，删除并重新下载
-                    File.Delete(filePath);
-                    logger.LogWarning("🗑️ 删除损坏的图片文件: {FilePath}", filePath);
-                }
+                await CopyStreamWithProgressAsync(contentStream, fileStream, fileName, request.Resolution, contentLength, progress, cancellationToken);
+                await fileStream.FlushAsync(cancellationToken);
             }
 
-            logger.LogInformation("📥 开始下载图片: {Resolution} - {FileName}", resolution, fileName);
-
-            // 更新进度状态为下载中
-            downloadProgress.Status = DownloadStatus.InProgress;
-            progress?.Report(downloadProgress);
-
-            // 创建HTTP请求
-            using var payload = new HttpRequestMessage(HttpMethod.Get, imageUrl);
-            payload.Headers.Add("User-Agent", HTTPConstants.HttpHeaders.UserAgent);
-            payload.Headers.Add("Accept", HTTPConstants.HttpHeaders.AcceptImage);
-            payload.Headers.Add("Accept-Encoding", HTTPConstants.HttpHeaders.AcceptEncoding);
-            payload.Headers.Add("Cache-Control", HTTPConstants.HttpHeaders.CacheControl);
-
-            // 发送请求并下载
-            using var response = await httpClient.SendAsync(payload, HttpCompletionOption.ResponseHeadersRead, cancellationToken);
-
-            if (!response.IsSuccessStatusCode)
-            {
-                var errorMsg = $"HTTP状态码: {response.StatusCode}";
-                logger.LogError("❌ 下载图片失败，HTTP状态码: {StatusCode}, URL: {ImageUrl}", response.StatusCode, imageUrl);
-
-                // 汇报失败状态
-                downloadProgress.Status = DownloadStatus.Failed;
-                downloadProgress.ErrorMessage = errorMsg;
-                progress?.Report(downloadProgress);
-
-                return null;
-            }
-
-            // 检查内容类型
-            var contentType = response.Content.Headers.ContentType?.MediaType;
-            if (contentType != null && !contentType.StartsWith("image/"))
-            {
-                logger.LogWarning("⚠️ 响应内容类型不是图片: {ContentType}, URL: {ImageUrl}", contentType, imageUrl);
-                // 但仍然尝试下载，因为有些服务器可能返回错误的Content-Type
-            }
-
-            // 获取文件大小
-            var contentLength = response.Content.Headers.ContentLength;
-            downloadProgress.TotalBytes = contentLength;
-            var fileSizeText = contentLength.HasValue ? $"{contentLength.Value / 1024.0 / 1024.0:F2} MB" : "未知大小";
-
-            logger.LogInformation("📊 图片信息: 大小 {FileSize}", fileSizeText);
-
-            // 下载并写入临时文件，完成后原子替换目标文件，避免取消或异常残留损坏图片
-            var tempPath = $"{filePath}.{Guid.NewGuid():N}.tmp";
-            try
-            {
-                using var contentStream = await response.Content.ReadAsStreamAsync(cancellationToken);
-                await using (var fileStream = new FileStream(tempPath, FileMode.Create, FileAccess.Write, FileShare.None, 81920, useAsync: true))
-                {
-                    await CopyStreamWithProgressAsync(contentStream, fileStream, downloadProgress, progress, cancellationToken);
-                    await fileStream.FlushAsync(cancellationToken);
-                }
-
-                var downloadedFileInfo = new FileInfo(tempPath);
-                if (downloadedFileInfo.Length == 0)
-                {
-                    TryDeleteFile(tempPath);
-                    logger.LogError("❌ 下载的文件大小为0，删除文件: {FilePath}", filePath);
-
-                    downloadProgress.Status = DownloadStatus.Failed;
-                    downloadProgress.ErrorMessage = "下载的文件大小为0";
-                    progress?.Report(downloadProgress);
-
-                    return null;
-                }
-
-                File.Move(tempPath, filePath, overwrite: true);
-
-                logger.LogInformation("✅ 图片下载成功: {FilePath} ({FileSize})", filePath, $"{downloadedFileInfo.Length / 1024.0 / 1024.0:F2} MB");
-
-                downloadProgress.Status = DownloadStatus.Completed;
-                downloadProgress.PercentageComplete = 100.0;
-                downloadProgress.BytesDownloaded = downloadedFileInfo.Length;
-                downloadProgress.TotalBytes = downloadedFileInfo.Length;
-                progress?.Report(downloadProgress);
-
-                return filePath;
-            }
-            catch
+            var downloadedInfo = new FileInfo(tempPath);
+            if (downloadedInfo.Length == 0)
             {
                 TryDeleteFile(tempPath);
-                throw;
+                throw new InvalidDataException($"Downloaded file is empty: {request.ImageUrl}");
             }
+
+            File.Move(tempPath, filePath, overwrite: true);
+            ReportProgress(progress, fileName, request.Resolution, DownloadStatus.Completed, 100.0, downloadedInfo.Length, downloadedInfo.Length, 0, TimeSpan.Zero);
+            return filePath;
         }
-        catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
+        catch (OperationCanceledException)
         {
-            downloadProgress.Status = DownloadStatus.Canceled;
-            progress?.Report(downloadProgress);
+            TryDeleteFile(tempPath);
+            ReportProgress(progress, fileName, request.Resolution, DownloadStatus.Canceled, 0, 0, contentLength, 0, null);
             throw;
-        }
-        catch (HttpRequestException ex)
-        {
-            logger.LogError(ex, "🌐 网络请求失败: {Message}, URL: {ImageUrl}", ex.Message, imageUrl);
-
-            // 汇报失败状态
-            downloadProgress.Status = DownloadStatus.Failed;
-            downloadProgress.ErrorMessage = $"网络请求失败: {ex.Message}";
-            progress?.Report(downloadProgress);
-
-            return null;
-        }
-        catch (TaskCanceledException ex) when (ex.InnerException is TimeoutException)
-        {
-            logger.LogError(ex, "⏱️ 下载超时: {Message}, URL: {ImageUrl}", ex.Message, imageUrl);
-
-            // 汇报失败状态
-            downloadProgress.Status = DownloadStatus.Failed;
-            downloadProgress.ErrorMessage = $"下载超时: {ex.Message}";
-            progress?.Report(downloadProgress);
-
-            return null;
         }
         catch (Exception ex)
         {
-            logger.LogError(ex, "💥 下载图片时发生未知错误: {Message}, URL: {ImageUrl}", ex.Message, imageUrl);
-
-            // 汇报失败状态
-            downloadProgress.Status = DownloadStatus.Failed;
-            downloadProgress.ErrorMessage = $"未知错误: {ex.Message}";
-            progress?.Report(downloadProgress);
-
-            return null;
+            TryDeleteFile(tempPath);
+            ReportProgress(progress, fileName, request.Resolution, DownloadStatus.Failed, 0, 0, contentLength, 0, null, ex.Message);
+            throw;
         }
     }
 
-    /// <summary>
-    /// 带进度汇报的流复制方法
-    /// </summary>
     private static async Task CopyStreamWithProgressAsync(
         Stream source,
         FileStream destination,
-        FileDownloadProgress progress,
+        string fileName,
+        string resolution,
+        long? totalBytes,
         IProgress<FileDownloadProgress> progressReporter,
-        CancellationToken cancellationToken = default)
+        CancellationToken cancellationToken)
     {
-        var buffer = new byte[81920]; // 80KB 缓冲区
+        var buffer = new byte[81920];
         var totalBytesRead = 0L;
         var startTime = DateTime.UtcNow;
         var lastReportTime = startTime;
@@ -248,52 +120,50 @@ public sealed class ImageDownloadClient(HttpClient httpClient, ILogger<ImageDown
             totalBytesRead += bytesRead;
 
             var currentTime = DateTime.UtcNow;
-
-            // 更新进度（每100ms汇报一次，避免过于频繁）
             if (currentTime - lastReportTime >= TimeSpan.FromMilliseconds(HTTPConstants.ProgressReportIntervalMs))
             {
-                progress.BytesDownloaded = totalBytesRead;
+                var percentage = totalBytes is > 0 ? (double)totalBytesRead / totalBytes.Value * 100.0 : 0;
+                var elapsed = currentTime - startTime;
+                var speed = elapsed.TotalSeconds > 0 ? totalBytesRead / elapsed.TotalSeconds : 0;
+                TimeSpan? eta = totalBytes.HasValue && speed > 0
+                    ? TimeSpan.FromSeconds(Math.Max(0, totalBytes.Value - totalBytesRead) / speed)
+                    : null;
 
-                // 计算进度百分比
-                if (progress.TotalBytes.HasValue && progress.TotalBytes > 0)
-                {
-                    progress.PercentageComplete = (double)totalBytesRead / progress.TotalBytes.Value * 100.0;
-                }
-
-                // 计算下载速度
-                var elapsedTime = currentTime - startTime;
-                if (elapsedTime.TotalSeconds > 0)
-                {
-                    progress.BytesPerSecond = totalBytesRead / elapsedTime.TotalSeconds;
-
-                    // 估算剩余时间
-                    if (progress.TotalBytes.HasValue && progress.BytesPerSecond > 0)
-                    {
-                        var remainingBytes = progress.TotalBytes.Value - totalBytesRead;
-                        progress.EstimatedTimeRemaining = TimeSpan.FromSeconds(remainingBytes / progress.BytesPerSecond);
-                    }
-                }
-
-                progressReporter?.Report(progress);
+                ReportProgress(progressReporter, fileName, resolution, DownloadStatus.InProgress, percentage, totalBytesRead, totalBytes, speed, eta);
                 lastReportTime = currentTime;
             }
         }
 
-        // 最终状态更新
-        progress.BytesDownloaded = totalBytesRead;
-        if (progress.TotalBytes.HasValue && progress.TotalBytes > 0)
-        {
-            progress.PercentageComplete = (double)totalBytesRead / progress.TotalBytes.Value * 100.0;
-        }
+        var finalPercentage = totalBytes is > 0 ? (double)totalBytesRead / totalBytes.Value * 100.0 : 100.0;
+        var finalElapsed = DateTime.UtcNow - startTime;
+        var finalSpeed = finalElapsed.TotalSeconds > 0 ? totalBytesRead / finalElapsed.TotalSeconds : 0;
+        ReportProgress(progressReporter, fileName, resolution, DownloadStatus.InProgress, finalPercentage, totalBytesRead, totalBytes, finalSpeed, TimeSpan.Zero);
+    }
 
-        var finalElapsedTime = DateTime.UtcNow - startTime;
-        if (finalElapsedTime.TotalSeconds > 0)
+    private static void ReportProgress(
+        IProgress<FileDownloadProgress> reporter,
+        string fileName,
+        string resolution,
+        DownloadStatus status,
+        double percentage,
+        long bytesDownloaded,
+        long? totalBytes,
+        double bytesPerSecond,
+        TimeSpan? eta,
+        string errorMessage = null)
+    {
+        reporter?.Report(new FileDownloadProgress
         {
-            progress.BytesPerSecond = totalBytesRead / finalElapsedTime.TotalSeconds;
-        }
-
-        progress.EstimatedTimeRemaining = TimeSpan.Zero;
-        progressReporter?.Report(progress);
+            FileName = fileName,
+            Resolution = resolution,
+            Status = status,
+            PercentageComplete = percentage,
+            BytesDownloaded = bytesDownloaded,
+            TotalBytes = totalBytes,
+            BytesPerSecond = bytesPerSecond,
+            EstimatedTimeRemaining = eta,
+            ErrorMessage = errorMessage
+        });
     }
 
     private static void TryDeleteFile(string path)

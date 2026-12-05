@@ -48,8 +48,6 @@ public sealed partial class WallpaperCanvas : UserControl
         }
     }
 
-    public CanvasControl GetCanvasControl() => Canvas;
-
     #region DependencyProperties
 
     [GeneratedDependencyProperty]
@@ -76,7 +74,7 @@ public sealed partial class WallpaperCanvas : UserControl
     [GeneratedDependencyProperty]
     public partial float BlurAmount { get; set; }
 
-    [GeneratedDependencyProperty]
+    [GeneratedDependencyProperty(DefaultValue = 1F)]
     public partial float Pixelation { get; set; }
 
     [GeneratedDependencyProperty]
@@ -138,6 +136,11 @@ public sealed partial class WallpaperCanvas : UserControl
 
         var session = args.DrawingSession;
         var canvasSize = sender.Size;
+        if (canvasSize.Width <= 0 || canvasSize.Height <= 0 ||
+            WallpaperImage.Size.Width <= 0 || WallpaperImage.Size.Height <= 0)
+        {
+            return;
+        }
 
         try
         {

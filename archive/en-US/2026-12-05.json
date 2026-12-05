@@ -1,4 +1,4 @@
-{
+﻿{
   "date": "Dec 5, 2026",
   "country": "UnitedStates",
   "marketCode": "en-US",
@@ -13,7 +13,7 @@
   "hash": "b2c8b3d0909530961e54376ba42bc082",
   "imageResolutions": [
     {
-      "resolution": "Standard",
+      "resolution": "HD",
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_1366x768.jpg",
       "size": "1366x768"
     },
@@ -23,12 +23,12 @@
       "size": "1920x1080"
     },
     {
-      "resolution": "HD",
+      "resolution": "WUXGA",
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_1920x1200.jpg",
       "size": "1920x1200"
     },
     {
-      "resolution": "UHD4K",
+      "resolution": "UHD",
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg",
       "size": "3840x2160"
     },

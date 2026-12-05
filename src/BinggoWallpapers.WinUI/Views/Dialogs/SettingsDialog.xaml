@@ -111,13 +111,6 @@
                 HeaderIcon="{ui:FontIcon Glyph=&#xE768;}">
                 <ToggleSwitch IsOn="{x:Bind ViewModel.IsStartupEnabled, Mode=TwoWay}" />
             </controls:SettingsCard>
-            <controls:SettingsCard
-                x:Uid="SettingsPage_TrayIconExpander"
-                d:Description="Keep the app accessible in the system tray when closing the window"
-                d:Header="System tray icon"
-                HeaderIcon="{ui:FontIcon Glyph=&#xE7C4;}">
-                <ToggleSwitch IsOn="{x:Bind ViewModel.IsTrayIconEnabled, Mode=TwoWay}" />
-            </controls:SettingsCard>
 
             <!--  Storage & data  -->
             <TextBlock
@@ -154,17 +147,33 @@
                     </controls:SettingsCard>
                 </controls:SettingsExpander.Items>
             </controls:SettingsExpander>
-            <controls:SettingsCard
-                x:Uid="SettingsPage_SyncCard"
-                d:Description="Sync historical wallpaper metadata from the GitHub archive repository"
-                d:Header="Sync archive data"
-                HeaderIcon="{ui:FontIcon Glyph=&#xEDAB;}">
+            <controls:SettingsExpander
+                x:Uid="SettingsPage_CacheExpander"
+                d:Description="Cache viewed wallpaper images locally for faster loading and smoother transitions"
+                d:Header="Image cache"
+                HeaderIcon="{ui:FontIcon Glyph=&#xEDA2;}">
                 <Button
-                    x:Uid="SettingsPage_SyncButton"
+                    x:Uid="SettingsPage_CacheClearButton"
                     MinWidth="96"
-                    d:Content="Sync now"
-                    Command="{x:Bind ViewModel.FetchFromGithubCommand}" />
-            </controls:SettingsCard>
+                    d:Content="Clear cache"
+                    Command="{x:Bind ViewModel.CacheCleanUpCommand}" />
+                <controls:SettingsExpander.Items>
+                    <controls:SettingsCard>
+                        <controls:SettingsCard.Header>
+                            <HyperlinkButton
+                                Padding="0"
+                                Command="{x:Bind ViewModel.OpenFolderCommand}"
+                                CommandParameter="{x:Bind ViewModel.CachePath, Mode=OneTime}"
+                                Content="{x:Bind ViewModel.CachePath, Mode=OneTime}"
+                                ToolTipService.ToolTip="{x:Bind ViewModel.CachePath, Mode=OneTime}" />
+                        </controls:SettingsCard.Header>
+                        <TextBlock
+                            Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                            IsTextSelectionEnabled="True"
+                            Text="{x:Bind ViewModel.CacheFileSizeInBytes, Mode=OneWay, Converter={StaticResource FileSizeToFriendlyStringConverter}}" />
+                    </controls:SettingsCard>
+                </controls:SettingsExpander.Items>
+            </controls:SettingsExpander>
             <controls:SettingsExpander
                 x:Uid="SettingsPage_LogExpander"
                 d:Description="Record runtime diagnostics and error logs to help troubleshoot issues"
@@ -242,12 +251,10 @@
                             <HyperlinkButton Content="WinUIEx" NavigateUri="https://dotmorten.github.io/WinUIEx" />
                             <HyperlinkButton Content="Labs-Windows" NavigateUri="https://github.com/CommunityToolkit/Labs-Windows" />
                             <HyperlinkButton Content="ImageEx.WinUI" NavigateUri="https://github.com/4OTbIPE/imageex" />
-                            <HyperlinkButton Content="DesktopFlyouts.WinUI" NavigateUri="https://github.com/0x5bfa/TrayIconFlyout" />
                             <HyperlinkButton Content="Windows Community Toolkit" NavigateUri="https://aka.ms/toolkit/windows" />
                             <HyperlinkButton Content="Win2D" NavigateUri="https://github.com/Microsoft/Win2D" />
                             <HyperlinkButton Content="CsWin32" NavigateUri="https://github.com/Microsoft/CsWin32" />
                             <HyperlinkButton Content="Serilog" NavigateUri="https://github.com/serilog" />
-                            <HyperlinkButton Content="Microsoft.EntityFrameworkCore.Sqlite" NavigateUri="https://github.com/dotnet/efcore" />
                         </StackPanel>
                     </controls:SettingsCard>
                     <controls:SettingsCard
