@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "Un panorama da fiaba",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Bastione dei Pescatori sul Danubio, Budapest, Ungheria (© ZoltanGabor/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=bastione+dei+pescatori&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261205_BlueDanube%22&FORM=HPQUIZ",
+  "hash": "0d0a7cae58a62074d1586cdebf0a14ed",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_IT-IT2541102273_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_IT-IT2541102273_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_IT-IT2541102273_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_IT-IT2541102273_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_IT-IT2541102273_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261205",
+    "fullStartDateTime": "202612052300",
+    "endDate": "20261206"
+  },
+  "createdAt": "202612060824",
+  "originalUrlBase": "/th?id=OHR.BlueDanube_IT-IT2541102273"
+}

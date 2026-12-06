@@ -1,0 +1,48 @@
+﻿{
+  "date": "2026 年 12月 月 6 日",
+  "country": "Japan",
+  "marketCode": "ja-JP",
+  "title": "おとぎ話のような絶景",
+  "bsTitle": "おとぎ話のような絶景",
+  "caption": "ドナウ川を見下ろす漁夫の砦、ハンガリー",
+  "copyright": "ドナウ川を見下ろす漁夫の砦、ブダペスト、ハンガリー (© ZoltanGabor/Getty Images)",
+  "copyrightOnly": "© ZoltanGabor/Getty Images",
+  "copyrightLink": "/search?q=%e6%bc%81%e5%a4%ab%e3%81%ae%e7%a0%a6&form=hpcapt&filters=HpDate%3a%2220261205_1500%22",
+  "description": "ハンガリーの首都ブダペストにある漁夫の砦は、ドナウ川と美しい街並みを一望できる人気のスポットです。1895年から1902年にかけて建てられたこの建物には、ハンガリー建国に関わった7つの部族を象徴する塔が並んでいます。おとぎ話に出てきそうな石造りの塔の向こうには、ゆったりと流れるドナウ川と壮麗な国会議事堂が見えます。夕暮れには街が色鮮やかな空に包まれ、まるで映画のワンシーンのような景色が広がります。",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261205_BlueDanube%22&FORM=HPQUIZ",
+  "hash": "393cd3ca1422d535ea480676b789086d",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261205",
+    "fullStartDateTime": "202612051500",
+    "endDate": "20261206"
+  },
+  "createdAt": "202612060824",
+  "originalUrlBase": "/th?id=OHR.BlueDanube_JA-JP8580928336"
+}

@@ -1,0 +1,48 @@
+﻿{
+  "date": "6 de dic de 2026",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "Panorama de cuento",
+  "bsTitle": "Panorama de cuento",
+  "caption": "Bastión de los Pescadores con vistas al Danubio, Hungría",
+  "copyright": "Bastión de los Pescadores con vistas al río Danubio, Budapest, Hungría (© ZoltanGabor/Getty Images)",
+  "copyrightOnly": "© ZoltanGabor/Getty Images",
+  "copyrightLink": "/search?q=Basti%c3%b3n+de+los+Pescadores&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
+  "description": "Ubicado sobre el Danubio, el Bastión de los Pescadores ofrece amplias vistas de Budapest desde el histórico barrio del Castillo de Buda, parte de un sitio Patrimonio de la Humanidad de la UNESCO. Construido entre 1895 y 1902 para conmemorar el milenario del Estado húngaro, este bastión de inspiración medieval cuenta con siete torres que simbolizan a los jefes magiares asociados con la fundación de Hungría en el año 895. En la imagen de hoy, las torres de piedra del Bastión, dignas de un cuento, se asoman al serpenteante Danubio hacia el destacado edificio del Parlamento húngaro, mientras el resto de Budapest resplandece bajo un colorido cielo vespertino, creando un panorama onírico y cinematográfico.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261205_BlueDanube%22&FORM=HPQUIZ",
+  "hash": "7bcac1286d96e6e7845c8edb1fe88e94",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_ES-ES8407881629_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_ES-ES8407881629_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_ES-ES8407881629_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_ES-ES8407881629_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_ES-ES8407881629_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261205",
+    "fullStartDateTime": "202612052300",
+    "endDate": "20261206"
+  },
+  "createdAt": "202612060824",
+  "originalUrlBase": "/th?id=OHR.BlueDanube_ES-ES8407881629"
+}

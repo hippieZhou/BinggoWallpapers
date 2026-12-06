@@ -1,0 +1,48 @@
+﻿{
+  "date": "6 déc. 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Millénaire d’une nation",
+  "bsTitle": "Millénaire d’une nation",
+  "caption": "Le Bastion des pêcheurs surplombant le Danube",
+  "copyright": "Le Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie (© ZoltanGabor/Getty Images)",
+  "copyrightOnly": "© ZoltanGabor/Getty Images",
+  "copyrightLink": "/search?q=bastion+des+p%c3%aacheurs&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
+  "description": "Perché au-dessus du Danube, le Bastion des Pêcheurs offre une vue imprenable sur Budapest depuis le quartier historique du château de Buda, inscrit au patrimoine mondial de l’UNESCO. Construit entre 1895 et 1902 pour marquer le millénaire de l’État hongrois, cet édifice de style médiévale comporte sept tours symbolisant les chefs magyars associés à la fondation de la Hongrie en 895.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261205_BlueDanube%22&FORM=HPQUIZ",
+  "hash": "0f4fae482e82235b05bf923ea479cfc3",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261205",
+    "fullStartDateTime": "202612052300",
+    "endDate": "20261206"
+  },
+  "createdAt": "202612060824",
+  "originalUrlBase": "/th?id=OHR.BlueDanube_FR-FR6093280311"
+}
