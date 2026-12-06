@@ -22,6 +22,12 @@ English | **[中文](README.zh-CN.md)**
 ![.NET 11](https://img.shields.io/badge/.NET-11.0-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+## 📸 Preview
+
+<div align="center">
+  <img src="design/Screenshorts/Snipaste_2026-12-06_19-08-47.png" alt="Binggo Wallpapers Screenshot" width="100%">
+</div>
+
 ## ✨ Features
 
 ### 🌍 Multi-Region Support

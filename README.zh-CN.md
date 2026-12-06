@@ -22,6 +22,12 @@
 ![.NET 11](https://img.shields.io/badge/.NET-11.0-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+## 📸 效果预览
+
+<div align="center">
+  <img src="design/Screenshorts/Snipaste_2026-12-06_19-08-47.png" alt="Binggo Wallpapers 效果图" width="100%">
+</div>
+
 ## ✨ 功能特性
 
 ### 🌍 多地区支持
