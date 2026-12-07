@@ -222,13 +222,12 @@ jobs:
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "*💡 支持手动触发，可自定义目标市场和收集参数*" >> $GITHUB_STEP_SUMMARY
 
-  deploy-pages:
+  build-pages:
     needs: collect-wallpapers
     if: needs.collect-wallpapers.outputs.has_changes == 'true' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      artifact_name: ${{ steps.artifact_meta.outputs.name }}
 
     steps:
       - name: 检出最新归档数据
@@ -260,11 +259,26 @@ jobs:
       - name: 配置 GitHub Pages
         uses: actions/configure-pages@v5
 
+      - name: 生成唯一产物名称
+        id: artifact_meta
+        run: echo "name=github-pages-${{ github.run_attempt }}" >> "$GITHUB_OUTPUT"
+
       - name: 上传 Pages 产物
         uses: actions/upload-pages-artifact@v3
         with:
+          name: ${{ steps.artifact_meta.outputs.name }}
           path: _site
 
+  deploy-pages:
+    needs: build-pages
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
       - name: 部署到 GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.build-pages.outputs.artifact_name }}
