@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "La bellezza di Banff",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Lago Moraine, Parco Nazionale Banff, Canada (© sara_winter/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Lago+Moraine+Parco+Nazionale+Banff&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261206_BNPsunrise%22&FORM=HPQUIZ",
+  "hash": "45d868a21739df12b547e8e1dde03e2b",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_IT-IT2933010710_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_IT-IT2933010710_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_IT-IT2933010710_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_IT-IT2933010710_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_IT-IT2933010710_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261206",
+    "fullStartDateTime": "202612062300",
+    "endDate": "20261207"
+  },
+  "createdAt": "202612070915",
+  "originalUrlBase": "/th?id=OHR.BNPsunrise_IT-IT2933010710"
+}

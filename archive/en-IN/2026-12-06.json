@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 7, 2026",
+  "country": "India",
+  "marketCode": "en-IN",
+  "title": "Beauty in Banff",
+  "bsTitle": "Beauty in Banff",
+  "caption": "Moraine Lake, Banff National Park, Canada",
+  "copyright": "Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)",
+  "copyrightOnly": "© sara_winter/Getty Images",
+  "copyrightLink": "/search?q=Moraine+Lake+Banff+National+Park&form=hpcapt&filters=HpDate%3a%2220261206_1830%22",
+  "description": "Set among the rugged peaks of Banff National Park, Moraine Lake is one of Canada's most striking mountain landscapes. Nestled in the Valley of the Ten Peaks, the lake owes its turquoise colour to the fine rock particles suspended in its glacial meltwater. They scatter the sunlight when it hits, reflecting blue-green wavelengths. From the shoreline, forests of spruce and fir frame the view, while hiking trails offer different perspectives of the surrounding Canadian Rockies.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261206_BNPsunrise%22&FORM=HPQUIZ",
+  "hash": "75f1fda3da4e688ba2e5782ab543f0a0",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261206",
+    "fullStartDateTime": "202612061830",
+    "endDate": "20261207"
+  },
+  "createdAt": "202612070915",
+  "originalUrlBase": "/th?id=OHR.BNPsunrise_EN-IN9408285419"
+}

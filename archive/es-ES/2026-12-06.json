@@ -1,0 +1,48 @@
+﻿{
+  "date": "7 de dic de 2026",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "Belleza en Banff",
+  "bsTitle": "Belleza en Banff",
+  "caption": "Lago Moraine, Parque Nacional Banff, Canadá",
+  "copyright": "Lago Moraine, Parque Nacional Banff, Canadá (© sara_winter/Getty Images)",
+  "copyrightOnly": "© sara_winter/Getty Images",
+  "copyrightLink": "/search?q=Lago+Moraine+Parque+Nacional+Banff&form=hpcapt&filters=HpDate%3a%2220261206_2300%22",
+  "description": "Entre los escarpados picos del Parque Nacional Banff, el lago Moraine es uno de los paisajes de montaña más impresionantes de Canadá. Sus aguas de un turquesa intenso se alimentan de glaciares y están rodeadas por las imponentes cumbres del valle de los Diez Picos. El color característico del lago procede de finas partículas de roca que arrastra el agua de deshielo glaciar y que dispersan la luz del sol. Desde la orilla, bosques de abetos y piceas enmarcan la vista, mientras que los senderos ofrecen distintas perspectivas de las Montañas Rocosas canadienses. Es una escena modelada por el hielo, la piedra y el tiempo.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261206_BNPsunrise%22&FORM=HPQUIZ",
+  "hash": "723913f1a5ae83bfbac2c2247a0c2389",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_ES-ES8696159763_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_ES-ES8696159763_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_ES-ES8696159763_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_ES-ES8696159763_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_ES-ES8696159763_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261206",
+    "fullStartDateTime": "202612062300",
+    "endDate": "20261207"
+  },
+  "createdAt": "202612070915",
+  "originalUrlBase": "/th?id=OHR.BNPsunrise_ES-ES8696159763"
+}

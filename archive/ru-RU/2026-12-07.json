@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Russia",
+  "marketCode": "ru-RU",
+  "title": "Info",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Moraine+Lake+Banff+National+Park&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_BNPsunrise%22&FORM=HPQUIZ",
+  "hash": "df279560ff4a17124263d3ee6723d6af",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_ROW9591741388_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_ROW9591741388_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_ROW9591741388_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_ROW9591741388_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BNPsunrise_ROW9591741388_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261207",
+    "fullStartDateTime": "202612070800",
+    "endDate": "20261208"
+  },
+  "createdAt": "202612070915",
+  "originalUrlBase": "/th?id=OHR.BNPsunrise_ROW9591741388"
+}
