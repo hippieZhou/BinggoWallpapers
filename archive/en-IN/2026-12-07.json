@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 8, 2026",
+  "country": "India",
+  "marketCode": "en-IN",
+  "title": "Dance of the Northern Lights",
+  "bsTitle": "Dance of the Northern Lights",
+  "caption": "Levi, Lapland, Finland",
+  "copyright": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
+  "copyrightOnly": "© Roberto Moiola/Getty Images",
+  "copyrightLink": "/search?q=Finnish+Lapland&form=hpcapt&filters=HpDate%3a%2220261207_1830%22",
+  "description": "North of the Arctic Circle, Finnish Lapland experiences long winter nights that provide a dark canvas for the wondrous aurora borealis. This night sky spectacle happens when charged solar particles crash into gases in Earth's upper atmosphere and can be seen roughly 200 nights a year in this region. In today's image, brilliant green ribbons sweep across the night sky above a lone snow-laden evergreen in Levi, creating a wintry scene that feels straight out of a snow globe.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_LaplandTree%22&FORM=HPQUIZ",
+  "hash": "10c083a211db4c40bda6186668bc716f",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_EN-IN9575865841_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_EN-IN9575865841_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_EN-IN9575865841_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_EN-IN9575865841_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_EN-IN9575865841_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261207",
+    "fullStartDateTime": "202612071830",
+    "endDate": "20261208"
+  },
+  "createdAt": "202612081130",
+  "originalUrlBase": "/th?id=OHR.LaplandTree_EN-IN9575865841"
+}

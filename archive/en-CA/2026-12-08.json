@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 8, 2026",
+  "country": "Canada",
+  "marketCode": "en-CA",
+  "title": "Dance of the Northern Lights",
+  "bsTitle": "Dance of the Northern Lights",
+  "caption": "Levi, Lapland, Finland",
+  "copyright": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
+  "copyrightOnly": "© Roberto Moiola/Getty Images",
+  "copyrightLink": "/search?q=Levi+Lapland+Finland&form=hpcapt&filters=HpDate%3a%2220261208_0500%22",
+  "description": "North of the Arctic Circle, Finnish Lapland experiences long winter nights that provide a dark canvas for the wondrous aurora borealis. This night sky spectacle happens when charged solar particles crash into gases in Earth's upper atmosphere and can be seen roughly 200 nights a year in this region. Its snow-covered evergreen forests are also home to one of the season's most familiar symbols: the Christmas tree. In today's image, brilliant green ribbons sweep across the night sky above a lone snow-laden evergreen in Levi, creating a wintry scene that feels straight out of a snow globe.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261208_LaplandTree%22&FORM=HPQUIZ",
+  "hash": "b9978ad631713c99f6a6e459c6837e8d",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_EN-CA6249778300_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_EN-CA6249778300_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_EN-CA6249778300_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_EN-CA6249778300_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_EN-CA6249778300_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261208",
+    "fullStartDateTime": "202612080500",
+    "endDate": "20261209"
+  },
+  "createdAt": "202612081130",
+  "originalUrlBase": "/th?id=OHR.LaplandTree_EN-CA6249778300"
+}

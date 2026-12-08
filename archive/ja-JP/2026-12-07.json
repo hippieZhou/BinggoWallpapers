@@ -1,0 +1,48 @@
+﻿{
+  "date": "2026 年 12月 月 8 日",
+  "country": "Japan",
+  "marketCode": "ja-JP",
+  "title": "夜空に舞うオーロラ",
+  "bsTitle": "夜空に舞うオーロラ",
+  "caption": "オーロラに照らされた雪の森、レヴィ、フィンランド",
+  "copyright": "オーロラの下に広がる雪の森、レヴィ、ラップランド地方、フィンランド (© Roberto Moiola/Getty Images)",
+  "copyrightOnly": "© Roberto Moiola/Getty Images",
+  "copyrightLink": "/search?q=%e3%83%ac%e3%83%b4%e3%82%a3+%e3%83%a9%e3%83%83%e3%83%97%e3%83%a9%e3%83%b3%e3%83%89+%e3%82%aa%e3%83%bc%e3%83%ad%e3%83%a9&form=hpcapt&filters=HpDate%3a%2220261207_1500%22",
+  "description": "フィンランド北部のラップランド地方では、冬になると長い夜が続き、美しいオーロラを楽しめます。オーロラは、太陽から飛んできた粒子が地球の大気とぶつかることで生まれる光の現象です。この地域では年間約200日、オーロラが見られるといわれています。写真では、レヴィの雪に覆われた森の上に緑色のオーロラがゆらゆらと広がり、雪をまとった一本の常緑樹が浮かび上がっています。まるでスノードームの中に迷い込んだような、幻想的な冬の風景です。",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_LaplandTree%22&FORM=HPQUIZ",
+  "hash": "a646a266454065f0a09f9b00ab871bc8",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261207",
+    "fullStartDateTime": "202612071500",
+    "endDate": "20261208"
+  },
+  "createdAt": "202612081130",
+  "originalUrlBase": "/th?id=OHR.LaplandTree_JA-JP1536765917"
+}

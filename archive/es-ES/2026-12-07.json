@@ -1,0 +1,48 @@
+﻿{
+  "date": "8 de dic de 2026",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "La danza de la aurora boreal",
+  "bsTitle": "La danza de la aurora boreal",
+  "caption": "Levi, Laponia, Finlandia",
+  "copyright": "Bosque cubierto de nieve bajo la aurora boreal, Levi, Laponia, Finlandia (© Roberto Moiola/Getty Images)",
+  "copyrightOnly": "© Roberto Moiola/Getty Images",
+  "copyrightLink": "/search?q=Levi+Laponia+Finlandia&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
+  "description": "Al norte del círculo polar ártico, la Laponia finlandesa vive largas noches de invierno que ofrecen un lienzo oscuro para la maravillosa aurora boreal. Este espectáculo del cielo nocturno se produce cuando partículas solares cargadas chocan con los gases de la atmósfera superior de la Tierra, y puede verse unas 200 noches al año en esta región. Sus bosques de hoja perenne cubiertos de nieve albergan también uno de los símbolos más familiares de la temporada: el árbol de Navidad. En la imagen de hoy, brillantes cintas verdes recorren el cielo nocturno sobre un árbol de hoja perenne solitario y cargado de nieve en Levi, creando una escena invernal que parece sacada de una bola de nieve.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_LaplandTree%22&FORM=HPQUIZ",
+  "hash": "707b586c12682a15fb0cfbb336c2c89f",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_ES-ES9019504366_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_ES-ES9019504366_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_ES-ES9019504366_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_ES-ES9019504366_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_ES-ES9019504366_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261207",
+    "fullStartDateTime": "202612072300",
+    "endDate": "20261208"
+  },
+  "createdAt": "202612081130",
+  "originalUrlBase": "/th?id=OHR.LaplandTree_ES-ES9019504366"
+}

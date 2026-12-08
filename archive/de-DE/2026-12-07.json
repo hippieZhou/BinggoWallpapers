@@ -1,0 +1,48 @@
+﻿{
+  "date": "8. Dez.. 2026",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Tanz der Nordlichter",
+  "bsTitle": "Tanz der Nordlichter",
+  "caption": "Nordlichter, Lappland, Finnland",
+  "copyright": "Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland (© Roberto Moiola/Getty Images)",
+  "copyrightOnly": "© Roberto Moiola/Getty Images",
+  "copyrightLink": "/search?q=Nordlichter&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
+  "description": "Nördlich des Polarkreises sorgen lange Winternächte im finnischen Lappland für eine dunkle Bühne, auf der sich die faszinierenden Nordlichter perfekt in Szene setzen können. Dieses spektakuläre Naturschauspiel zeigt sich an etwa 200 Nächten im Jahr, wenn geladene Sonnenpartikel auf Gase in der oberen Erdatmosphäre treffen. Die schneebedeckten Nadelwälder beherbergen zudem eines der bekanntesten Symbole dieser Jahreszeit: den Weihnachtsbaum. Auf dem heutigen Bild ziehen leuchtend grüne Lichtstreifen am Nachthimmel über einen schneebedeckten Tannenbaum in Levi und schaffen eine winterliche Szene, die direkt aus einer Schneekugel stammen könnte – ein passender Anblick für die Adventzeit.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_LaplandTree%22&FORM=HPQUIZ",
+  "hash": "013f612bbdb200c544bec3ff57bc37d8",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261207",
+    "fullStartDateTime": "202612072300",
+    "endDate": "20261208"
+  },
+  "createdAt": "202612081130",
+  "originalUrlBase": "/th?id=OHR.LaplandTree_DE-DE5492760380"
+}
