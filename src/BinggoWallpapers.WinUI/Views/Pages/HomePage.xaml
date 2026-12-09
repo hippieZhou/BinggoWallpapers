@@ -45,6 +45,9 @@
             IsIndeterminate="{x:Bind ViewModel.IsLoading, Mode=OneWay}"
             Visibility="{x:Bind ViewModel.IsLoading, Mode=OneWay}" />
 
+        <!--  Initial skeleton loading state shown on launch / region switch  -->
+        <uc:GalleryLoadingSkeleton IsLoading="{x:Bind ViewModel.IsInitialLoading, Mode=OneWay}" />
+
         <!--  Unified page scroll container hosting Hero, ItemsView, and Footer  -->
         <ScrollViewer
             x:Name="PageScrollViewer"
@@ -53,7 +56,16 @@
             VerticalScrollBarVisibility="Auto"
             VerticalScrollMode="Enabled"
             ViewChanged="OnPageScrollViewerViewChanged"
+            Visibility="{x:Bind ViewModel.IsContentVisible, Mode=OneWay}"
             ZoomMode="Disabled">
+            <animations:Implicit.ShowAnimations>
+                <animations:OpacityAnimation
+                    EasingMode="EaseOut"
+                    EasingType="Cubic"
+                    From="0"
+                    To="1"
+                    Duration="0:0:0.25" />
+            </animations:Implicit.ShowAnimations>
             <StackPanel
                 x:Name="PageContentPanel"
                 Padding="24,8,24,40"

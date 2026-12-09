@@ -37,6 +37,12 @@ public partial class HomeViewModel : ObservableRecipient, INavigationAware, IRec
     public partial bool IsLoading { get; set; }
 
     [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(IsContentVisible))]
+    public partial bool IsInitialLoading { get; set; } = true;
+
+    public bool IsContentVisible => !IsInitialLoading;
+
+    [ObservableProperty]
     public partial bool IsEmpty { get; set; } = true;
 
     [ObservableProperty]
@@ -87,42 +93,51 @@ public partial class HomeViewModel : ObservableRecipient, INavigationAware, IRec
 
         if (_loadedMarket == market && Today is not null && Wallpapers is not null)
         {
+            IsInitialLoading = false;
             return;
         }
 
-        var today = await _managementService.GetLatestAsync(market, cancellationToken);
-        var collection = _memoryCache.GetOrCreate(market, entry =>
+        IsInitialLoading = true;
+        try
         {
-            return new IncrementalLoadingCollection<WallpaperInfoSource, WallpaperInfoDto>(
-                source: new WallpaperInfoSource(market, _managementService),
-                itemsPerPage: 20,
-                onStartLoading: () => _ = _uiDispatcher.EnqueueAsync(() => IsLoading = true),
-                onEndLoading: () => _ = _uiDispatcher.EnqueueAsync(() =>
-                {
-                    IsLoading = false;
-                    IsEmpty = Wallpapers is not { Count: > 0 };
-                }),
-                onError: ex =>
-                {
-                    _logger.LogError(ex, "加载壁纸失败: {Message}", ex.Message);
-                    _ = _uiDispatcher.EnqueueAsync(() =>
+            var today = await _managementService.GetLatestAsync(market, cancellationToken);
+            var collection = _memoryCache.GetOrCreate(market, entry =>
+            {
+                return new IncrementalLoadingCollection<WallpaperInfoSource, WallpaperInfoDto>(
+                    source: new WallpaperInfoSource(market, _managementService),
+                    itemsPerPage: 20,
+                    onStartLoading: () => _ = _uiDispatcher.EnqueueAsync(() => IsLoading = true),
+                    onEndLoading: () => _ = _uiDispatcher.EnqueueAsync(() =>
                     {
                         IsLoading = false;
                         IsEmpty = Wallpapers is not { Count: > 0 };
+                    }),
+                    onError: ex =>
+                    {
+                        _logger.LogError(ex, "加载壁纸失败: {Message}", ex.Message);
+                        _ = _uiDispatcher.EnqueueAsync(() =>
+                        {
+                            IsLoading = false;
+                            IsEmpty = Wallpapers is not { Count: > 0 };
+                        });
                     });
-                });
-        });
+            });
 
-        Today = today;
-        Wallpapers = collection;
+            Today = today;
+            Wallpapers = collection;
 
-        if (Wallpapers is { Count: 0, HasMoreItems: true })
-        {
-            await Wallpapers.LoadMoreItemsAsync(20);
+            if (Wallpapers is { Count: 0, HasMoreItems: true })
+            {
+                await Wallpapers.LoadMoreItemsAsync(20);
+            }
+
+            IsEmpty = Wallpapers is not { Count: > 0 };
+            _loadedMarket = market;
         }
-
-        IsEmpty = Wallpapers is not { Count: > 0 };
-        _loadedMarket = market;
+        finally
+        {
+            IsInitialLoading = false;
+        }
     }
 
     public async Task LoadMoreAsync()
