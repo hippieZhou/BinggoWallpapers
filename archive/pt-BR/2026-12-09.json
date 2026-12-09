@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "Apolo caprichou no dourado",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Templo de Apolo em Side, Antália, Turquia (© ozgurdonmaz/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Templo+de+Apolo+Ant%c3%a1lia&form=hpcapt&mkt=pt-br",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261209_TempleApollo%22&FORM=HPQUIZ",
+  "hash": "6d0b5ec06be59c733abd0a2209b0b980",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.TempleApollo_PT-BR1729064860_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.TempleApollo_PT-BR1729064860_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.TempleApollo_PT-BR1729064860_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.TempleApollo_PT-BR1729064860_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.TempleApollo_PT-BR1729064860_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261209",
+    "fullStartDateTime": "202612090300",
+    "endDate": "20261210"
+  },
+  "createdAt": "202612091211",
+  "originalUrlBase": "/th?id=OHR.TempleApollo_PT-BR1729064860"
+}
