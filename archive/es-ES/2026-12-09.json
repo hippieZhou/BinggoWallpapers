@@ -1,0 +1,48 @@
+﻿{
+  "date": "10 de dic de 2026",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "El aliento de lo salvaje",
+  "bsTitle": "El aliento de lo salvaje",
+  "caption": "Gamo al amanecer, Cheshire, Inglaterra",
+  "copyright": "Gamo al amanecer, Cheshire, Inglaterra (© Ben Hall/Nature Picture Library)",
+  "copyrightOnly": "© Ben Hall/Nature Picture Library",
+  "copyrightLink": "/search?q=gamos+en+la+naturaleza&form=hpcapt&filters=HpDate%3a%2220261209_2300%22",
+  "description": "Entre los bosques del noroeste de Inglaterra, un gamo aparece en la imagen de hoy con el aliento visible mientras la luz dorada del sol se cuela entre los árboles y convierte su paseo matutino en una escena encantadora. Los gamos se reconocen fácilmente por su porte elegante y sus características astas, que en los machos adultos crecen hasta adoptar una forma ancha y aplanada. El color de su pelaje puede variar, desde el familiar castaño moteado hasta tonos mucho más oscuros o casi blancos. Vistos desde hace siglos recorriendo libremente bosques y campos, los gamos son una imagen habitual en los bosques, pastizales y parques británicos.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261209_CheshireDeer%22&FORM=HPQUIZ",
+  "hash": "945b79d5690eee3522c90c1fc85530da",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_ES-ES4653536997_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_ES-ES4653536997_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_ES-ES4653536997_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_ES-ES4653536997_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_ES-ES4653536997_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261209",
+    "fullStartDateTime": "202612092300",
+    "endDate": "20261210"
+  },
+  "createdAt": "202612101456",
+  "originalUrlBase": "/th?id=OHR.CheshireDeer_ES-ES4653536997"
+}

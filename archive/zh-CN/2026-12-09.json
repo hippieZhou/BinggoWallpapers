@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "China",
+  "marketCode": "zh-CN",
+  "title": "荒野的呼吸",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=%e9%bb%87%e9%b9%bf&form=hpcapt&mkt=zh-cn",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261209_CheshireDeer%22&FORM=HPQUIZ",
+  "hash": "4ab7525d0dcad0e78f547600e084f5d6",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261209",
+    "fullStartDateTime": "202612091600",
+    "endDate": "20261210"
+  },
+  "createdAt": "202612101456",
+  "originalUrlBase": "/th?id=OHR.CheshireDeer_ZH-CN4262413621"
+}

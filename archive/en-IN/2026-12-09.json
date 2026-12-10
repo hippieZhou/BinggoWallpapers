@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 10, 2026",
+  "country": "India",
+  "marketCode": "en-IN",
+  "title": "Breath of the wild",
+  "bsTitle": "Breath of the wild",
+  "caption": "Fallow deer at dawn, Cheshire, England",
+  "copyright": "Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)",
+  "copyrightOnly": "© Ben Hall/Nature Picture Library",
+  "copyrightLink": "/search?q=fallow+deer&form=hpcapt&filters=HpDate%3a%2220261209_1830%22",
+  "description": "Tucked among the woodlands of north-west England, a fallow deer emerges in today's image, its breath visible as golden sunlight streams between the trees, transforming its morning stroll into an enchanting scene. Fallow deer are easily recognised by their graceful build and distinctive antlers, which grow into a broad and flattened shape in mature bucks. Their coats can vary in colour, from the familiar speckled chestnut to much darker or nearly white shades. Seen roaming freely across forests and countrysides for centuries, fallow deer are a familiar sight in British woodlands, grasslands and parks.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261209_CheshireDeer%22&FORM=HPQUIZ",
+  "hash": "7508c06b22cfc0a010c38c03526bd1a7",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_EN-IN0057116297_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_EN-IN0057116297_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_EN-IN0057116297_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_EN-IN0057116297_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_EN-IN0057116297_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261209",
+    "fullStartDateTime": "202612091830",
+    "endDate": "20261210"
+  },
+  "createdAt": "202612101456",
+  "originalUrlBase": "/th?id=OHR.CheshireDeer_EN-IN0057116297"
+}

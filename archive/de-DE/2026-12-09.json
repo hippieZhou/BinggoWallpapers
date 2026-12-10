@@ -1,0 +1,48 @@
+﻿{
+  "date": "10. Dez.. 2026",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Ein Hauch von Wildnis",
+  "bsTitle": "Ein Hauch von Wildnis",
+  "caption": "Damhirsch im Morgengrauen, Cheshire, England",
+  "copyright": "Damhirsch im Morgengrauen, Cheshire, England (© Ben Hall/Nature Picture Library)",
+  "copyrightOnly": "© Ben Hall/Nature Picture Library",
+  "copyrightLink": "/search?q=Damhirsch&form=hpcapt&filters=HpDate%3a%2220261209_2300%22",
+  "description": "Versteckt in den Wäldern im Nordwesten Englands taucht auf dem heutigen Bild ein Damhirsch auf; sein Atem ist sichtbar, während goldenes Sonnenlicht zwischen den Bäumen hindurchströmt und seinen morgendlichen Spaziergang in eine märchenhafte Szene verwandelt. Damhirsche sind leicht an ihrem anmutigen Körperbau und ihrem charakteristischen Geweih zu erkennen, das bei ausgewachsenen Männchen eine breite und abgeflachte Form annimmt. Die Farbe ihres Fellkleids kann variieren, vom bekannten fleckigen Kastanienbraun bis hin zu deutlich dunkleren oder fast weißen Farbtönen. Seit Jahrhunderten streifen Damhirsche frei durch die Landschaft und sind ein vertrauter Anblick in britischen Wäldern, Wiesen und Parks.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261209_CheshireDeer%22&FORM=HPQUIZ",
+  "hash": "c1da6b4179e21c2b1eb7e0b13b8691ab",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261209",
+    "fullStartDateTime": "202612092300",
+    "endDate": "20261210"
+  },
+  "createdAt": "202612101456",
+  "originalUrlBase": "/th?id=OHR.CheshireDeer_DE-DE7311699329"
+}
