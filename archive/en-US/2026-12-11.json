@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 11, 2026",
+  "country": "UnitedStates",
+  "marketCode": "en-US",
+  "title": "Celebrating nature's giants",
+  "bsTitle": "Celebrating nature's giants",
+  "caption": "International Mountain Day",
+  "copyright": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)",
+  "copyrightOnly": "© anand purohit/Getty Images",
+  "copyrightLink": "/search?q=international+mountain+day&form=hpcapt&filters=HpDate%3a%2220261211_0800%22",
+  "description": "Welcome to the Himalayas, home to some of the world's highest peaks, and more than 50 million people. Stretching roughly 1,500 miles across five countries, temperatures range from tropical climates in their foothills to the hostile frozen peaks of Everest and K2. This spectacular range is also the source of major rivers and thousands of glaciers. But with climate change, the glaciers are melting and glacial lakes are growing more unstable, bringing new dangers to mountain communities.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261211_ChoptaTrek%22&FORM=HPQUIZ",
+  "hash": "6088c0b86a9dcd00b4a090e60309153a",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261211",
+    "fullStartDateTime": "202612110800",
+    "endDate": "20261212"
+  },
+  "createdAt": "202612111557",
+  "originalUrlBase": "/th?id=OHR.ChoptaTrek_EN-US2628208207"
+}

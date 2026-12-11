@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "SouthKorea",
+  "marketCode": "ko-KR",
+  "title": "Info",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Garhwal+Himalayas&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261211_ChoptaTrek%22&FORM=HPQUIZ",
+  "hash": "d2f7fb4307f78fe7e95baadb43bb9c1d",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_ROW6665613614_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_ROW6665613614_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_ROW6665613614_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_ROW6665613614_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_ROW6665613614_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261211",
+    "fullStartDateTime": "202612110800",
+    "endDate": "20261212"
+  },
+  "createdAt": "202612111557",
+  "originalUrlBase": "/th?id=OHR.ChoptaTrek_ROW6665613614"
+}

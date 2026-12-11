@@ -1,0 +1,48 @@
+﻿{
+  "date": "11. Dez.. 2026",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Giganten der Natur",
+  "bsTitle": "Giganten der Natur",
+  "caption": "Internationaler Tag der Berge",
+  "copyright": "Panoramablick auf die Gipfel des Himalaya von Chopta, Uttarakhand, Indien (© Anand Purohit/Getty Images)",
+  "copyrightOnly": "© Anand Purohit/Getty Images",
+  "copyrightLink": "/search?q=Internationaler+Tag+der+Berge&form=hpcapt&filters=HpDate%3a%2220261210_2300%22",
+  "description": "Willkommen im Himalaya, Heimat der höchsten Gipfel der Welt und von mehr als 50 Millionen Menschen. Die Bergkette erstreckt sich über eine Länge von rund 2.400 Kilometern durch fünf Länder und reicht vom tropischen Klima der Ausläufer bis hin zu den unwirtlichen, vereisten Gipfeln des Everest und des K2. Dieses eindrucksvolle Gebirge ist zudem die Quelle großer Flüsse und Tausender Gletscher. Doch durch den Klimawandel schmelzen diese Gletscher und die Gletscherseen werden zunehmend instabil, was neue Gefahren für die Bewohner der Region mit sich bringt.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261210_ChoptaTrek%22&FORM=HPQUIZ",
+  "hash": "14d806bd2c07417a11feadd34e43fbcd",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261210",
+    "fullStartDateTime": "202612102300",
+    "endDate": "20261211"
+  },
+  "createdAt": "202612111557",
+  "originalUrlBase": "/th?id=OHR.ChoptaTrek_DE-DE6079611070"
+}
