@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "La regina delle feste",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Stella di Natale (© egiadone/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Giornata+della+Stella+di+Natale&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261211_PoinsettiaSparkle%22&FORM=HPQUIZ",
+  "hash": "dfc9cc6297116eb3a739ecc73a4987ea",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261211",
+    "fullStartDateTime": "202612112300",
+    "endDate": "20261212"
+  },
+  "createdAt": "202612121513",
+  "originalUrlBase": "/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698"
+}

@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 12, 2026",
+  "country": "UnitedStates",
+  "marketCode": "en-US",
+  "title": "Hailing a holiday favorite",
+  "bsTitle": "Hailing a holiday favorite",
+  "caption": "National Poinsettia Day",
+  "copyright": "Poinsettia plant (© egiadone/Getty Images)",
+  "copyrightOnly": "© egiadone/Getty Images",
+  "copyrightLink": "/search?q=National+Poinsettia+Day&form=hpcapt&filters=HpDate%3a%2220261212_0800%22",
+  "description": "It might look like we're peering into the heart of an enormous red flower, but this cheery pot plant isn't quite what it seems. The poinsettia's red petals are actually special leaves called bracts, surrounding the tiny flowers in the center.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261212_PoinsettiaSparkle%22&FORM=HPQUIZ",
+  "hash": "9d5aceeb4bff2b7e76cb3eef6a7b6492",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261212",
+    "fullStartDateTime": "202612120800",
+    "endDate": "20261213"
+  },
+  "createdAt": "202612121513",
+  "originalUrlBase": "/th?id=OHR.PoinsettiaSparkle_EN-US2807284454"
+}

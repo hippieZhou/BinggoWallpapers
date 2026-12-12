@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 12, 2026",
+  "country": "UnitedKingdom",
+  "marketCode": "en-GB",
+  "title": "Hailing a festive favourite",
+  "bsTitle": "Hailing a festive favourite",
+  "caption": "Poinsettia plant",
+  "copyright": "Poinsettia plant (© egiadone/Getty Images)",
+  "copyrightOnly": "© egiadone/Getty Images",
+  "copyrightLink": "/search?q=Poinsettia&form=hpcapt&filters=HpDate%3a%2220261212_0000%22",
+  "description": "It might look like we're peering into the heart of an enormous red flower, but this cheerful potted plant isn't quite what it seems. The poinsettia's red leaves are actually special structures called bracts, surrounding the tiny flowers in the centre.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261212_PoinsettiaSparkle%22&FORM=HPQUIZ",
+  "hash": "c63826c0b7f72331b28b536ae57e95b3",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-GB5331787987_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-GB5331787987_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-GB5331787987_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-GB5331787987_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-GB5331787987_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261212",
+    "fullStartDateTime": "202612120000",
+    "endDate": "20261213"
+  },
+  "createdAt": "202612121513",
+  "originalUrlBase": "/th?id=OHR.PoinsettiaSparkle_EN-GB5331787987"
+}
