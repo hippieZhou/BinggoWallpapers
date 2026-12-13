@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 13, 2026",
+  "country": "Australia",
+  "marketCode": "en-AU",
+  "title": "Info",
+  "bsTitle": "Info",
+  "caption": "Icelandic horses at sunset",
+  "copyright": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
+  "copyrightOnly": "© Jude Limage/Getty Images",
+  "copyrightLink": "/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0800%22",
+  "description": "As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them to shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261213_FourGait%22&FORM=HPQUIZ",
+  "hash": "0aede32b7de6c9b2b3455f66dafbefd9",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_ROW7180202384_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_ROW7180202384_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_ROW7180202384_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_ROW7180202384_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_ROW7180202384_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261213",
+    "fullStartDateTime": "202612130800",
+    "endDate": "20261214"
+  },
+  "createdAt": "202612131400",
+  "originalUrlBase": "/th?id=OHR.FourGait_ROW7180202384"
+}

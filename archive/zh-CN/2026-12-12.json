@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "China",
+  "marketCode": "zh-CN",
+  "title": "身形虽小，强健坚韧",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "夕阳下的冰岛马 (© Jude Limage/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=%e5%86%b0%e5%b2%9b%e9%a9%ac&form=hpcapt&mkt=zh-cn",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261212_FourGait%22&FORM=HPQUIZ",
+  "hash": "c611e2b4777b1b5fe9907eff82a1b09a",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261212",
+    "fullStartDateTime": "202612121600",
+    "endDate": "20261213"
+  },
+  "createdAt": "202612131400",
+  "originalUrlBase": "/th?id=OHR.FourGait_ZH-CN9285391293"
+}

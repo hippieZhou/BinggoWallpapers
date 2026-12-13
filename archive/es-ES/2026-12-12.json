@@ -1,0 +1,48 @@
+﻿{
+  "date": "13 de dic de 2026",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "Pequeños pero robustos",
+  "bsTitle": "Pequeños pero robustos",
+  "caption": "Caballos islandeses al atardecer",
+  "copyright": "Caballos islandeses al atardecer (© Jude Limage/Getty Images)",
+  "copyrightOnly": "© Jude Limage/Getty Images",
+  "copyrightLink": "/search?q=caballos+islandeses&form=hpcapt&filters=HpDate%3a%2220261212_2300%22",
+  "description": "Con la llegada del invierno, estos caballos islandeses afrontan el frío con su paso corto. Su pelaje espeso y su complexión compacta les han permitido resistir durante siglos los fuertes vientos y las tormentas de nieve de su tierra natal. Su paso seguro les permite desenvolverse en terrenos difíciles, desde vadear ríos glaciares hasta llevar a jinetes por los campos de lava y los valles de las tierras altas de Islandia.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261212_FourGait%22&FORM=HPQUIZ",
+  "hash": "b9b4507af7d2fac2423850085514c2bd",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_ES-ES8116217034_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_ES-ES8116217034_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_ES-ES8116217034_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_ES-ES8116217034_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_ES-ES8116217034_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261212",
+    "fullStartDateTime": "202612122300",
+    "endDate": "20261213"
+  },
+  "createdAt": "202612131400",
+  "originalUrlBase": "/th?id=OHR.FourGait_ES-ES8116217034"
+}

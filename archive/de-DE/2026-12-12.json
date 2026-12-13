@@ -1,0 +1,48 @@
+﻿{
+  "date": "13. Dez.. 2026",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Klein, aber oho!",
+  "bsTitle": "Klein, aber oho!",
+  "caption": "Islandpferde bei Sonnenuntergang",
+  "copyright": "Islandpferde bei Sonnenuntergang (© Jude Limage/Getty Images)",
+  "copyrightOnly": "© Jude Limage/Getty Images",
+  "copyrightLink": "/search?q=Islandpferde&form=hpcapt&filters=HpDate%3a%2220261212_2300%22",
+  "description": "Der Winter hält Einzug, doch diese Islandpferde nehmen die Kälte gelassen hin. Mit ihrem dichten Fell und ihrem kräftigen Körperbau haben sie in ihrer Heimat jahrhundertelang starken Winden und Schneestürmen getrotzt. Dank ihrer Trittsicherheit meistern sie auch schwieriges Gelände – vom Durchwaten eisiger Flüsse bis hin zum Transport von Reitern über Islands Lavafelder und Hochebenen.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261212_FourGait%22&FORM=HPQUIZ",
+  "hash": "b8a67fb623a1ec7d612017b3402c8b48",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261212",
+    "fullStartDateTime": "202612122300",
+    "endDate": "20261213"
+  },
+  "createdAt": "202612131400",
+  "originalUrlBase": "/th?id=OHR.FourGait_DE-DE2565840557"
+}

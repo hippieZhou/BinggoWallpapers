@@ -1,0 +1,48 @@
+﻿{
+  "date": "13 déc. 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Petit mais robuste",
+  "bsTitle": "Petit mais robuste",
+  "caption": "Chevaux islandais au coucher du soleil",
+  "copyright": "Chevaux islandais au coucher de soleil (© Jude Limage/Getty Images)",
+  "copyrightOnly": "© Jude Limage/Getty Images",
+  "copyrightLink": "/search?q=cheval+islandais&form=hpcapt&filters=HpDate%3a%2220261212_2300%22",
+  "description": "Ces chevaux islandais affrontent le froid avec aisance. Leur pelage épais et leur constitution robuste leur permettent de résister aux vents violents et aux tempêtes de neige de l’Islande. Grâce à leur pied sûr, ils se frayent un chemin sur des terrains difficiles pour transporter leurs cavaliers à travers les champs de lave et les vallées des hautes terres islandaises.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261212_FourGait%22&FORM=HPQUIZ",
+  "hash": "f771bb00799739c3585ecef085eb9a9d",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261212",
+    "fullStartDateTime": "202612122300",
+    "endDate": "20261213"
+  },
+  "createdAt": "202612131400",
+  "originalUrlBase": "/th?id=OHR.FourGait_FR-FR2546458116"
+}
