@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 14, 2026",
+  "country": "UnitedKingdom",
+  "marketCode": "en-GB",
+  "title": "Birdwatchers assemble!",
+  "bsTitle": "Birdwatchers assemble!",
+  "caption": "Common redpoll perched in alder, New York, USA",
+  "copyright": "Common redpoll perched in alder during a snowstorm in New York, USA (© Marie Read/Minden Pictures)",
+  "copyrightOnly": "© Marie Read/Minden Pictures",
+  "copyrightLink": "/search?q=redpoll&form=hpcapt&filters=HpDate%3a%2220261214_0000%22",
+  "description": "Brightening this winter scene, a common redpoll settles on an alder stem in search of a snack. Named for the red patch, or 'poll', on their foreheads, these small finches breed across the Arctic and subarctic, from North America to northern Europe and Asia. In years when seeds are scarce, they sweep further south in large flocks, a movement known as an irruption.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261214_CarduelisFlammea%22&FORM=HPQUIZ",
+  "hash": "def85c9d3dd171e898cf254d3754fce7",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-GB5914540584_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-GB5914540584_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-GB5914540584_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-GB5914540584_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-GB5914540584_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261214",
+    "fullStartDateTime": "202612140000",
+    "endDate": "20261215"
+  },
+  "createdAt": "202612141503",
+  "originalUrlBase": "/th?id=OHR.CarduelisFlammea_EN-GB5914540584"
+}

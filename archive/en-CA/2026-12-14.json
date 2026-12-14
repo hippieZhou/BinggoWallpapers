@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 14, 2026",
+  "country": "Canada",
+  "marketCode": "en-CA",
+  "title": "Birdwatchers assemble!",
+  "bsTitle": "Birdwatchers assemble!",
+  "caption": "Common redpoll perched in alder, New York",
+  "copyright": "Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)",
+  "copyrightOnly": "© Marie Read/Minden Pictures",
+  "copyrightLink": "/search?q=redpoll&form=hpcapt&filters=HpDate%3a%2220261214_0500%22",
+  "description": "Perched on an alder branch in a winter landscape, a common redpoll searches for seeds among the frost-covered stems. These small finches are familiar visitors across Canada during some winters, especially when food supplies become scarce farther north and large flocks move southward in search of nourishment. They are among the many species counted during the annual Audubon Christmas Bird Count, one of the world's longest-running community science projects. Since 1900, volunteers across the Americas have recorded the birds they see and hear each winter, helping researchers track population trends, migration patterns and the health of bird species across the continent.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261214_CarduelisFlammea%22&FORM=HPQUIZ",
+  "hash": "25ee307b49c2189a51c0fdccb411ef4b",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-CA3616305370_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-CA3616305370_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-CA3616305370_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-CA3616305370_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-CA3616305370_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261214",
+    "fullStartDateTime": "202612140500",
+    "endDate": "20261215"
+  },
+  "createdAt": "202612141503",
+  "originalUrlBase": "/th?id=OHR.CarduelisFlammea_EN-CA3616305370"
+}

@@ -1,0 +1,48 @@
+﻿{
+  "date": "14 déc. 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Avis aux ornithologues !",
+  "bsTitle": "Avis aux ornithologues !",
+  "caption": "Sizerin flammé sur un aulne, New York",
+  "copyright": "Sizerin flammé lors d’une tempête de neige à New York, États-Unis (© Marie Read/Minden Pictures)",
+  "copyrightOnly": "© Marie Read/Minden Pictures",
+  "copyrightLink": "/search?q=sizerin+flamm%c3%a9&form=hpcapt&filters=HpDate%3a%2220261213_2300%22",
+  "description": "Égayant ce paysage hivernal, un sizerin flammé se pose sur une tige d’aulne en quête de nourriture. Ces petits oiseaux arrivent en grand nombre au Canada et dans le nord des États-Unis, lorsque les ressources alimentaires se font rares plus au nord.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261213_CarduelisFlammea%22&FORM=HPQUIZ",
+  "hash": "26bbcdc3fffb23a3bbf79fdf5099d9d9",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261213",
+    "fullStartDateTime": "202612132300",
+    "endDate": "20261214"
+  },
+  "createdAt": "202612141503",
+  "originalUrlBase": "/th?id=OHR.CarduelisFlammea_FR-FR3925503926"
+}

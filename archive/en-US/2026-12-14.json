@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 14, 2026",
+  "country": "UnitedStates",
+  "marketCode": "en-US",
+  "title": "Birdwatchers assemble!",
+  "bsTitle": "Birdwatchers assemble!",
+  "caption": "Common redpoll perched in alder, New York",
+  "copyright": "Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)",
+  "copyrightOnly": "© Marie Read/Minden Pictures",
+  "copyrightLink": "/search?q=redpoll&form=hpcapt&filters=HpDate%3a%2220261214_0800%22",
+  "description": "Brightening this winter scene, a common redpoll settles on an alder stem in search of a snack. These small winter finches arrive across Canada and the northern US in large flocks some years, when food is scarce further north. They can be spotted at backyard birdfeeders and are one of hundreds of species tracked by eagle-eyed birdwatchers during the Audubon Christmas Bird Count, which starts today.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261214_CarduelisFlammea%22&FORM=HPQUIZ",
+  "hash": "7fa2592002d8528d699610d6d08591c5",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261214",
+    "fullStartDateTime": "202612140800",
+    "endDate": "20261215"
+  },
+  "createdAt": "202612141503",
+  "originalUrlBase": "/th?id=OHR.CarduelisFlammea_EN-US3173535785"
+}

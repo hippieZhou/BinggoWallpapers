@@ -1,0 +1,48 @@
+﻿{
+  "date": "14 de dic de 2026",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "¡Observadores de aves, a reunirse!",
+  "bsTitle": "¡Observadores de aves, a reunirse!",
+  "caption": "Pardillo sizerín posado en un aliso, Nueva York",
+  "copyright": "Pardillo sizerín posado en un aliso durante una nevada en Nueva York, EE. UU. (© Marie Read/Minden Pictures)",
+  "copyrightOnly": "© Marie Read/Minden Pictures",
+  "copyrightLink": "/search?q=pardillo+sizer%c3%adn&form=hpcapt&filters=HpDate%3a%2220261213_2300%22",
+  "description": "Alegrando esta escena invernal, un pardillo sizerín se posa en una rama de aliso en busca de algo que picotear. Estos pequeños pinzones invernales llegan en grandes bandadas a Canadá y al norte de Estados Unidos algunos años, cuando el alimento escasea más al norte.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261213_CarduelisFlammea%22&FORM=HPQUIZ",
+  "hash": "b9120be91915fc818167ac353a82911a",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_ES-ES6067399187_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_ES-ES6067399187_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_ES-ES6067399187_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_ES-ES6067399187_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_ES-ES6067399187_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261213",
+    "fullStartDateTime": "202612132300",
+    "endDate": "20261214"
+  },
+  "createdAt": "202612141503",
+  "originalUrlBase": "/th?id=OHR.CarduelisFlammea_ES-ES6067399187"
+}
