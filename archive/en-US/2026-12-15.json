@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 15, 2026",
+  "country": "UnitedStates",
+  "marketCode": "en-US",
+  "title": "Aglow in the Black Forest",
+  "bsTitle": "Aglow in the Black Forest",
+  "caption": "Christmas market in Germany’s Ravenna Gorge",
+  "copyright": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)",
+  "copyrightOnly": "© Arnulf Hettrich/Getty Images",
+  "copyrightLink": "/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate%3a%2220261215_0800%22",
+  "description": "While other Christmas markets favor town squares lined with shops and churches, the one featured in today's image embraces the steep, wooded hills of the Ravenna Gorge in Baden-Württemberg, southwest Germany. Huddled beneath the arches of a towering viaduct in the heart of the Black Forest, this small market features merchants selling wooden toys, cuckoo clocks, and other local crafts. Foodies can follow their noses to stalls packed with Black Forest delicacies to savor, washed down with mulled wine, hot chocolate, or apple cider. To frame this festive scene, the Ravenna Bridge's arches light up in different colors after dark, while train whistles echo down the gorge, announcing their arrival before they rumble overhead.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261215_BlackForest%22&FORM=HPQUIZ",
+  "hash": "5c296b63a858ccacadfd0fa3beb64e6d",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261215",
+    "fullStartDateTime": "202612150800",
+    "endDate": "20261216"
+  },
+  "createdAt": "202612151955",
+  "originalUrlBase": "/th?id=OHR.BlackForest_EN-US3776423690"
+}

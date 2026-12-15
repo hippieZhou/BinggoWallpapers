@@ -1,0 +1,48 @@
+﻿{
+  "date": "15. Dez.. 2026",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Leuchten im Schwarzwald",
+  "bsTitle": "Leuchten im Schwarzwald",
+  "caption": "Weihnachtsmarkt in der Ravennaschlucht",
+  "copyright": "Weihnachtsmarkt in der Ravennaschlucht, Schwarzwald, Deutschland (© Arnulf Hettrich/Getty Images)",
+  "copyrightOnly": "© Arnulf Hettrich/Getty Images",
+  "copyrightLink": "/search?q=Weihnachtsmarkt+Ravennaschlucht&form=hpcapt&filters=HpDate%3a%2220261214_2300%22",
+  "description": "Während andere Weihnachtsmärkte meist auf Hauptplätzen in Städten oder Dörfern stattfinden, bietet der Markt auf dem heutigen Bild eine einzigartige Kulisse inmitten der steilen, bewaldeten Hänge der Ravennaschlucht in Baden-Württemberg. Unter den hohen Bögen der Viaduktbrücke der Höllentalbahn im Herzen des Schwarzwalds, bieten Händler Holzspielzeug, Kuckucksuhren und traditionelles Kunsthandwerk an. Feinschmecker können Schwarzwälder Köstlichkeiten genießen und mit Glühwein, heißer Schokolade oder Apfelwein abrunden. Zur Untermalung dieser festlichen Szene werden die neun Bögen der Ravennabrücke nach Einbruch der Dunkelheit in verschiedenen Farben beleuchtet und erzeugen eine besondere Weihnachtsstimmung. Wenn dann auch noch Pfiffe eines nahenden Zuges durch die Schlucht hallen, dauert es nicht mehr lange, bis die kleine Höllentalbahn über die 40 Meter hohe Viaduktbrücke rumpelt und das Weihnachtsidyll perfekt macht.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261214_BlackForest%22&FORM=HPQUIZ",
+  "hash": "074b4cd92ac8cf1b86025c72a0bb0454",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BlackForest_DE-DE5127964828_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BlackForest_DE-DE5127964828_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BlackForest_DE-DE5127964828_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BlackForest_DE-DE5127964828_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BlackForest_DE-DE5127964828_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261214",
+    "fullStartDateTime": "202612142300",
+    "endDate": "20261215"
+  },
+  "createdAt": "202612151955",
+  "originalUrlBase": "/th?id=OHR.BlackForest_DE-DE5127964828"
+}
