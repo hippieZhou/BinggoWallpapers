@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "Neve e brilho alpino",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Floresta de abetos e montanhas ao nascer do sol, Pokljuka, Eslovênia (© 24K-Production/Alamy)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Pokljuka+Eslov%c3%aania&form=hpcapt&mkt=pt-br",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261216_Pokljuka%22&FORM=HPQUIZ",
+  "hash": "0f88dd80bf9a720e5639256e0e1d1a3f",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.Pokljuka_PT-BR2740772995_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.Pokljuka_PT-BR2740772995_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.Pokljuka_PT-BR2740772995_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.Pokljuka_PT-BR2740772995_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.Pokljuka_PT-BR2740772995_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261216",
+    "fullStartDateTime": "202612160300",
+    "endDate": "20261217"
+  },
+  "createdAt": "202612161159",
+  "originalUrlBase": "/th?id=OHR.Pokljuka_PT-BR2740772995"
+}

@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 16, 2026",
+  "country": "UnitedKingdom",
+  "marketCode": "en-GB",
+  "title": "Snow and alpenglow",
+  "bsTitle": "Snow and alpenglow",
+  "caption": "Spruce forest, Pokljuka, Slovenia",
+  "copyright": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)",
+  "copyrightOnly": "© 24K-Production/Alamy",
+  "copyrightLink": "/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261216_0000%22",
+  "description": "At the south-east edge of the Alps, Mount Triglav rises to 2,864 metres, making it the highest point in Slovenia. Climbing this national icon is a rite of passage in a country where hiking and mountaineering are considered part of its heritage. Pictured here is the Triglav massif, towering above the sprawling spruce forests of Pokljuka, a high plateau stretching across this section of the Julian Alps. More than half of Slovenia is covered by forest.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261216_Pokljuka%22&FORM=HPQUIZ",
+  "hash": "6b33c4c862f8c58acc282465350be121",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.Pokljuka_EN-GB4286241229_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.Pokljuka_EN-GB4286241229_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.Pokljuka_EN-GB4286241229_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.Pokljuka_EN-GB4286241229_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.Pokljuka_EN-GB4286241229_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261216",
+    "fullStartDateTime": "202612160000",
+    "endDate": "20261217"
+  },
+  "createdAt": "202612161159",
+  "originalUrlBase": "/th?id=OHR.Pokljuka_EN-GB4286241229"
+}
