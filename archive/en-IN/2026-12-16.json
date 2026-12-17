@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 17, 2026",
+  "country": "India",
+  "marketCode": "en-IN",
+  "title": "Taking the scenic route",
+  "bsTitle": "Taking the scenic route",
+  "caption": "First Tadami River Bridge, Japan",
+  "copyright": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
+  "copyrightOnly": "© iStock/Getty Images Plus",
+  "copyrightLink": "/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261216_1830%22",
+  "description": "Welcome to one of Japan's snowiest regions, where this little train carries passengers across 135 km of rugged, mountainous landscapes. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into its neighbour, Niigata, on the country's biggest island, Honshu.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261216_TadamiLineTrain%22&FORM=HPQUIZ",
+  "hash": "b1e96890289a8719fb6fb7141e29a602",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-IN1116536654_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-IN1116536654_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-IN1116536654_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-IN1116536654_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-IN1116536654_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261216",
+    "fullStartDateTime": "202612161830",
+    "endDate": "20261217"
+  },
+  "createdAt": "202612170647",
+  "originalUrlBase": "/th?id=OHR.TadamiLineTrain_EN-IN1116536654"
+}

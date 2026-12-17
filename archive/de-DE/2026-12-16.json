@@ -1,0 +1,48 @@
+﻿{
+  "date": "17. Dez.. 2026",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Eine malerische Strecke",
+  "bsTitle": "Eine malerische Strecke",
+  "caption": "Erste Tadami-Brücke, Japan",
+  "copyright": "Erste Tadami-Brücke, Präfektur Fukushima, Japan (© iStock/Getty Images Plus)",
+  "copyrightOnly": "© iStock/Getty Images Plus",
+  "copyrightLink": "/search?q=Tadami+Bahnlinie+Japan&form=hpcapt&filters=HpDate%3a%2220261216_2300%22",
+  "description": "Willkommen in einer der schneereichsten Regionen Japans, wo dieser kleine Zug Fahrgäste durch 135 Kilometer raue Berglandschaft befördert. Die Tadami-Linie durchquert einige der ländlichsten Gebiete der Präfektur Fukushima, bevor sie in die Nachbarpräfektur Niigata auf der größten Insel des Landes, Honshū, weiterfährt.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261216_TadamiLineTrain%22&FORM=HPQUIZ",
+  "hash": "c988f7298e27c78ca2735768ea76b523",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_DE-DE3355004954_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_DE-DE3355004954_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_DE-DE3355004954_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_DE-DE3355004954_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_DE-DE3355004954_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261216",
+    "fullStartDateTime": "202612162300",
+    "endDate": "20261217"
+  },
+  "createdAt": "202612170647",
+  "originalUrlBase": "/th?id=OHR.TadamiLineTrain_DE-DE3355004954"
+}

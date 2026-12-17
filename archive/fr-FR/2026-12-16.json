@@ -1,0 +1,48 @@
+﻿{
+  "date": "17 déc. 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Emprunter l’itinéraire panoramique",
+  "bsTitle": "Emprunter l’itinéraire panoramique",
+  "caption": "Train de Tadami, préfecture de Fukushima",
+  "copyright": "Train de Tadami traversant le pont n˚1, Japon (© iStock/Getty Images Plus)",
+  "copyrightOnly": "© iStock/Getty Images Plus",
+  "copyrightLink": "/search?q=Ligne+Tadami+Japon&form=hpcapt&filters=HpDate%3a%2220261216_2300%22",
+  "description": "La ligne Tadami est une ligne ferroviaire qui traverse les zones rurales de la préfecture de Fukushima, avant d’arriver à Honshu, la plus grande île du Japon. Ce petit train vert transporte ses passagers sur un parcours de 135 kilomètres à travers des paysages montagneux escarpés qui rend le trajet des plus photogénique. La voie ferrée serpente le long de la rivière Tadami, traverse des tunnels et enjambe de nombreux ponts. Le pont n˚1 sur cette photo est le plus prisé des photographes, sa structure en fer se reflétant dans les eaux de la rivière entourée d’une vallée boisée.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261216_TadamiLineTrain%22&FORM=HPQUIZ",
+  "hash": "4ac46b3971b898a8f6937e8d8be24b9d",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-FR8637847420_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-FR8637847420_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-FR8637847420_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-FR8637847420_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-FR8637847420_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261216",
+    "fullStartDateTime": "202612162300",
+    "endDate": "20261217"
+  },
+  "createdAt": "202612170647",
+  "originalUrlBase": "/th?id=OHR.TadamiLineTrain_FR-FR8637847420"
+}
