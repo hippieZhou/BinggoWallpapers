@@ -1,0 +1,48 @@
+﻿{
+  "date": "18 de dic de 2026",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "El brillo de la inspiración",
+  "bsTitle": "El brillo de la inspiración",
+  "caption": "Porto Venere, La Spezia, Italia",
+  "copyright": "Porto Venere, La Spezia, Italia (© Sean Pavone/Getty Images)",
+  "copyrightOnly": "© Sean Pavone/Getty Images",
+  "copyrightLink": "/search?q=Porto+Venere+La+Spezia+Italia&form=hpcapt&filters=HpDate%3a%2220261217_2300%22",
+  "description": "Acurrucados a lo largo de la costa del noroeste de Italia, los coloridos edificios del paseo marítimo de Porto Venere brillan con luces festivas en la imagen de hoy. La iglesia de San Pedro domina el mar de Liguria, mientras que el histórico castillo Doria vigila el pueblo y su reflejo centellea en el puerto entre hileras de barcos amarrados. Porto Venere se sitúa al borde del golfo de los Poetas, llamado así por los escritores y artistas que durante mucho tiempo se han inspirado en este pintoresco tramo de costa. Durante siglos, esta localidad marinera ha tomado buena parte de su carácter del Mediterráneo, que fusiona belleza natural y cultura costera. En diciembre, la temporada navideña añade un destello extra a la costa.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261217_PortoVenere%22&FORM=HPQUIZ",
+  "hash": "2c0927e9e24a87f2f68c40e1e7fce4c1",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_ES-ES8556483537_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_ES-ES8556483537_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_ES-ES8556483537_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_ES-ES8556483537_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_ES-ES8556483537_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261217",
+    "fullStartDateTime": "202612172300",
+    "endDate": "20261218"
+  },
+  "createdAt": "202612180603",
+  "originalUrlBase": "/th?id=OHR.PortoVenere_ES-ES8556483537"
+}

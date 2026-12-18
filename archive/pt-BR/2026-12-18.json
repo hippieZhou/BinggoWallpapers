@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "O brilho que inspira",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Porto Venere, La Spezia, Itália (© Sean Pavone/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Porto+Venere+La+Spezia+It%c3%a1lia&form=hpcapt&mkt=pt-br",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261218_PortoVenere%22&FORM=HPQUIZ",
+  "hash": "da113b9a909670d30e5426e0c6428d28",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_PT-BR9003412312_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_PT-BR9003412312_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_PT-BR9003412312_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_PT-BR9003412312_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_PT-BR9003412312_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261218",
+    "fullStartDateTime": "202612180300",
+    "endDate": "20261219"
+  },
+  "createdAt": "202612180603",
+  "originalUrlBase": "/th?id=OHR.PortoVenere_PT-BR9003412312"
+}

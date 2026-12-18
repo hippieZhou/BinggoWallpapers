@@ -1,0 +1,48 @@
+﻿{
+  "date": "18. Dez.. 2026",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Glänzende Inspiration",
+  "bsTitle": "Glänzende Inspiration",
+  "caption": "Porto Venere, La Spezia, Italien",
+  "copyright": "Porto Venere, La Spezia, Italien (© Sean Pavone/Getty Images)",
+  "copyrightOnly": "© Sean Pavone/Getty Images",
+  "copyrightLink": "/search?q=Porto+Venere%2c+La+Spezia%2c+Italien&form=hpcapt&filters=HpDate%3a%2220261217_2300%22",
+  "description": "An der Nordwestküste Italiens erstrahlen die farbenfrohen Häuser von Porto Venere auf dem heutigen Bild im festlichen Lichterglanz. Die Kirche San Pietro blickt hinaus auf das Ligurische Meer, das mittelalterliche Castello Doria thront über dem Dorf und die Lichter der Stadt spiegeln sich im Hafen zwischen den kleinen Booten wider. Porto Venere liegt am „Golf der Dichter“, benannt nach den Schriftstellern und Künstlern, die sich immer wieder von diesem malerischen Küstenabschnitt inspirieren ließen. Das Mittelmeer bestimmt seit Jahrhunderten das Leben im Küstendorf, in dem Natur und maritime Kultur eng verbunden sind. Im Dezember verleiht die Adventszeit der Küste einen besonders funkelnden Glanz.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261217_PortoVenere%22&FORM=HPQUIZ",
+  "hash": "f80ab1463a64758a951ea8bb821d2889",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261217",
+    "fullStartDateTime": "202612172300",
+    "endDate": "20261218"
+  },
+  "createdAt": "202612180603",
+  "originalUrlBase": "/th?id=OHR.PortoVenere_DE-DE6629367553"
+}

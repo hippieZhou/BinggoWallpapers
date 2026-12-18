@@ -1,0 +1,48 @@
+﻿{
+  "date": "18 déc. 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Lueur d'inspiration",
+  "bsTitle": "Lueur d'inspiration",
+  "caption": "Porto Venere, La Spezia, Italie",
+  "copyright": "Porto Venere, La Spezia, Italie (© Sean Pavone/Getty Images)",
+  "copyrightOnly": "© Sean Pavone/Getty Images",
+  "copyrightLink": "/search?q=Porto+Venere+La+Spezia+Italie&form=hpcapt&filters=HpDate%3a%2220261217_2300%22",
+  "description": "Les bâtiments colorés du front de mer de Porto Venere resplendissent de lumières festives sur la photo du jour. Au nord-ouest de l’Italie, ce petit village de pêcheurs qui jouxte les fameuses Cinq Terres, a su garder toute son authenticité. L’église San Pietro surplombe la mer tandis que l’historique château Doria veille sur le village.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261217_PortoVenere%22&FORM=HPQUIZ",
+  "hash": "ed0436d9fc6a18d8f81e7e985d9829af",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_FR-FR2895931220_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_FR-FR2895931220_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_FR-FR2895931220_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_FR-FR2895931220_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_FR-FR2895931220_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261217",
+    "fullStartDateTime": "202612172300",
+    "endDate": "20261218"
+  },
+  "createdAt": "202612180603",
+  "originalUrlBase": "/th?id=OHR.PortoVenere_FR-FR2895931220"
+}
