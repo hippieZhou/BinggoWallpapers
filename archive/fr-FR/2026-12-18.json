@@ -1,0 +1,48 @@
+﻿{
+  "date": "19 déc. 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Hiver en noir et blanc",
+  "bsTitle": "Hiver en noir et blanc",
+  "caption": "Pandas géants acrobates, Sichuan, Chine",
+  "copyright": "Deux pandas géants acrobates, Sichuan, Chine (© Juan Carlos Munoz/Minden)",
+  "copyrightOnly": "© Juan Carlos Munoz/Minden",
+  "copyrightLink": "/search?q=panda+g%c3%a9ant&form=hpcapt&filters=HpDate%3a%2220261218_2300%22",
+  "description": "C'est un véritable paradis pour ces deux pandas géants qui s’accrochent aux branches et virevoltent tels des acrobates de cirque. Originaires des forêts de montagnes du centre de la Chine, ces ours emblématiques du pays sont d’habiles grimpeurs, utilisant leurs pattes puissantes et leurs griffes acérées pour se déplacer dans les arbres. Ils restent agiles malgré leur corpulence, pouvant atteindre 150 kg.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261218_Ailuropoda%22&FORM=HPQUIZ",
+  "hash": "097ae7390dbfc97b2ac6ef70b4547dc5",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261218",
+    "fullStartDateTime": "202612182300",
+    "endDate": "20261219"
+  },
+  "createdAt": "202612190551",
+  "originalUrlBase": "/th?id=OHR.Ailuropoda_FR-FR8477793367"
+}

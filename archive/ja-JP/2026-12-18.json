@@ -1,0 +1,48 @@
+﻿{
+  "date": "2026 年 12月 月 19 日",
+  "country": "Japan",
+  "marketCode": "ja-JP",
+  "title": "白と黒の冬景色",
+  "bsTitle": "白と黒の冬景色",
+  "caption": "木に登る2頭のパンダ、四川省、中国",
+  "copyright": "木に登る2頭のパンダ、四川省、中国 (© Juan Carlos Munoz/Minden)",
+  "copyrightOnly": "© Juan Carlos Munoz/Minden",
+  "copyrightLink": "/search?q=%e3%83%91%e3%83%b3%e3%83%80&form=hpcapt&filters=HpDate%3a%2220261218_1500%22",
+  "description": "雪が舞う冬の森で、2頭のパンダがひときわ目を引きます。実はパンダがクマの仲間かどうかは、長い間科学者を悩ませてきました。顔の模様や行動などから、アライグマに近いのではと考えられたこともありましたが、遺伝子の研究によって、ホッキョクグマやヒグマと同じクマ科の動物であることがわかりました。ほかのクマとは違って冬眠はせず、一年中活動しています。中国中部の山地の森に暮らし、力強い手足と鋭い爪を使った木登りも得意です。",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261218_Ailuropoda%22&FORM=HPQUIZ",
+  "hash": "7a12de2550f6267ce25620e0171cb2c1",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261218",
+    "fullStartDateTime": "202612181500",
+    "endDate": "20261219"
+  },
+  "createdAt": "202612190551",
+  "originalUrlBase": "/th?id=OHR.Ailuropoda_JA-JP6204234754"
+}

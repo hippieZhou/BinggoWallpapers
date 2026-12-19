@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "China",
+  "marketCode": "zh-CN",
+  "title": "黑白相映的冬天",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=%e5%a4%a7%e7%86%8a%e7%8c%ab&form=hpcapt&mkt=zh-cn",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261218_Ailuropoda%22&FORM=HPQUIZ",
+  "hash": "0b115d5cf7af13a724ac7610c7f15c9d",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261218",
+    "fullStartDateTime": "202612181600",
+    "endDate": "20261219"
+  },
+  "createdAt": "202612190551",
+  "originalUrlBase": "/th?id=OHR.Ailuropoda_ZH-CN5419382955"
+}

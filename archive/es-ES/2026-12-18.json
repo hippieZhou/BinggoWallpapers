@@ -1,0 +1,48 @@
+﻿{
+  "date": "19 de dic de 2026",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "Un invierno en blanco y negro",
+  "bsTitle": "Un invierno en blanco y negro",
+  "caption": "Dos pandas gigantes trepando a un árbol, Sichuan, China",
+  "copyright": "Dos pandas gigantes trepando a un árbol, Sichuan, China (© Juan Carlos Munoz/Minden)",
+  "copyrightOnly": "© Juan Carlos Munoz/Minden",
+  "copyrightLink": "/search?q=pandas+gigantes&form=hpcapt&filters=HpDate%3a%2220261218_2300%22",
+  "description": "Es un paisaje invernal de ensueño para los dos pandas gigantes de la imagen de hoy, cuyo característico pelaje blanco y negro destaca entre los copos de nieve que los rodean. Durante años, el lugar del panda gigante en el árbol genealógico de los osos desconcertó a los científicos. Las similitudes en las marcas faciales, el comportamiento y otros rasgos llevaron en su día a preguntarse si los pandas gigantes estaban más emparentados con los mapaches, pero la investigación genética confirmó que son verdaderos osos, pertenecientes a la familia Ursidae, junto con los osos polares, los osos pardos y los osos negros. A diferencia de algunos de sus primos, los pandas no hibernan y permanecen activos todo el año. Originarios de los bosques de montaña del centro de China, estos emblemáticos osos son además hábiles trepadores y usan sus poderosas extremidades y sus afiladas garras para desplazarse por los árboles.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261218_Ailuropoda%22&FORM=HPQUIZ",
+  "hash": "535e9434cc7465f24fbc7edcc19bb329",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ES-ES8648031847_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ES-ES8648031847_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ES-ES8648031847_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ES-ES8648031847_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ES-ES8648031847_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261218",
+    "fullStartDateTime": "202612182300",
+    "endDate": "20261219"
+  },
+  "createdAt": "202612190551",
+  "originalUrlBase": "/th?id=OHR.Ailuropoda_ES-ES8648031847"
+}

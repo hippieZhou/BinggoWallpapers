@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 19, 2026",
+  "country": "India",
+  "marketCode": "en-IN",
+  "title": "A black and white winter",
+  "bsTitle": "A black and white winter",
+  "caption": "Two giant pandas climbing a tree, Sichuan, China",
+  "copyright": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)",
+  "copyrightOnly": "© Juan Carlos Munoz/Minden",
+  "copyrightLink": "/search?q=giant+pandas&form=hpcapt&filters=HpDate%3a%2220261218_1830%22",
+  "description": "It's a winter wonderland for the two giant pandas in today's image, their distinctive black-and-white coats standing out against the snow flurries around them. For years, the giant panda's place in the bear family tree puzzled scientists. Similarities in facial markings, behaviour and other traits once raised questions about whether giant pandas were more closely related to raccoons, but genetic research confirmed they are true bears, belonging to the family Ursidae alongside polar bears, brown bears and black bears. Unlike some of their bear cousins, pandas don't hibernate, remaining active year-round. Native to the mountain forests of central China, these iconic bears are also skilled climbers, using powerful limbs and sharp claws to navigate the trees.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261218_Ailuropoda%22&FORM=HPQUIZ",
+  "hash": "d950517775e9d26a7d7803d141bcd65c",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-IN2138001279_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-IN2138001279_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-IN2138001279_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-IN2138001279_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-IN2138001279_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261218",
+    "fullStartDateTime": "202612181830",
+    "endDate": "20261219"
+  },
+  "createdAt": "202612190551",
+  "originalUrlBase": "/th?id=OHR.Ailuropoda_EN-IN2138001279"
+}
