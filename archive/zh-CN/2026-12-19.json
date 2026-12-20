@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "China",
+  "marketCode": "zh-CN",
+  "title": "温暖极夜",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=%e6%8c%aa%e5%a8%81%e5%93%88%e5%a7%86%e8%af%ba%e4%bc%8a&form=hpcapt&mkt=zh-cn",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261219_Hamnoy%22&FORM=HPQUIZ",
+  "hash": "dd12eb113fc1bffe604811614e7bb867",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261219",
+    "fullStartDateTime": "202612191600",
+    "endDate": "20261220"
+  },
+  "createdAt": "202612200548",
+  "originalUrlBase": "/th?id=OHR.Hamnoy_ZH-CN5658619076"
+}

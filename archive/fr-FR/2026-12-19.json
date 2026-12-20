@@ -1,0 +1,48 @@
+﻿{
+  "date": "20 déc. 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "De quoi réchauffer les nuits polaires",
+  "bsTitle": "De quoi réchauffer les nuits polaires",
+  "caption": "Aurores boréales sur Hamnøy, Norvège",
+  "copyright": "Aurores boréales au-dessus de Hamnøy, Norvège (© Piotr Krzeslak/Shutterstock)",
+  "copyrightOnly": "© Piotr Krzeslak/Shutterstock",
+  "copyrightLink": "/search?q=Hamnoy+%c3%aeles+Lofoten+Norv%c3%a8ge&form=hpcapt&filters=HpDate%3a%2220261219_2300%22",
+  "description": "Des rubans de lumière verts dansent au-dessus des îles Lofoten, illuminant le village de pêcheurs de Hamnøy, niché entre des sommets enneigés et les eaux sombres du littoral. Les cabanes traditionnelles des pêcheurs, appelées « rorbuer », égayent le littoral, reflétant un mode de vie façonné au fil des siècles. Hamnøy témoigne du lien durable qui unit les communautés des îles Lofoten à la mer.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261219_Hamnoy%22&FORM=HPQUIZ",
+  "hash": "32f7b04c452c91828dfb0aad61496bd1",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_FR-FR3502044720_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_FR-FR3502044720_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_FR-FR3502044720_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_FR-FR3502044720_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_FR-FR3502044720_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261219",
+    "fullStartDateTime": "202612192300",
+    "endDate": "20261220"
+  },
+  "createdAt": "202612200548",
+  "originalUrlBase": "/th?id=OHR.Hamnoy_FR-FR3502044720"
+}

@@ -1,0 +1,48 @@
+﻿{
+  "date": "20 de dic de 2026",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "Calentando la noche polar",
+  "bsTitle": "Calentando la noche polar",
+  "caption": "Aurora boreal sobre Hamnoy, en Noruega",
+  "copyright": "Aurora boreal sobre Hamnøy, en Noruega (© Piotr Krzeslak/Shutterstock)",
+  "copyrightOnly": "© Piotr Krzeslak/Shutterstock",
+  "copyrightLink": "/search?q=Hamn%c3%b8y+Noruega&form=hpcapt&filters=HpDate%3a%2220261219_2300%22",
+  "description": "Cintas verdes de luz bailan sobre las islas Lofoten de Noruega e iluminan el pueblo pesquero de Hamnøy, entre cumbres nevadas y oscuras aguas costeras. Las tradicionales cabañas de pescadores, o rorbuer, alegran la orilla en la imagen de hoy y reflejan un modo de vida moldeado durante siglos por la herencia pesquera de la región. Hacia el solsticio de invierno, las islas viven la noche polar, cuando el sol permanece bajo el horizonte durante varias semanas. Aunque la aurora boreal puede aparecer en el cielo nocturno, durante unas horas un suave crepúsculo envuelve también el paisaje en tonos azules, rosas, naranjas y morados. Bajo las empinadas montañas y la colorida aurora, el pueblo pesquero refleja el vínculo duradero entre las comunidades de las islas Lofoten y el mar.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261219_Hamnoy%22&FORM=HPQUIZ",
+  "hash": "a22f472c762587fee65ea98ea2593157",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_ES-ES8739364935_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_ES-ES8739364935_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_ES-ES8739364935_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_ES-ES8739364935_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_ES-ES8739364935_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261219",
+    "fullStartDateTime": "202612192300",
+    "endDate": "20261220"
+  },
+  "createdAt": "202612200548",
+  "originalUrlBase": "/th?id=OHR.Hamnoy_ES-ES8739364935"
+}

@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "SouthKorea",
+  "marketCode": "ko-KR",
+  "title": "Info",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=giant+pandas&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261219_Ailuropoda%22&FORM=HPQUIZ",
+  "hash": "6affb5896f0e66cb2f81e65e645f8ffb",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ROW8091279909_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ROW8091279909_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ROW8091279909_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ROW8091279909_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ROW8091279909_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261219",
+    "fullStartDateTime": "202612190800",
+    "endDate": "20261220"
+  },
+  "createdAt": "202612200548",
+  "originalUrlBase": "/th?id=OHR.Ailuropoda_ROW8091279909"
+}

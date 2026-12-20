@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 20, 2026",
+  "country": "India",
+  "marketCode": "en-IN",
+  "title": "Warming up the polar night",
+  "bsTitle": "Warming up the polar night",
+  "caption": "Aurora borealis over Hamnøy in Norway",
+  "copyright": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)",
+  "copyrightOnly": "© Piotr Krzeslak/Shutterstock",
+  "copyrightLink": "/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate%3a%2220261219_1830%22",
+  "description": "Green ribbons of light dance above Norway's Lofoten Islands, illuminating the fishing village of Hamnøy among snow-covered peaks and dark coastal waters. Traditional fishermen's cabins, or rorbuer, brighten the shoreline in today's image, reflecting a way of life shaped over centuries by the region's fishing heritage. Around the winter solstice, the islands experience polar night, when the sun remains below the horizon for several weeks. While the Northern Lights may appear in the night sky, hours of soft twilight also glow across the landscape in shades of blue, pink, orange and purple. Beneath the steep mountains and colourful aurora, the fishing village reflects the enduring connection between Lofoten Islands' communities and the sea.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261219_Hamnoy%22&FORM=HPQUIZ",
+  "hash": "6a676b2a890e088d2924ceb69c4e0b2c",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_EN-IN3504419447_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_EN-IN3504419447_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_EN-IN3504419447_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_EN-IN3504419447_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_EN-IN3504419447_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261219",
+    "fullStartDateTime": "202612191830",
+    "endDate": "20261220"
+  },
+  "createdAt": "202612200548",
+  "originalUrlBase": "/th?id=OHR.Hamnoy_EN-IN3504419447"
+}
