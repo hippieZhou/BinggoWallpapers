@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "Verão na Praia do Campeche",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Florianópolis, Praia do Campeche, Brasil (© MaRabelo/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=solst%c3%adcio+de+ver%c3%a3o&FORM=hpcapt&mkt=pt-br",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261221_Campeche%22&FORM=HPQUIZ",
+  "hash": "a533ac23a599ba1f1fcbebe9e2cac234",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.Campeche_PT-BR4864958412_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.Campeche_PT-BR4864958412_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.Campeche_PT-BR4864958412_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.Campeche_PT-BR4864958412_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.Campeche_PT-BR4864958412_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261221",
+    "fullStartDateTime": "202612210300",
+    "endDate": "20261222"
+  },
+  "createdAt": "202612210640",
+  "originalUrlBase": "/th?id=OHR.Campeche_PT-BR4864958412"
+}

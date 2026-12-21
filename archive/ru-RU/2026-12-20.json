@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Russia",
+  "marketCode": "ru-RU",
+  "title": "Info",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Hamnoy+Norway&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261220_Hamnoy%22&FORM=HPQUIZ",
+  "hash": "b22341c15b57c51a9c75e07600e649a7",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_ROW8251071023_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_ROW8251071023_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_ROW8251071023_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_ROW8251071023_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_ROW8251071023_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261220",
+    "fullStartDateTime": "202612200800",
+    "endDate": "20261221"
+  },
+  "createdAt": "202612210640",
+  "originalUrlBase": "/th?id=OHR.Hamnoy_ROW8251071023"
+}

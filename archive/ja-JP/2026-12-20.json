@@ -1,0 +1,48 @@
+﻿{
+  "date": "2026 年 12月 月 21 日",
+  "country": "Japan",
+  "marketCode": "ja-JP",
+  "title": "冬至の夕日に輝く橋",
+  "bsTitle": "冬至の夕日に輝く橋",
+  "caption": "冬至の十七孔橋、中国",
+  "copyright": "北京の頤和園にある昆明湖に架かる十七孔橋、中国 (© bingdian/Getty Images)",
+  "copyrightOnly": "© bingdian/Getty Images",
+  "copyrightLink": "/search?q=%e5%86%ac%e8%87%b3&form=hpcapt&filters=HpDate%3a%2220261220_1500%22",
+  "description": "北京の頤和園にある十七孔橋は、清の時代の1750年に造られた、昆明湖に架かる美しい石橋です。全長約150mの橋には17のアーチがあり、欄干にはたくさんの石造りの獅子が並んでいます。獅子たちは魔よけの意味を持ち、それぞれ違った表情や姿を見せています。冬至のころには、夕日が橋のアーチを通り抜け、内側を黄金色に照らす「金光穿洞」という現象が見られます。",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261220_KunmingSolstice%22&FORM=HPQUIZ",
+  "hash": "abc0937eeee304085e0a7d8ba3b00618",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261220",
+    "fullStartDateTime": "202612201500",
+    "endDate": "20261221"
+  },
+  "createdAt": "202612210640",
+  "originalUrlBase": "/th?id=OHR.KunmingSolstice_JA-JP6531087765"
+}

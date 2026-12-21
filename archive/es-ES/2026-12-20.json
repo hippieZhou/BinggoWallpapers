@@ -1,0 +1,48 @@
+﻿{
+  "date": "21 de dic de 2026",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "Luz dorada en la noche más larga",
+  "bsTitle": "Luz dorada en la noche más larga",
+  "caption": "Solsticio de invierno, Puente de los Diecisiete Arcos, China",
+  "copyright": "El Puente de los Diecisiete Arcos sobre el lago Kunming, en el Palacio de Verano de Pekín, China (© bingdian/Getty Images)",
+  "copyrightOnly": "© bingdian/Getty Images",
+  "copyrightLink": "/search?q=solsticio+de+invierno&form=hpcapt&filters=HpDate%3a%2220261220_2300%22",
+  "description": "Construido en 1750 durante la dinastía Qing, el Puente de los Diecisiete Arcos del Palacio de Verano de Pekín conecta la isla de Nanhu, un popular atractivo turístico, con la orilla oriental del lago Kunming y presenta 17 arcos tallados en granito gris verdoso. Cientos de postes de mármol blanco a lo largo de los 150 metros del puente están decorados con leones de piedra. Algunos parecen estar de patrulla y otros, jugar al escondite, pero todos se construyeron como símbolos protectores para ahuyentar a los malos espíritus.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261220_KunmingSolstice%22&FORM=HPQUIZ",
+  "hash": "4e327a69a7411cfdef639162e6a0a6f6",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_ES-ES8835328013_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_ES-ES8835328013_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_ES-ES8835328013_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_ES-ES8835328013_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_ES-ES8835328013_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261220",
+    "fullStartDateTime": "202612202300",
+    "endDate": "20261221"
+  },
+  "createdAt": "202612210640",
+  "originalUrlBase": "/th?id=OHR.KunmingSolstice_ES-ES8835328013"
+}
