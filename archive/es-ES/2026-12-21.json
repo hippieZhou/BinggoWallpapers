@@ -1,0 +1,48 @@
+﻿{
+  "date": "22 de dic de 2026",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "Un toque de magia navideña",
+  "bsTitle": "Un toque de magia navideña",
+  "caption": "Luces navideñas en el faro Nubble, York, Maine",
+  "copyright": "Luces navideñas en el faro de Cape Neddick, en York, Maine, EE. UU. (© DenisTangneyJr/Getty Images)",
+  "copyrightOnly": "© DenisTangneyJr/Getty Images",
+  "copyrightLink": "/search?q=faro+Nubble+Maine&form=hpcapt&filters=HpDate%3a%2220261221_2300%22",
+  "description": "El faro de Cape Neddick brilla un poco más durante las fiestas en la imagen de hoy, con luces festivas que recorren el faro y la casa del farero sobre la costa nevada de Maine. Más conocido como Nubble Light o el Nubble, el faro —uno de los 65 del estado— se construyó sobre este rocoso «nub» (peñasco) de granito, una isla situada frente a York, y guía a los marineros por la costa desde 1879. Aunque el faro y sus terrenos no están abiertos actualmente al público, el Nubble sigue brillando sobre el Atlántico y, cada temporada navideña, miles de luces centelleantes transforman este querido monumento en una estampa digna de una felicitación navideña.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261221_HolidayNeddick%22&FORM=HPQUIZ",
+  "hash": "366650467335a60b7c61e72c1b54da7e",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_ES-ES8923613307_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_ES-ES8923613307_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_ES-ES8923613307_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_ES-ES8923613307_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_ES-ES8923613307_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261221",
+    "fullStartDateTime": "202612212300",
+    "endDate": "20261222"
+  },
+  "createdAt": "202612220711",
+  "originalUrlBase": "/th?id=OHR.HolidayNeddick_ES-ES8923613307"
+}

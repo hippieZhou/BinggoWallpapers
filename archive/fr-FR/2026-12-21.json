@@ -1,0 +1,48 @@
+﻿{
+  "date": "22 déc. 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Cap sur la lumière",
+  "bsTitle": "Cap sur la lumière",
+  "caption": "Illuminations du phare de Cape Neddick, York, Maine",
+  "copyright": "Phare de Cape Neddick illuminé, York, Maine, États-Unis (© DenisTangneyJr/Getty Images)",
+  "copyrightOnly": "© DenisTangneyJr/Getty Images",
+  "copyrightLink": "/search?q=Phare+de+Cape+Neddick+Maine&form=hpcapt&filters=HpDate%3a%2220261221_2300%22",
+  "description": "Le phare de Cape Neddick brille d'un éclat particulier durant les fêtes : les lumières de Noël soulignent les contours du phare et de la maison du gardien, au-dessus du littoral enneigé du Maine. Plus connu aux États-Unis sous le nom de « Nubble » ou « Petite bosse », ce phare est l’un des 65 que compte l’État. Il a été construit en 1879 sur un îlot rocheux situé au large de York pour guider les marins le long de la côte. Bien que le phare et ses environs ne soient actuellement pas ouverts au public, le Nubble continue de briller sur l’Atlantique. Ces milliers de lumières scintillantes dans la nuit transforment ce monument très apprécié en un décor digne d’une carte de vœux.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261221_HolidayNeddick%22&FORM=HPQUIZ",
+  "hash": "144785082a3973014126340fa0178cbb",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_FR-FR2982974277_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_FR-FR2982974277_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_FR-FR2982974277_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_FR-FR2982974277_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_FR-FR2982974277_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261221",
+    "fullStartDateTime": "202612212300",
+    "endDate": "20261222"
+  },
+  "createdAt": "202612220711",
+  "originalUrlBase": "/th?id=OHR.HolidayNeddick_FR-FR2982974277"
+}

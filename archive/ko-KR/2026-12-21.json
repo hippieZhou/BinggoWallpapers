@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "SouthKorea",
+  "marketCode": "ko-KR",
+  "title": "Info",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Seventeen-Arch+Bridge+China&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261221_KunmingSolstice%22&FORM=HPQUIZ",
+  "hash": "3fdd7d1a1b478931f1b63d7faa5ad079",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_ROW8439409685_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_ROW8439409685_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_ROW8439409685_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_ROW8439409685_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_ROW8439409685_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261221",
+    "fullStartDateTime": "202612210800",
+    "endDate": "20261222"
+  },
+  "createdAt": "202612220711",
+  "originalUrlBase": "/th?id=OHR.KunmingSolstice_ROW8439409685"
+}

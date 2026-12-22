@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "China",
+  "marketCode": "zh-CN",
+  "title": "最长之夜的金色光芒",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=%e5%86%ac%e8%87%b3&form=hpcapt&mkt=zh-cn",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261221_KunmingSolstice%22&FORM=HPQUIZ",
+  "hash": "4eee9ee68676cb574e3896d17a9a52a3",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261221",
+    "fullStartDateTime": "202612211600",
+    "endDate": "20261222"
+  },
+  "createdAt": "202612220711",
+  "originalUrlBase": "/th?id=OHR.KunmingSolstice_ZH-CN2654615633"
+}

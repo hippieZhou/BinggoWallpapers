@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "Até o farol entrou no clima",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Luzes festivas no farol Cape Neddick, em York, Maine, EUA (© DenisTangneyJr/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Farol+de+Nubble+em+Maine&form=hpcapt&mkt=pt-br",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261222_HolidayNeddick%22&FORM=HPQUIZ",
+  "hash": "e1166dcfb7e2376a25c31f01aeb09d44",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_PT-BR7462659970_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_PT-BR7462659970_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_PT-BR7462659970_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_PT-BR7462659970_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_PT-BR7462659970_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261222",
+    "fullStartDateTime": "202612220300",
+    "endDate": "20261223"
+  },
+  "createdAt": "202612220711",
+  "originalUrlBase": "/th?id=OHR.HolidayNeddick_PT-BR7462659970"
+}
