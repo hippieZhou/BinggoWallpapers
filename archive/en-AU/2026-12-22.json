@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 22, 2026",
+  "country": "Australia",
+  "marketCode": "en-AU",
+  "title": "Info",
+  "bsTitle": "Info",
+  "caption": "Florianópolis, Campeche Beach, Brazil",
+  "copyright": "Florianópolis, Campeche Beach, Brazil (© MaRabelo/Getty Images)",
+  "copyrightOnly": "© MaRabelo/Getty Images",
+  "copyrightLink": "/search?q=Campeche+Brazil&form=hpcapt&filters=HpDate%3a%2220261222_0800%22",
+  "description": "This birds-eye view captures the clear waters, white sand and dunes that come together at Campeche Beach on Santa Catarina Island. The island, off Brazil's southern Atlantic coast, is home to dozens of scenic beaches; some party resorts with calmer waters, others boasting strong surf and dramatic dunes. Campeche Beach attracts surfers and kitesurfers, but it is popular with walkers too, linking up with two neighbouring beaches, allowing lengthy strolls along the island's east coast. It's the perfect refuge for those who want to escape the hustle and bustle of downtown Florianópolis, a short drive away.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261222_Campeche%22&FORM=HPQUIZ",
+  "hash": "7f2c7e9bcd217dde14558900ff15eeee",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.Campeche_ROW8623254820_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.Campeche_ROW8623254820_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.Campeche_ROW8623254820_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.Campeche_ROW8623254820_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.Campeche_ROW8623254820_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261222",
+    "fullStartDateTime": "202612220800",
+    "endDate": "20261223"
+  },
+  "createdAt": "202612230646",
+  "originalUrlBase": "/th?id=OHR.Campeche_ROW8623254820"
+}

@@ -1,0 +1,48 @@
+﻿{
+  "date": "2026 年 12月 月 23 日",
+  "country": "Japan",
+  "marketCode": "ja-JP",
+  "title": "光に包まれた歴史的建物",
+  "bsTitle": "光に包まれた歴史的建物",
+  "caption": "エディンバラのレストラン「ザ・ドーム」、スコットランド",
+  "copyright": "エディンバラのレストラン「ザ・ドーム」、スコットランド (© Chris Mitchell Photography/Getty Images)",
+  "copyrightOnly": "© Chris Mitchell Photography/Getty Images",
+  "copyrightLink": "/search?q=%e3%82%b6%e3%83%bb%e3%83%89%e3%83%bc%e3%83%a0+%e3%82%a8%e3%83%87%e3%82%a3%e3%83%b3%e3%83%90%e3%83%a9+%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9&form=hpcapt&filters=HpDate%3a%2220261222_1500%22",
+  "description": "スコットランドの首都エディンバラにある「ザ・ドーム」は、クリスマスの華やかなイルミネーションで知られるレストランです。かつて銀行の本部として使われていた建物には、古代ギリシャの神殿を思わせる大きな柱や、壮麗なドーム天井が残っています。毎年クリスマスの季節になると、建物の外壁や柱が無数の光で飾られ、ひときわ目を引く姿を見せます。きらめくライトやガーランドが歴史ある建物を彩り、訪れる人々を楽しませています。",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261222_EdinburghHoliday%22&FORM=HPQUIZ",
+  "hash": "d832740872abfee3e6116d498e243997",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261222",
+    "fullStartDateTime": "202612221500",
+    "endDate": "20261223"
+  },
+  "createdAt": "202612230646",
+  "originalUrlBase": "/th?id=OHR.EdinburghHoliday_JA-JP6913335352"
+}

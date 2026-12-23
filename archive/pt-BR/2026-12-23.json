@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "Brilhando em festa",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Restaurante The Dome, em Edimburgo, Escócia (© Chris Mitchell Photography/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Natal+no+The+Dome+em+Edimburgo&form=hpcapt&mkt=pt-br",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261223_EdinburghHoliday%22&FORM=HPQUIZ",
+  "hash": "3aa9c56c1ddcf5d67ca74121387b0d16",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_PT-BR4757871351_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_PT-BR4757871351_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_PT-BR4757871351_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_PT-BR4757871351_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_PT-BR4757871351_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261223",
+    "fullStartDateTime": "202612230300",
+    "endDate": "20261224"
+  },
+  "createdAt": "202612230646",
+  "originalUrlBase": "/th?id=OHR.EdinburghHoliday_PT-BR4757871351"
+}

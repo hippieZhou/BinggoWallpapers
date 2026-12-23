@@ -1,0 +1,48 @@
+﻿{
+  "date": "23 déc. 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Enveloppé de lumières",
+  "bsTitle": "Enveloppé de lumières",
+  "caption": "Restaurant The Dome à Édimbourg, Écosse",
+  "copyright": "Restaurant The Dome à Édimbourg, Écosse (© Chris Mitchell Photography/Getty Images)",
+  "copyrightOnly": "© Chris Mitchell Photography/Getty Images",
+  "copyrightLink": "/search?q=the+dome+%c3%a9dinbourg+no%c3%abl&form=hpcapt&filters=HpDate%3a%2220261222_2300%22",
+  "description": "Des milliers de lumières s'enroulent en spirale autour des colonnes imposantes du Dome à Édimbourg, transformant sa façade majestueuse en un spectacle féérique pour la fin de l'année. Ancien siège d'une banque, ce monument emblématique de la ville se distingue également par ses balustres dorés, ses plafonds voûtés et son dôme central, dont l'architecture évoque un temple grec classique. Aujourd’hui, ce bâtiment historique abrite « The Dome », un restaurant-bar très prisé, réputé pour ses décorations de fin d’année. Chaque année, des milliers de lumières, de guirlandes et de décorations transforment ce majestueux édifice en l’un des sites festifs les plus emblématiques de la capitale écossaise. Les décorations sont visibles cette saison jusqu’au 10 janvier.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261222_EdinburghHoliday%22&FORM=HPQUIZ",
+  "hash": "33fa6d8576c48ae53f2eaf0cace13577",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-FR6918707150_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-FR6918707150_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-FR6918707150_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-FR6918707150_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-FR6918707150_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261222",
+    "fullStartDateTime": "202612222300",
+    "endDate": "20261223"
+  },
+  "createdAt": "202612230646",
+  "originalUrlBase": "/th?id=OHR.EdinburghHoliday_FR-FR6918707150"
+}
