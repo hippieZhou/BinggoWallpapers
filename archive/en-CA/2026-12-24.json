@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 24, 2026",
+  "country": "Canada",
+  "marketCode": "en-CA",
+  "title": "'Twas the night before Christmas",
+  "bsTitle": "'Twas the night before Christmas",
+  "caption": "Christmas Eve",
+  "copyright": "Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)",
+  "copyrightOnly": "© George Pachantouris/Getty Images",
+  "copyrightLink": "/search?q=Christmas+Eve&form=hpcapt&filters=HpDate%3a%2220261224_0500%22",
+  "description": "Christmas Eve is shaped for many families by annual traditions: classic meals, familiar music and movies, gift exchanges or storytelling. At Christmas markets in Austria, festive stalls filled with ornaments, treats and snow globes like those seen in today's image carry that spirit of tradition and help preserve a bit of the season's magic every year. In the miniature holiday scene here, Santa Claus fills stockings with small gifts and treats, a tradition famously described in Clement C. Moore's 1823 poem, \"A Visit from St. Nicholas.\" With Christmas morning just hours away, there's still time to hang your own stockings, leave out some cookies and milk and don your nightcap for tonight's winter's nap. After all, Santa's on his way.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261224_SantaStockings%22&FORM=HPQUIZ",
+  "hash": "549cd9896d095bceae1f3541c61da07d",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_EN-CA3313528274_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_EN-CA3313528274_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_EN-CA3313528274_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_EN-CA3313528274_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_EN-CA3313528274_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261224",
+    "fullStartDateTime": "202612240500",
+    "endDate": "20261225"
+  },
+  "createdAt": "202612240655",
+  "originalUrlBase": "/th?id=OHR.SantaStockings_EN-CA3313528274"
+}

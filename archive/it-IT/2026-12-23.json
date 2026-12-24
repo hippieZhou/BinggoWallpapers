@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "La magia del Natale",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Sfere di neve in un mercatino di Natale, Salisburgo, Austria (© George Pachantouris/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Vigilia+di+Natale&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261223_SantaStockings%22&FORM=HPQUIZ",
+  "hash": "d1c766cac025786e461891509f9fd2aa",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_IT-IT5704234745_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_IT-IT5704234745_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_IT-IT5704234745_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_IT-IT5704234745_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_IT-IT5704234745_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261223",
+    "fullStartDateTime": "202612232300",
+    "endDate": "20261224"
+  },
+  "createdAt": "202612240655",
+  "originalUrlBase": "/th?id=OHR.SantaStockings_IT-IT5704234745"
+}

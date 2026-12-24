@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 24, 2026",
+  "country": "India",
+  "marketCode": "en-IN",
+  "title": "'Twas the night before Christmas",
+  "bsTitle": "'Twas the night before Christmas",
+  "caption": "Christmas Eve",
+  "copyright": "Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)",
+  "copyrightOnly": "© George Pachantouris/Getty Images",
+  "copyrightLink": "/search?q=Christmas+Eve&form=hpcapt&filters=HpDate%3a%2220261223_1830%22",
+  "description": "At Christmas markets in Austria, festive stalls filled with ornaments, treats and snow globes, like those seen in today's image, carry that spirit of tradition and help preserve a bit of the season's magic every year. In the miniature festive scene here, Santa Claus fills stockings with small gifts and treats, a tradition famously described in Clement C Moore's 1823 poem, 'A Visit from St. Nicholas'. With Christmas morning just hours away, there's still time to hang your own stockings. After all, Santa's on his way.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261223_SantaStockings%22&FORM=HPQUIZ",
+  "hash": "1586cf2ebf9d75014edb20afc4a69cda",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_EN-IN4694279533_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_EN-IN4694279533_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_EN-IN4694279533_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_EN-IN4694279533_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_EN-IN4694279533_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261223",
+    "fullStartDateTime": "202612231830",
+    "endDate": "20261224"
+  },
+  "createdAt": "202612240655",
+  "originalUrlBase": "/th?id=OHR.SantaStockings_EN-IN4694279533"
+}

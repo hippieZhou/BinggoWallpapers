@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Russia",
+  "marketCode": "ru-RU",
+  "title": "Info",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Braided glacial rivers flowing in Iceland (© Guang Cao/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Iceland+braided+river&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261223_IcelandBraided%22&FORM=HPQUIZ",
+  "hash": "5db17fdc5cca8d4b75fb46ce63787b72",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.IcelandBraided_ROW8722177099_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.IcelandBraided_ROW8722177099_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.IcelandBraided_ROW8722177099_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.IcelandBraided_ROW8722177099_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.IcelandBraided_ROW8722177099_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261223",
+    "fullStartDateTime": "202612230800",
+    "endDate": "20261224"
+  },
+  "createdAt": "202612240655",
+  "originalUrlBase": "/th?id=OHR.IcelandBraided_ROW8722177099"
+}

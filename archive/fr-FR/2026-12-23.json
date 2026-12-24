@@ -1,0 +1,48 @@
+﻿{
+  "date": "24 déc. 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "La nuit la plus longue",
+  "bsTitle": "La nuit la plus longue",
+  "caption": "Réveillon de Noël",
+  "copyright": "Boules à neige sur un marché de Noël à Salzbourg, Autriche (© George Pachantouris/Getty Images)",
+  "copyrightOnly": "© George Pachantouris/Getty Images",
+  "copyrightLink": "/search?q=R%c3%a9veillon+de+No%c3%abl&form=hpcapt&filters=HpDate%3a%2220261223_2300%22",
+  "description": "La veillée de Noël est marquée par les traditions : dîner prolongé, musique d’ambiance, films familiers, échange de cadeaux et lecture de contes. Sur les marchés de Noël autrichiens, les stands festifs regorgent de décorations et de friandises, comme cette boule à neige qui contribue à sa façon à préserver la magie de cette période. Cette scène de Noël en miniature représente le Père Noël remplissant des chaussettes de petits cadeaux et de friandises. Une longue nuit l’attend à sillonner les pays pour déposer les cadeaux rêvés. Pensez à déposer quelques biscuits, un verre de lait sans oublier les carottes pour les neuf rennes, ces fidèles compagnons de route.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261223_SantaStockings%22&FORM=HPQUIZ",
+  "hash": "b9540476dff8c020125aa7ac6a100b2d",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_FR-FR7903278032_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_FR-FR7903278032_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_FR-FR7903278032_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_FR-FR7903278032_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_FR-FR7903278032_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261223",
+    "fullStartDateTime": "202612232300",
+    "endDate": "20261224"
+  },
+  "createdAt": "202612240655",
+  "originalUrlBase": "/th?id=OHR.SantaStockings_FR-FR7903278032"
+}

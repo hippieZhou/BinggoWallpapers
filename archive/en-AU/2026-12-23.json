@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 23, 2026",
+  "country": "Australia",
+  "marketCode": "en-AU",
+  "title": "Info",
+  "bsTitle": "Info",
+  "caption": "Braided glacial rivers flowing in Iceland",
+  "copyright": "Braided glacial rivers flowing in Iceland (© Guang Cao/Getty Images)",
+  "copyrightOnly": "© Guang Cao/Getty Images",
+  "copyrightLink": "/search?q=Iceland+braided+river&form=hpcapt&filters=HpDate%3a%2220261223_0800%22",
+  "description": "This artistic scene shows one of Iceland's beautiful braided rivers, which are best viewed from above. Glaciers cover about 10% of the island country, and their meltwater feeds river systems, which spread out over its flat plains. As it makes its way to the sea, the water carries a fine rocky sediment, creating the milky blue colour shown in our image. Bits of sediment can get left behind, creating small islands which cause the river to split, creating new patterns. If temperatures drop far enough, they can freeze, locking these intricate patterns into place for the perfect picture.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261223_IcelandBraided%22&FORM=HPQUIZ",
+  "hash": "5db17fdc5cca8d4b75fb46ce63787b72",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.IcelandBraided_ROW8722177099_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.IcelandBraided_ROW8722177099_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.IcelandBraided_ROW8722177099_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.IcelandBraided_ROW8722177099_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.IcelandBraided_ROW8722177099_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261223",
+    "fullStartDateTime": "202612230800",
+    "endDate": "20261224"
+  },
+  "createdAt": "202612240655",
+  "originalUrlBase": "/th?id=OHR.IcelandBraided_ROW8722177099"
+}
