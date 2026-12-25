@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 25, 2026",
+  "country": "UnitedKingdom",
+  "marketCode": "en-GB",
+  "title": "Merry Christmas!",
+  "bsTitle": "Merry Christmas!",
+  "caption": "Christmas Day",
+  "copyright": "Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)",
+  "copyrightOnly": "© Oliver Borchert/Shutterstock",
+  "copyrightLink": "/search?q=Christmas+Day&form=hpcapt&filters=HpDate%3a%2220261225_0000%22",
+  "description": "This little reindeer, peeking out from the woods in Finnish Lapland, takes icy terrain in its stride. Here in the Arctic, reindeer have adapted to heavy snow, freezing temperatures and dark days. With ultra-sensitive eyes, thick fur and large, sharp hooves to dig through snow and grip the ice, they have long been herded by the Indigenous Sámi people, who used them to pull sleighs carrying people and cargo.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261225_LittleReindeer%22&FORM=HPQUIZ",
+  "hash": "5401e85a240be0257ce185e94da2d4d5",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-GB3789558594_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-GB3789558594_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-GB3789558594_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-GB3789558594_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-GB3789558594_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261225",
+    "fullStartDateTime": "202612250000",
+    "endDate": "20261226"
+  },
+  "createdAt": "202612250714",
+  "originalUrlBase": "/th?id=OHR.LittleReindeer_EN-GB3789558594"
+}

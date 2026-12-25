@@ -1,0 +1,48 @@
+﻿{
+  "date": "25 déc. 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Joyeuses fêtes !",
+  "bsTitle": "Joyeuses fêtes !",
+  "caption": "Jour de Noël",
+  "copyright": "Rennes en Laponie, Finlande (© Oliver Borchert/Shutterstock)",
+  "copyrightOnly": "© Oliver Borchert/Shutterstock",
+  "copyrightLink": "/search?q=F%c3%aate+de+No%c3%abl&form=hpcapt&filters=HpDate%3a%2220261224_2300%22",
+  "description": "Ce jeune renne qui pose pour la photo du jour affronte sans peine les terrains glacés des forêts de Laponie finlandaise. Dans l’Arctique, les rennes se sont adaptés aux fortes chutes de neige et aux températures glaciales. Dotés d’une vision ultra-sensible et d’une fourrure épaisse, ils creusent la neige et s’agrippent à la glace grâce à leurs grands sabots acérés. Le peuple autochtone et nomade des Samis les utilisait pour tirer leurs traîneaux transportant des personnes et des marchandises.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261224_LittleReindeer%22&FORM=HPQUIZ",
+  "hash": "6551f5f05dd122fb74b116c5ad939856",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_FR-FR8976128323_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_FR-FR8976128323_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_FR-FR8976128323_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_FR-FR8976128323_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_FR-FR8976128323_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261224",
+    "fullStartDateTime": "202612242300",
+    "endDate": "20261225"
+  },
+  "createdAt": "202612250714",
+  "originalUrlBase": "/th?id=OHR.LittleReindeer_FR-FR8976128323"
+}

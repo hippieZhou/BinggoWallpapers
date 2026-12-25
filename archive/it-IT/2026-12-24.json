@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "Renne di Natale",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Una renna in Lapponia, Finlandia (© Oliver Borchert/Shutterstock)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Natale&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261224_LittleReindeer%22&FORM=HPQUIZ",
+  "hash": "8b96fdec1a06bd868831c452b462e86c",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_IT-IT1546093310_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_IT-IT1546093310_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_IT-IT1546093310_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_IT-IT1546093310_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_IT-IT1546093310_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261224",
+    "fullStartDateTime": "202612242300",
+    "endDate": "20261225"
+  },
+  "createdAt": "202612250714",
+  "originalUrlBase": "/th?id=OHR.LittleReindeer_IT-IT1546093310"
+}

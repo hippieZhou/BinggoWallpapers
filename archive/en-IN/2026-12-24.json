@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 25, 2026",
+  "country": "India",
+  "marketCode": "en-IN",
+  "title": "Walking in a reindeer wonderland",
+  "bsTitle": "Walking in a reindeer wonderland",
+  "caption": "Christmas Day",
+  "copyright": "Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)",
+  "copyrightOnly": "© Oliver Borchert/Shutterstock",
+  "copyrightLink": "/search?q=Christmas+Day&form=hpcapt&filters=HpDate%3a%2220261224_1830%22",
+  "description": "This little reindeer, peeking out from the woods in Finnish Lapland, takes icy terrain in its stride. Here in the Arctic, reindeer have adapted to heavy snow, freezing temperatures and dark days. With ultra-sensitive eyes, thick fur and large, sharp hooves to dig snow and grip the ice, they have long been herded by the indigenous Sámi people, who used them to pull sleighs carrying people and cargo.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261224_LittleReindeer%22&FORM=HPQUIZ",
+  "hash": "19a83b812c06f964fc0eee0db3e0455b",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-IN9005523269_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-IN9005523269_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-IN9005523269_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-IN9005523269_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-IN9005523269_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261224",
+    "fullStartDateTime": "202612241830",
+    "endDate": "20261225"
+  },
+  "createdAt": "202612250714",
+  "originalUrlBase": "/th?id=OHR.LittleReindeer_EN-IN9005523269"
+}

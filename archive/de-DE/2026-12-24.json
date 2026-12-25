@@ -1,0 +1,48 @@
+﻿{
+  "date": "25. Dez.. 2026",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Frohe Feiertage!",
+  "bsTitle": "Frohe Feiertage!",
+  "caption": "1. Weihnachtstag",
+  "copyright": "Rentiere im Winter, Lappland, Finnland (© Oliver Borchert/Shutterstock)",
+  "copyrightOnly": "© Oliver Borchert/Shutterstock",
+  "copyrightLink": "/search?q=Weihnachtstag&form=hpcapt&filters=HpDate%3a%2220261224_2300%22",
+  "description": "Dieses kleine Rentier, das in Finnisch-Lappland aus dem Wald herausschaut, fühlt sich auf eisigem Terrain wie zu Hause. Hier in der Arktis haben sich Rentiere an starken Schneefall, eisige Temperaturen und dunkle Tage gewöhnt. Mit ihren lichtempfindlichen Augen, ihrem dichten Fell und ihren großen, scharfen Hufen, mit denen sie sich durch den Schnee graben und auf dem Eis Halt finden, werden sie seit langem vom indigenen Volk der Samen gehalten und wurden bis zum 17. Jahrhundert vor allem als Last- und Zugtiere für Schlitten genutzt.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261224_LittleReindeer%22&FORM=HPQUIZ",
+  "hash": "506f5fbdf430b47b7a524e6fd4330e86",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261224",
+    "fullStartDateTime": "202612242300",
+    "endDate": "20261225"
+  },
+  "createdAt": "202612250714",
+  "originalUrlBase": "/th?id=OHR.LittleReindeer_DE-DE9024883201"
+}

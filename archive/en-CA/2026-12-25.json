@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 25, 2026",
+  "country": "Canada",
+  "marketCode": "en-CA",
+  "title": "Happy holidays!",
+  "bsTitle": "Happy holidays!",
+  "caption": "Christmas Day",
+  "copyright": "Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)",
+  "copyrightOnly": "© Oliver Borchert/Shutterstock",
+  "copyrightLink": "/search?q=Christmas+Day&form=hpcapt&filters=HpDate%3a%2220261225_0500%22",
+  "description": "This reindeer, peeking out from the woods of Finnish Lapland, is well adapted to life in the Arctic. Known as caribou in North America, reindeer can withstand heavy snow, freezing temperatures and long winter darkness thanks to their sensitive eyes, thick fur and large hooves that help them travel across snow and ice. For centuries, they have been herded by the Indigenous Sámi people and used to pull sleighs carrying people and supplies. Their connection to snowy landscapes helped inspire the legend of Santa’s flying reindeer. If you’re celebrating Christmas today, we hope you have a merry one.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261225_LittleReindeer%22&FORM=HPQUIZ",
+  "hash": "abe1d48346d4891e0543112f06d0bd3b",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-CA0507403491_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-CA0507403491_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-CA0507403491_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-CA0507403491_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-CA0507403491_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261225",
+    "fullStartDateTime": "202612250500",
+    "endDate": "20261226"
+  },
+  "createdAt": "202612250714",
+  "originalUrlBase": "/th?id=OHR.LittleReindeer_EN-CA0507403491"
+}

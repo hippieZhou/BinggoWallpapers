@@ -1,0 +1,48 @@
+﻿{
+  "date": "25 de dic de 2026",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "¡Felices fiestas!",
+  "bsTitle": "¡Felices fiestas!",
+  "caption": "Navidad",
+  "copyright": "Reno en invierno, Laponia, Finlandia (© Oliver Borchert/Shutterstock)",
+  "copyrightOnly": "© Oliver Borchert/Shutterstock",
+  "copyrightLink": "/search?q=Navidad&form=hpcapt&filters=HpDate%3a%2220261224_2300%22",
+  "description": "Este pequeño reno, que asoma entre los bosques de la Laponia finlandesa, avanza con soltura por el terreno helado. Aquí, en el Ártico, los renos —o caribús, como se los conoce en Norteamérica— se han adaptado a la nieve abundante, las temperaturas gélidas y los días oscuros. Con unos ojos sensibilísimos, un pelaje grueso y unas pezuñas grandes y afiladas con las que cavan en la nieve y se agarran al hielo, llevan mucho tiempo siendo pastoreados por el pueblo indígena sami, que los utilizaba para tirar de trineos cargados de personas y mercancías.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261224_LittleReindeer%22&FORM=HPQUIZ",
+  "hash": "89fc19a28a7c97fdb9d599eb39a1e39f",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_ES-ES9349169388_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_ES-ES9349169388_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_ES-ES9349169388_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_ES-ES9349169388_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_ES-ES9349169388_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261224",
+    "fullStartDateTime": "202612242300",
+    "endDate": "20261225"
+  },
+  "createdAt": "202612250714",
+  "originalUrlBase": "/th?id=OHR.LittleReindeer_ES-ES9349169388"
+}
