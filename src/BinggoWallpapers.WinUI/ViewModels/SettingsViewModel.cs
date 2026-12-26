@@ -270,7 +270,7 @@ public partial class SettingsViewModel : ObservableRecipient
     [RelayCommand]
     private async Task OnBugRequest()
     {
-        var subject = "多彩壁纸（BinggoWallpapers）客户反馈";
+        var subject = "缤果壁纸（BinggoWallpapers）客户反馈";
 
         var body =
     @$"您好，
