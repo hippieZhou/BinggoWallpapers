@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "BinggoWallpapers (Package)": {
+      "commandName": "MsixPackage",
+      "nativeDebugging": false
+    },
+    "BinggoWallpapers (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

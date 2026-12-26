@@ -24,14 +24,9 @@
 -   **UI 组件与动画**：CommunityToolkit.WinUI 8.2+、WinUIEx 2.9.3
 -   **图像处理与导出**：Microsoft.Graphics.Win2D 1.4.0
 -   **图片加载与二级缓存**：ImageEx.WinUI 5.0.0 + `ImageCacheService`（LRU 内存 + 本地磁盘缓存）
--   **日志框架**：Serilog
-
-### 核心库（`BinggoWallpapers.Core`）
-
--   **运行时**：.NET 11.0
 -   **HTTP 与弹性策略**：Microsoft.Extensions.Http.Resilience 11.0.1
--   **内存缓存**：Microsoft.Extensions.Caching.Memory 11.0.0
--   **配置校验**：Microsoft.Extensions.Options.DataAnnotations 11.0.0
+-   **缓存与配置**：Microsoft.Extensions.Caching.Memory、Microsoft.Extensions.Options.DataAnnotations
+-   **日志框架**：Serilog
 
 ### 自动化脚本（`scripts/`）
 
@@ -59,7 +54,7 @@ dotnet build src/BinggoWallpapers.WinUI/BinggoWallpapers.WinUI.csproj -p:Platfor
 
 #### Visual Studio 方式
 
-1. 打开根目录的 `BinggoWallpapers.slnx`
+1. 打开 `src/BinggoWallpapers.slnx`
 2. 选择 `BinggoWallpapers.WinUI` 为启动项目，平台选择 `x64` 或 `ARM64`
 3. 按 `F5` 运行调试
 

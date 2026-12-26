@@ -2,7 +2,7 @@
 
 ## 📋 概述
 
-`.editorconfig` 文件已经在项目根目录配置完成，Visual Studio 2022 会自动识别和应用这些规则。
+`src/.editorconfig` 文件已经在 `src/` 解决方案目录配置完成，Visual Studio 2022 会自动识别和应用这些规则。
 
 ---
 
@@ -207,7 +207,7 @@ csharp_style_namespace_declarations = file_scoped:warning
 ### **1. 提交 .editorconfig 到版本控制**
 
 ```bash
-git add .editorconfig
+git add src/.editorconfig
 git commit -m "chore: 添加 EditorConfig 配置"
 git push
 ```
@@ -251,7 +251,7 @@ fi
 
 A:
 
-1. 确保 `.editorconfig` 在解决方案根目录
+1. 确保 `.editorconfig` 位于 `src/` 解决方案目录
 2. 重启 Visual Studio
 3. 检查 `工具` → `选项` → `文本编辑器` → `C#` → `代码样式` 中的设置
 
@@ -282,7 +282,7 @@ dotnet format --include $(git diff --name-only --diff-filter=ACM "*.cs")
 ## ✅ 快速开始清单
 
 -   [ ] 确认 Visual Studio 2022 已安装（版本 17.0+）
--   [ ] `.editorconfig` 文件在项目根目录
+-   [ ] `.editorconfig` 文件位于 `src/` 解决方案目录
 -   [ ] 打开任意 C# 文件测试自动格式化
 -   [ ] 设置"保存时自动格式化"选项
 -   [ ] 运行 `dotnet format` 格式化整个项目

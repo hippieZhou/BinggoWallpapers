@@ -1,0 +1,30 @@
+<Application
+    x:Class="BinggoWallpapers.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:converters="using:CommunityToolkit.WinUI.Converters"
+    xmlns:localConverters="using:BinggoWallpapers.Views.Converters">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <XamlControlsResources xmlns="using:Microsoft.UI.Xaml.Controls" />
+                <ResourceDictionary Source="ms-appx:///CommunityToolkit.WinUI.Controls.Segmented/Segmented/Segmented.xaml" />
+                <ResourceDictionary Source="/Styles/Slider.xaml" />
+                <ResourceDictionary Source="/Styles/Card.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+
+            <!--  Converters  -->
+            <converters:StringFormatConverter x:Key="StringFormatConverter" />
+            <converters:FileSizeToFriendlyStringConverter x:Key="FileSizeToFriendlyStringConverter" />
+            <converters:EmptyObjectToObjectConverter
+                x:Key="EmptyObjectToVisibilityConverter"
+                EmptyValue="Collapsed"
+                NotEmptyValue="Visible" />
+            <converters:BoolToObjectConverter
+                x:Key="InverseBoolToBooleanConverter"
+                FalseValue="True"
+                TrueValue="False" />
+            <localConverters:MarketInfoDisplayConverter x:Key="MarketInfoDisplayConverter" />
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

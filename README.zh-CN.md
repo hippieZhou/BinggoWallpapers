@@ -2,7 +2,7 @@
 
 # Binggo Wallpapers
 
-  <img src="design/app_icon.svg" alt="BinggoWallpapers" width="128" height="128">
+  <img src="assets/app_icon.svg" alt="BinggoWallpapers" width="128" height="128">
 
   <br/>
 
@@ -25,7 +25,7 @@
 ## 📸 效果预览
 
 <div align="center">
-  <img src="design/Screenshorts/Snipaste_2026-12-06_19-08-47.png" alt="Binggo Wallpapers 效果图" width="100%">
+  <img src="assets/Showcase_1920x1080.png" alt="Binggo Wallpapers 效果图" width="100%">
 </div>
 
 ## ✨ 功能特性
@@ -58,11 +58,11 @@
 
 ## 🚀 快速开始
 
-查看 [快速开始指南](docs/QuickStart.md) 了解系统要求、技术栈、应用配置（`RemoteArchiveOptions`）及独立采集脚本的使用方法。
+查看 [快速开始指南](QuickStart.md) 了解系统要求、技术栈、应用配置（`RemoteArchiveOptions`）及独立采集脚本的使用方法。
 
 ## 🔄 自动化采集与 GitHub Pages
 
-本项目使用 GitHub Actions 定时运行零依赖的单文件 .NET 采集脚本（`scripts/collect-wallpapers.cs`），并自动生成各市场 `index.json` 部署至 GitHub Pages。查看 [GitHub Actions 说明文档](.github/ACTIONS.md) 了解详情。
+本项目使用 GitHub Actions 定时运行零依赖的单文件 .NET 采集脚本（`scripts/collect-wallpapers.cs`），并自动生成各市场 `index.json` 部署至 GitHub Pages。查看 [GitHub Actions 说明文档](../.github/ACTIONS.md) 了解详情。
 
 ## 🤝 贡献指南
 

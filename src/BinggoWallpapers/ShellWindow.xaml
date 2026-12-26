@@ -1,0 +1,45 @@
+<windowex:WindowEx
+    x:Class="BinggoWallpapers.ShellWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:i="using:Microsoft.Xaml.Interactivity"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:model="using:BinggoWallpapers.Models"
+    xmlns:uc="using:BinggoWallpapers.Views.Controls"
+    xmlns:ui="using:CommunityToolkit.WinUI"
+    xmlns:windowex="using:WinUIEx"
+    Width="1280"
+    MinWidth="640"
+    MinHeight="480"
+    PersistenceId="MainWindow"
+    mc:Ignorable="d">
+    <Window.SystemBackdrop>
+        <MicaBackdrop Kind="Base" />
+    </Window.SystemBackdrop>
+
+    <Grid RowDefinitions="Auto, *">
+        <TitleBar
+            x:Name="AppTitleBar"
+            Title="{x:Bind model:AppInfo.AppTitle, Mode=OneTime}"
+            Grid.Row="0"
+            Height="48"
+            IconSource="{ui:BitmapIconSource ShowAsMonochrome=False,
+                                             Source=ms-appx:///Assets/WindowIcon.ico}"
+            IsBackButtonEnabled="{x:Bind ViewModel.IsBackEnabled, Mode=OneWay}"
+            IsBackButtonVisible="{x:Bind ViewModel.IsBackEnabled, Mode=OneWay}"
+            IsTabStop="False">
+            <i:Interaction.Behaviors>
+                <i:EventTriggerBehavior EventName="BackRequested">
+                    <i:InvokeCommandAction Command="{x:Bind ViewModel.BackRequestedCommand}" />
+                </i:EventTriggerBehavior>
+            </i:Interaction.Behaviors>
+            <TitleBar.RightHeader>
+                <uc:TitleBarActions />
+            </TitleBar.RightHeader>
+        </TitleBar>
+
+        <Frame x:Name="NavFrame" Grid.Row="1" />
+
+    </Grid>
+</windowex:WindowEx>

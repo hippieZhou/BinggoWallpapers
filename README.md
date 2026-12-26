@@ -2,7 +2,7 @@
 
 # Binggo Wallpapers
 
-  <img src="design/app_icon.svg" alt="BinggoWallpapers" width="128" height="128">
+  <img src="assets/app_icon.svg" alt="BinggoWallpapers" width="128" height="128">
 
   <br/>
 
@@ -25,7 +25,7 @@ English | **[中文](README.zh-CN.md)**
 ## 📸 Preview
 
 <div align="center">
-  <img src="design/Screenshorts/Snipaste_2026-12-06_19-08-47.png" alt="Binggo Wallpapers Screenshot" width="100%">
+  <img src="assets/Showcase_1920x1080.png" alt="Binggo Wallpapers Screenshot" width="100%">
 </div>
 
 ## ✨ Features
@@ -83,7 +83,7 @@ We take your privacy seriously. This application:
 -   ✅ **Does not upload** any data to servers
 -   ✅ All settings, downloads, and caches are **stored locally only**
 
-View the complete [Privacy Policy](PRIVACY_POLICY.md) or [online version](https://hippiezhou.github.io/products/binggo-wallpapers/privacy-policy).
+View the complete [Privacy Policy](docs/PRIVACY_POLICY.md) or [online version](https://hippiezhou.github.io/products/binggo-wallpapers/privacy-policy).
 
 ## 📄 License
 
