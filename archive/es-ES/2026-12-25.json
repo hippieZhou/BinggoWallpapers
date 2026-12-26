@@ -1,0 +1,48 @@
+﻿{
+  "date": "26 de dic de 2026",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "Un soplo de aire fresco",
+  "bsTitle": "Un soplo de aire fresco",
+  "caption": "El día después de navidad",
+  "copyright": "Parque nacional de Peak District, Derbyshire, Inglaterra (© Pete Rowbottom/Getty Images)",
+  "copyrightOnly": "© Pete Rowbottom/Getty Images",
+  "copyrightLink": "/search?q=Peak+District+Inglaterra&form=hpcapt&filters=HpDate%3a%2220261225_2300%22",
+  "description": "Y a respirar. La Navidad ha pasado y es fin de semana: toca relajarse, recuperarse y aprovechar las sobras. Es momento para ver deportes, ir de compras y pasar tiempo en familia.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261225_DerbyshireSnow%22&FORM=HPQUIZ",
+  "hash": "8a6d850fabc066ecc1d99e897e9bb3d1",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ES-ES9438103370_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ES-ES9438103370_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ES-ES9438103370_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ES-ES9438103370_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ES-ES9438103370_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261225",
+    "fullStartDateTime": "202612252300",
+    "endDate": "20261226"
+  },
+  "createdAt": "202612260653",
+  "originalUrlBase": "/th?id=OHR.DerbyshireSnow_ES-ES9438103370"
+}

@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Russia",
+  "marketCode": "ru-RU",
+  "title": "Info",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Reindeer&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261225_LittleReindeer%22&FORM=HPQUIZ",
+  "hash": "abbb7277643bb93780b945c3650ac056",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_ROW4983732946_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_ROW4983732946_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_ROW4983732946_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_ROW4983732946_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_ROW4983732946_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261225",
+    "fullStartDateTime": "202612250800",
+    "endDate": "20261226"
+  },
+  "createdAt": "202612260653",
+  "originalUrlBase": "/th?id=OHR.LittleReindeer_ROW4983732946"
+}

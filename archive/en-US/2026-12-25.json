@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 25, 2026",
+  "country": "UnitedStates",
+  "marketCode": "en-US",
+  "title": "Happy holidays!",
+  "bsTitle": "Happy holidays!",
+  "caption": "Christmas Day",
+  "copyright": "Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)",
+  "copyrightOnly": "© Oliver Borchert/Shutterstock",
+  "copyrightLink": "/search?q=Christmas+Day&form=hpcapt&filters=HpDate%3a%2220261225_0800%22",
+  "description": "This little reindeer, peeking out from the woods in Finnish Lapland, takes icy terrain in its stride. Here in the Arctic, reindeer—or caribou as they are known in North America—have adapted to heavy snow, freezing temperatures, and dark days. With ultra-sensitive eyes, thick fur, and large, sharp hooves to dig into snow and grip the ice, they have long been herded by the indigenous Sámi people, who used them to pull sleighs carrying people and cargo.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261225_LittleReindeer%22&FORM=HPQUIZ",
+  "hash": "73ff5ae413c7f1f50a79c3536ff76a55",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261225",
+    "fullStartDateTime": "202612250800",
+    "endDate": "20261226"
+  },
+  "createdAt": "202612260653",
+  "originalUrlBase": "/th?id=OHR.LittleReindeer_EN-US1060802126"
+}
