@@ -1,0 +1,48 @@
+﻿{
+  "date": "27 déc. 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Là où naissent les icebergs",
+  "bsTitle": "Là où naissent les icebergs",
+  "caption": "Aurore boréale sur Ilulissat, Groenland",
+  "copyright": "Aurore boréale au-dessus d'Ilulissat, Groenland (© nevereverro/Getty Images)",
+  "copyrightOnly": "© nevereverro/Getty Images",
+  "copyrightLink": "/search?q=Ilulissat&form=hpcapt&filters=HpDate%3a%2220261226_2300%22",
+  "description": "Ilulissat, troisième ville du Groenland située sur la côte ouest, compte environ 5.000 habitants et presque autant de chiens de traîneau. Si tout semble paisible la nuit sous les aurores boréales, Ilulissat bénéficie aussi en journée d’une vue imprenable sur l’un des paysages les plus spectaculaires au monde. La ville, dont le nom signifie « iceberg » en Groenlandais, surplombe un fjord glaciaire, classé au patrimoine mondial de l’Unesco. D’énormes icebergs dérivent sur ce fleuve de glace vers la mer après s’être détachés de l’un des glaciers les plus actifs au monde, le Sermeq Kujalleq. Certains sont si imposants qu’ils restent coincés dans le fjord pendant des années, dominant les bateaux qui passent. D’autres se renversent soudainement, offrant aux visiteurs un spectacle naturel impressionnant.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261226_GreenlandAurora%22&FORM=HPQUIZ",
+  "hash": "ab4b41983e781feb27f82ec7bcab3e09",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_FR-FR9806698129_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_FR-FR9806698129_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_FR-FR9806698129_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_FR-FR9806698129_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_FR-FR9806698129_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261226",
+    "fullStartDateTime": "202612262300",
+    "endDate": "20261227"
+  },
+  "createdAt": "202612270645",
+  "originalUrlBase": "/th?id=OHR.GreenlandAurora_FR-FR9806698129"
+}

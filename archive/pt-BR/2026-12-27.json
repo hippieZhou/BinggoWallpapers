@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "Onde nascem os icebergs",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Aurora boreal sobre Ilulissat, Groenlândia (© nevereverro/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Ilulissat+na+Groenl%c3%a2ndia+&form=hpcapt&mkt=pt-br",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261227_GreenlandAurora%22&FORM=HPQUIZ",
+  "hash": "2033bf1a86c63f31ce929a71d5e4ca86",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_PT-BR0357343382_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_PT-BR0357343382_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_PT-BR0357343382_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_PT-BR0357343382_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_PT-BR0357343382_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261227",
+    "fullStartDateTime": "202612270300",
+    "endDate": "20261228"
+  },
+  "createdAt": "202612270645",
+  "originalUrlBase": "/th?id=OHR.GreenlandAurora_PT-BR0357343382"
+}

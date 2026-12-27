@@ -1,0 +1,48 @@
+﻿{
+  "date": "27. Dez.. 2026",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Wo Eisberge entstehen",
+  "bsTitle": "Wo Eisberge entstehen",
+  "caption": "Nordlicht über Ilulissat, Grönland",
+  "copyright": "Nordlicht über Ilulissat, Grönland (© nevereverro/Getty Images)",
+  "copyrightOnly": "© nevereverro/Getty Images",
+  "copyrightLink": "/search?q=Ilulissat&form=hpcapt&filters=HpDate%3a%2220261226_2300%22",
+  "description": "Diese arktische Szene zeigt die Nacht in Ilulissat an der Westküste Grönlands. In dieser kleinen Stadt leben etwa 5.000 Menschen und fast ebenso viele Schlittenhunde. Auch wenn alles friedlich wirkt, hat Ilulissat einen Logenplatz inmitten einer der dynamischsten und dramatischsten Landschaften der Welt. Die Stadt liegt am Rande des Ilulissat-Eisfjords, einem riesigen Eisfluss, auf dem gigantische Eisberge auf ihrem Weg ins Meer treiben, nachdem sie von einem der aktivsten Gletscher der Welt abgebrochen sind. Manche sind so groß, dass sie jahrelang im Fjord festsitzen, sich über passierenden Schiffen auftürmen oder auf dramatische Weise umkippen – ein beeindruckendes Naturschauspiel, das man aus nächster Nähe miterleben kann. All das direkt vor der Haustür dieser kleinen Stadt, die friedlich unter den Nordlichtern vor sich hin schlummert.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261226_GreenlandAurora%22&FORM=HPQUIZ",
+  "hash": "de8c024e0ed0dca2eb807851bf40b5d8",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_DE-DE0739311576_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_DE-DE0739311576_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_DE-DE0739311576_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_DE-DE0739311576_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_DE-DE0739311576_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261226",
+    "fullStartDateTime": "202612262300",
+    "endDate": "20261227"
+  },
+  "createdAt": "202612270645",
+  "originalUrlBase": "/th?id=OHR.GreenlandAurora_DE-DE0739311576"
+}

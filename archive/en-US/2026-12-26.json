@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 26, 2026",
+  "country": "UnitedStates",
+  "marketCode": "en-US",
+  "title": "A breath of fresh air",
+  "bsTitle": "A breath of fresh air",
+  "caption": "Boxing Day",
+  "copyright": "Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)",
+  "copyrightOnly": "© Pete Rowbottom/Getty Images",
+  "copyrightLink": "/search?q=Boxing+Day&form=hpcapt&filters=HpDate%3a%2220261226_0800%22",
+  "description": "And breathe. Christmas Day is over, and it's the weekend; time to relax, recover, and enjoy some leftovers. In the UK, Canada, and some other countries, December 26 is Boxing Day, a day for watching sports, shopping, and spending time with family. There are several theories about the name's origins, but a popular one is that it comes from an old tradition of wealthy people giving boxed gifts to servants or those in need.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261226_DerbyshireSnow%22&FORM=HPQUIZ",
+  "hash": "812aa80539282595af92436c41069d9e",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261226",
+    "fullStartDateTime": "202612260800",
+    "endDate": "20261227"
+  },
+  "createdAt": "202612270645",
+  "originalUrlBase": "/th?id=OHR.DerbyshireSnow_EN-US7703222038"
+}

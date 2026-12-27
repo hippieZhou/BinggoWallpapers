@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 27, 2026",
+  "country": "India",
+  "marketCode": "en-IN",
+  "title": "Where icebergs are born",
+  "bsTitle": "Where icebergs are born",
+  "caption": "Aurora borealis over Ilulissat, Greenland",
+  "copyright": "Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)",
+  "copyrightOnly": "© nevereverro/Getty Images",
+  "copyrightLink": "/search?q=Ilulissat&form=hpcapt&filters=HpDate%3a%2220261226_1830%22",
+  "description": "This Arctic scene captures nighttime at Ilulissat, on Greenland's west coast. This small city is home to roughly 5,000 people, and nearly as many sled dogs. While all may look tranquil, Ilulissat has a front row seat on one of the world's most dynamic and dramatic landscapes. The city is perched at the edge of the Ilulissat Icefjord, a huge river of ice that gargantuan icebergs float down on their way out to sea, after breaking off from one of the world's most active glaciers. Some are so big they get stuck in the fjord for years, towering above passing boats or flipping over in dramatic fashion – an awesome natural spectacle to witness up close. All on the doorstep of this small city, snoozing beneath the northern lights.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261226_GreenlandAurora%22&FORM=HPQUIZ",
+  "hash": "98c463c61f9e5a100a501beb759afcfa",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_EN-IN9711236545_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_EN-IN9711236545_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_EN-IN9711236545_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_EN-IN9711236545_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_EN-IN9711236545_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261226",
+    "fullStartDateTime": "202612261830",
+    "endDate": "20261227"
+  },
+  "createdAt": "202612270645",
+  "originalUrlBase": "/th?id=OHR.GreenlandAurora_EN-IN9711236545"
+}

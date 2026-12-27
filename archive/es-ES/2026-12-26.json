@@ -1,0 +1,48 @@
+﻿{
+  "date": "27 de dic de 2026",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "Donde nacen los icebergs",
+  "bsTitle": "Donde nacen los icebergs",
+  "caption": "Aurora boreal sobre Ilulissat, Groenlandia",
+  "copyright": "Aurora boreal sobre Ilulissat, Groenlandia (© nevereverro/Getty Images)",
+  "copyrightOnly": "© nevereverro/Getty Images",
+  "copyrightLink": "/search?q=Ilulissat&form=hpcapt&filters=HpDate%3a%2220261226_2300%22",
+  "description": "Esta escena ártica capta la noche en Ilulissat, en la costa occidental de Groenlandia. Esta pequeña ciudad alberga a unas 5000 personas y a casi tantos perros de trineo. Aunque todo parezca tranquilo, Ilulissat tiene un asiento de primera fila ante uno de los paisajes más dinámicos y espectaculares del mundo.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261226_GreenlandAurora%22&FORM=HPQUIZ",
+  "hash": "48f080cab3eee6ada55486bebae47314",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_ES-ES9559442015_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_ES-ES9559442015_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_ES-ES9559442015_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_ES-ES9559442015_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_ES-ES9559442015_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261226",
+    "fullStartDateTime": "202612262300",
+    "endDate": "20261227"
+  },
+  "createdAt": "202612270645",
+  "originalUrlBase": "/th?id=OHR.GreenlandAurora_ES-ES9559442015"
+}

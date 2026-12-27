@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 26, 2026",
+  "country": "Australia",
+  "marketCode": "en-AU",
+  "title": "Info",
+  "bsTitle": "Info",
+  "caption": "Peak District National Park, Derbyshire, England",
+  "copyright": "Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)",
+  "copyrightOnly": "© Pete Rowbottom/Getty Images",
+  "copyrightLink": "/search?q=Peak+District+National+Park&form=hpcapt&filters=HpDate%3a%2220261226_0800%22",
+  "description": "If the weather allows, a countryside stroll is a good way to walk off any year-end excesses, and the hills of the Peak District, shown covered in snow in today's image, are a popular destination. Covering 1,437 square kilometres in the heart of England, this national park encompasses rolling hills, steep valleys, and unusual rock formations. Its many walking trails offer the perfect chance to stretch your legs, soak up the scenery and enjoy some fresh air.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261226_DerbyshireSnow%22&FORM=HPQUIZ",
+  "hash": "e9aea7be6ea55eff63572b90522d5761",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ROW5087879315_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ROW5087879315_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ROW5087879315_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ROW5087879315_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ROW5087879315_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261226",
+    "fullStartDateTime": "202612260800",
+    "endDate": "20261227"
+  },
+  "createdAt": "202612270645",
+  "originalUrlBase": "/th?id=OHR.DerbyshireSnow_ROW5087879315"
+}
