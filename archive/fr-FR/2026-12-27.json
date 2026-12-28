@@ -1,0 +1,48 @@
+﻿{
+  "date": "28 déc. 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Sculpté dans le grès",
+  "bsTitle": "Sculpté dans le grès",
+  "caption": "Temple de Sas Bahu, Madhya Pradesh, Inde",
+  "copyright": "Temple de Sas Bahu, fort de Gwalior, Madhya Pradesh, Inde (© ImagesofIndia/Shutterstock)",
+  "copyrightOnly": "© ImagesofIndia/Shutterstock",
+  "copyrightLink": "/search?q=Fort+de+Gwalior%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate%3a%2220261227_2300%22",
+  "description": "Ces piliers finement sculptés se trouvent dans les temples jumeaux de Sas Bahu, situés dans une ancienne forteresse de l’État du Madhya Pradesh, au centre de l’Inde. Datant vraisemblablement de la fin du XIe siècle, ils ont été endommagés au cours des guerres et des invasions, mais les visiteurs apprécient toujours leur beauté : des sculptures complexes et richement décorées, taillées dans le grès.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261227_GwaliorTemple%22&FORM=HPQUIZ",
+  "hash": "111d84de094722c624e74a4fa0735671",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.GwaliorTemple_FR-FR1004458056_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.GwaliorTemple_FR-FR1004458056_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.GwaliorTemple_FR-FR1004458056_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.GwaliorTemple_FR-FR1004458056_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.GwaliorTemple_FR-FR1004458056_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261227",
+    "fullStartDateTime": "202612272300",
+    "endDate": "20261228"
+  },
+  "createdAt": "202612280736",
+  "originalUrlBase": "/th?id=OHR.GwaliorTemple_FR-FR1004458056"
+}

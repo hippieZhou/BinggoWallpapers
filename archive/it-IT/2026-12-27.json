@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "Scolpito nella storia",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Tempio di Sas Bahu, Forte di Gwalior, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Forte+di+Gwalior%2c+Madhya+Pradesh&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261227_GwaliorTemple%22&FORM=HPQUIZ",
+  "hash": "763c636e1a8f8ad26da10859faacafbb",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.GwaliorTemple_IT-IT2494893246_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.GwaliorTemple_IT-IT2494893246_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.GwaliorTemple_IT-IT2494893246_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.GwaliorTemple_IT-IT2494893246_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.GwaliorTemple_IT-IT2494893246_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261227",
+    "fullStartDateTime": "202612272300",
+    "endDate": "20261228"
+  },
+  "createdAt": "202612280736",
+  "originalUrlBase": "/th?id=OHR.GwaliorTemple_IT-IT2494893246"
+}
