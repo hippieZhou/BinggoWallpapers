@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Russia",
+  "marketCode": "ru-RU",
+  "title": "Info",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Water lily leaves in the Amazon rainforest, Belém, Brazil (© Paulo Amorim/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Victoria+amazonica&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261228_Nymphaeaceae%22&FORM=HPQUIZ",
+  "hash": "679159270425ad68dc4b5b7cebd1a88a",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.Nymphaeaceae_ROW5263027403_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.Nymphaeaceae_ROW5263027403_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.Nymphaeaceae_ROW5263027403_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.Nymphaeaceae_ROW5263027403_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.Nymphaeaceae_ROW5263027403_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261228",
+    "fullStartDateTime": "202612280800",
+    "endDate": "20261229"
+  },
+  "createdAt": "202612290749",
+  "originalUrlBase": "/th?id=OHR.Nymphaeaceae_ROW5263027403"
+}

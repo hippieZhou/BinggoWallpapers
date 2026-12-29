@@ -1,0 +1,48 @@
+﻿{
+  "date": "29 de dic de 2026",
+  "country": "Spain",
+  "marketCode": "es-ES",
+  "title": "Un bocado de las Colinas de Chocolate",
+  "bsTitle": "Un bocado de las Colinas de Chocolate",
+  "caption": "Colinas de Chocolate en Bohol, Filipinas",
+  "copyright": "Colinas de Chocolate en Bohol, Filipinas (© Maciej Rutkowski/Getty Images)",
+  "copyrightOnly": "© Maciej Rutkowski/Getty Images",
+  "copyrightLink": "/search?q=Colinas+de+Chocolate%2c+Bohol%2c+Filipinas&form=hpcapt&filters=HpDate%3a%2220261228_2300%22",
+  "description": "Repartidas por este exuberante terreno de la isla de Bohol, las Colinas de Chocolate figuran entre las maravillas naturales más llamativas de Filipinas. Hay cientos de estas colinas cónicas de forma extrañamente uniforme, algunas de hasta 119 m de altura, que se extienden hasta donde alcanza la vista. La hierba que las cubre adopta un color marrón cacao durante la estación seca, de ahí su nombre, pero vuelve a ser verde cuando regresa la lluvia.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261228_BoholHills%22&FORM=HPQUIZ",
+  "hash": "91b46efa2a36d13482a485937912fdf6",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_ES-ES1439708923_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_ES-ES1439708923_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_ES-ES1439708923_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_ES-ES1439708923_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_ES-ES1439708923_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261228",
+    "fullStartDateTime": "202612282300",
+    "endDate": "20261229"
+  },
+  "createdAt": "202612290749",
+  "originalUrlBase": "/th?id=OHR.BoholHills_ES-ES1439708923"
+}

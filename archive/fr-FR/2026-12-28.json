@@ -1,0 +1,48 @@
+﻿{
+  "date": "29 déc. 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Un nom savoureux",
+  "bsTitle": "Un nom savoureux",
+  "caption": "Chocolate Hills de Bohol, Philippines",
+  "copyright": "Chocolate Hills de Bohol, Philippines (© Maciej Rutkowski/Getty Images)",
+  "copyrightOnly": "© Maciej Rutkowski/Getty Images",
+  "copyrightLink": "/search?q=les+Chocolate+Hills+Philippines&form=hpcapt&filters=HpDate%3a%2220261228_2300%22",
+  "description": "Les Chocolate Hills comptent parmi les merveilles naturelles les plus saisissantes des Philippines. Ces centaines de collines coniques atteignent parfois 120 mètres de haut et s’étendent à perte de vue sur l’île de Bohol. L’herbe qui les recouvre prend une teinte brun cacao pendant la saison sèche, ce qui donne leur nom. Elle redevient verte à la saison des pluies.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261228_BoholHills%22&FORM=HPQUIZ",
+  "hash": "d05a81b13017ac942ecd0b56fb5e3f64",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261228",
+    "fullStartDateTime": "202612282300",
+    "endDate": "20261229"
+  },
+  "createdAt": "202612290749",
+  "originalUrlBase": "/th?id=OHR.BoholHills_FR-FR6013746648"
+}

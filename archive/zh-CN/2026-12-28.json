@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "China",
+  "marketCode": "zh-CN",
+  "title": "初尝巧克力山",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=%e8%8f%b2%e5%be%8b%e5%ae%be%e8%96%84%e8%8d%b7%e5%b2%9b%e5%b7%a7%e5%85%8b%e5%8a%9b%e5%b1%b1&form=hpcapt&mkt=zh-cn",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261228_BoholHills%22&FORM=HPQUIZ",
+  "hash": "732465df5b6f0e0e82158af88e04a684",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261228",
+    "fullStartDateTime": "202612281600",
+    "endDate": "20261229"
+  },
+  "createdAt": "202612290749",
+  "originalUrlBase": "/th?id=OHR.BoholHills_ZH-CN4967737103"
+}

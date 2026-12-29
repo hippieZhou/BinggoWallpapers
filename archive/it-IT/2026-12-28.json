@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "Colline tutte da gustare",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Colline di Cioccolato, isola di Bohol, Filippine (© Maciej Rutkowski/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Colline+di+Cioccolato%2c+Bohol%2c+Filippine&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261228_BoholHills%22&FORM=HPQUIZ",
+  "hash": "7f3a0ffcd8c9bb16d8ece42e9182ca3e",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_IT-IT3768711478_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_IT-IT3768711478_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_IT-IT3768711478_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_IT-IT3768711478_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_IT-IT3768711478_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261228",
+    "fullStartDateTime": "202612282300",
+    "endDate": "20261229"
+  },
+  "createdAt": "202612290749",
+  "originalUrlBase": "/th?id=OHR.BoholHills_IT-IT3768711478"
+}

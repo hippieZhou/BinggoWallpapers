@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 29, 2026",
+  "country": "Canada",
+  "marketCode": "en-CA",
+  "title": "A taste of the Chocolate Hills",
+  "bsTitle": "A taste of the Chocolate Hills",
+  "caption": "Chocolate Hills in Bohol, Philippines",
+  "copyright": "Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)",
+  "copyrightOnly": "© Maciej Rutkowski/Getty Images",
+  "copyrightLink": "/search?q=Chocolate+Hills%2c+Bohol%2c+Philippines&form=hpcapt&filters=HpDate%3a%2220261229_0500%22",
+  "description": "Dotted around this lush terrain on the island of Bohol, the Chocolate Hills are among the Philippines' most eye-catching natural wonders. There are hundreds of these strangely uniform, conical hills, some up to 120 metres tall, stretching as far as the eye can see. The grass covering the hills turns a cocoa brown colour during the dry season, hence the name, but turns back to green when the rain returns. Tectonic movement is thought to have lifted ancient coral reef limestone from the seabed, which rain and erosion formed into these molehill-shaped mounds over millions of years. You might prefer to believe local folklore instead: the hills are the remnants of boulders thrown by battling giants, or the tears of a giant whose heart was broken.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261229_BoholHills%22&FORM=HPQUIZ",
+  "hash": "617f2997e7c3c3102b12160e304ad365",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_EN-CA1915602047_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_EN-CA1915602047_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_EN-CA1915602047_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_EN-CA1915602047_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_EN-CA1915602047_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261229",
+    "fullStartDateTime": "202612290500",
+    "endDate": "20261230"
+  },
+  "createdAt": "202612290749",
+  "originalUrlBase": "/th?id=OHR.BoholHills_EN-CA1915602047"
+}

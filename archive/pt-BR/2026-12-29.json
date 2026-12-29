@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "Um pouco das Colinas de Chocolate",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Colinas de Chocolate em Bohol, Filipinas (© Maciej Rutkowski/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Colinas+de+Chocolate+em+Bohol+Filipinas&form=hpcapt&mkt=pt-br",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261229_BoholHills%22&FORM=HPQUIZ",
+  "hash": "dc61baddc33acd9f5b3436e45d9f4e7e",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_PT-BR4784058325_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_PT-BR4784058325_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_PT-BR4784058325_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_PT-BR4784058325_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_PT-BR4784058325_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261229",
+    "fullStartDateTime": "202612290300",
+    "endDate": "20261230"
+  },
+  "createdAt": "202612290749",
+  "originalUrlBase": "/th?id=OHR.BoholHills_PT-BR4784058325"
+}
