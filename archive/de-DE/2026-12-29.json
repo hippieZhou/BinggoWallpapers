@@ -1,0 +1,48 @@
+﻿{
+  "date": "30. Dez.. 2026",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Eine Festung im Himmel",
+  "bsTitle": "Eine Festung im Himmel",
+  "caption": "Rocca Calascio, Abruzzen, Italien",
+  "copyright": "Burg Rocca Calascio, Abruzzen, Italien (© Robert Harding/Adobe Stock)",
+  "copyrightOnly": "© Robert Harding/Adobe Stock",
+  "copyrightLink": "/search?q=Burgruine+Rocca+Calascio%2c+L%27Aquila%2c+Abruzzen&form=hpcapt&filters=HpDate%3a%2220261229_2300%22",
+  "description": "Wenn die Dämmerung über den Apenninen hereinbricht, liegt ein mittelalterliches Dörfchen im Schatten einer der höchstgelegenen Burganlagen Italiens. Sowohl die Festung Rocca Calascio als auch das Dorf wurden im Jahr 1703 von einem verheerenden Erdbeben stark beschädigt und sind heute fast vollständig verlassen. Trotzdem – oder vielleicht genau deshalb – ist die auf rund 1.500 Metern gelegene Burg in der Provinz L’Aquila ein beliebtes Ausflugsziel bei Wanderern und Touristen.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261229_CastleCalascio%22&FORM=HPQUIZ",
+  "hash": "eeebdd611a3bf2c88e2358d660b2118e",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_DE-DE8947920083_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_DE-DE8947920083_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_DE-DE8947920083_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_DE-DE8947920083_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_DE-DE8947920083_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261229",
+    "fullStartDateTime": "202612292300",
+    "endDate": "20261230"
+  },
+  "createdAt": "202612300730",
+  "originalUrlBase": "/th?id=OHR.CastleCalascio_DE-DE8947920083"
+}

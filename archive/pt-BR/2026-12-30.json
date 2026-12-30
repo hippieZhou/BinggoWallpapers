@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "Uma fortaleza no céu",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Castelo de Rocca Calascio, Abruzzo, Itália (© Robert Harding/Adobe Stock)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Castelo+de+Rocca+Calascio+L%27Aquila+Abruzzo+It%c3%a1lia&form=hpcapt&mkt=pt-br",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261230_CastleCalascio%22&FORM=HPQUIZ",
+  "hash": "e1e3927658354a898a0d8e93f2ddbd56",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_PT-BR2344044828_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_PT-BR2344044828_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_PT-BR2344044828_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_PT-BR2344044828_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_PT-BR2344044828_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261230",
+    "fullStartDateTime": "202612300300",
+    "endDate": "20261231"
+  },
+  "createdAt": "202612300730",
+  "originalUrlBase": "/th?id=OHR.CastleCalascio_PT-BR2344044828"
+}

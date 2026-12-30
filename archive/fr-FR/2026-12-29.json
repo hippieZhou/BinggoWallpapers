@@ -1,0 +1,48 @@
+﻿{
+  "date": "30 déc. 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Château dans les airs",
+  "bsTitle": "Château dans les airs",
+  "caption": "Rocca de Calascio, les Abruzzes, Italie",
+  "copyright": "Rocca Calascio, les Abruzzes, Italie (© Robert Harding/Adobe Stock)",
+  "copyrightOnly": "© Robert Harding/Adobe Stock",
+  "copyrightLink": "/search?q=Ch%c3%a2teau+de+Rocca+Calascio%2c+Abruzzes&form=hpcapt&filters=HpDate%3a%2220261229_2300%22",
+  "description": "Le crépuscule tombe sur les Apennins et sur ce hameau médiéval blotti au pied de la forteresse de Rocca Calascio, qui s’élève à 1 460 mètres d’altitude dans la province de L'Aquila. Le village a été durement touché par un tremblement de terre dévastateur en 1703 et est aujourd'hui en grande partie abandonné. Mais les randonneurs et les touristes continuent de se rendre à Rocca Calascio.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261229_CastleCalascio%22&FORM=HPQUIZ",
+  "hash": "6152b536c7a90d88154d9a74b1dd9023",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_FR-FR2052296980_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_FR-FR2052296980_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_FR-FR2052296980_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_FR-FR2052296980_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_FR-FR2052296980_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261229",
+    "fullStartDateTime": "202612292300",
+    "endDate": "20261230"
+  },
+  "createdAt": "202612300730",
+  "originalUrlBase": "/th?id=OHR.CastleCalascio_FR-FR2052296980"
+}

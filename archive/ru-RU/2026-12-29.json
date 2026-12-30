@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Russia",
+  "marketCode": "ru-RU",
+  "title": "Info",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Chocolate+Hills%2c+Bohol%2c+Philippines&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261229_BoholHills%22&FORM=HPQUIZ",
+  "hash": "4744f8844fed28e79c08fe08d83aaeba",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_ROW5182285051_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_ROW5182285051_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_ROW5182285051_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_ROW5182285051_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_ROW5182285051_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261229",
+    "fullStartDateTime": "202612290800",
+    "endDate": "20261230"
+  },
+  "createdAt": "202612300730",
+  "originalUrlBase": "/th?id=OHR.BoholHills_ROW5182285051"
+}

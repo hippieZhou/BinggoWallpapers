@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 30, 2026",
+  "country": "UnitedKingdom",
+  "marketCode": "en-GB",
+  "title": "A fortress in the sky",
+  "bsTitle": "A fortress in the sky",
+  "caption": "Rocca Calascio, Abruzzo, Italy",
+  "copyright": "Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)",
+  "copyrightOnly": "© Robert Harding/Adobe Stock",
+  "copyrightLink": "/search?q=Rocca+Calascio+castle%2c+L%27Aquila%2c+Abruzzo&form=hpcapt&filters=HpDate%3a%2220261230_0000%22",
+  "description": "As dusk falls on the Apennine Mountains, a medieval hamlet huddles beneath one of Italy's highest fortresses. Both the Rocca Calascio fortress and village were badly damaged by a devastating earthquake in 1703 and are now largely abandoned. But walkers and visitors still make the trek to Rocca Calascio, which stands approximately 1,460 metres above sea level, in the province of L'Aquila. Probably built as a watchtower around 1000 CE, it was fortified in the following centuries as the settlement developed around it. But with no invading forces to fend off, the fortress was likely used instead to guard the routes taken by shepherds moving sheep between mountain pastures and the plains. After the earthquake, villagers moved further down the hillside, leaving behind crumbling medieval buildings. The fort and some buildings have been partially stabilised, while others remain in a state of dignified ruin.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261230_CastleCalascio%22&FORM=HPQUIZ",
+  "hash": "439c15fc309cc5e619cb625a45e879d6",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-GB5823508267_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-GB5823508267_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-GB5823508267_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-GB5823508267_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-GB5823508267_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261230",
+    "fullStartDateTime": "202612300000",
+    "endDate": "20261231"
+  },
+  "createdAt": "202612300730",
+  "originalUrlBase": "/th?id=OHR.CastleCalascio_EN-GB5823508267"
+}
