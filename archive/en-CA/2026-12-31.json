@@ -1,0 +1,48 @@
+﻿{
+  "date": "Dec 31, 2026",
+  "country": "Canada",
+  "marketCode": "en-CA",
+  "title": "Goodbye 2026!",
+  "bsTitle": "Goodbye 2026!",
+  "caption": "New Year's Eve",
+  "copyright": "Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)",
+  "copyrightOnly": "© oversnap/Getty Images",
+  "copyrightLink": "/search?q=New+Year%27s+Eve&form=hpcapt&filters=HpDate%3a%2220261231_0500%22",
+  "description": "As midnight strikes and the year ends, the chimes of Big Ben form an iconic part of London's celebrations, launching a huge firework display that lights up the city's skyline. The famous clock tower near the Houses of Parliament has sounded out the hour for Londoners since 1863, but its New Year's Eve chimes have been broadcast more widely since 1923, inviting the rest of the world to join the countdown as the minute hand ticks toward 12 o'clock. Whether you're bidding the old year farewell with fireworks, a rendition of Auld Lang Syne, watching the Times Square Ball Drop or joining countless other New Year traditions worldwide, we wish you a great one. See you next year!",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261231_LondonNYE%22&FORM=HPQUIZ",
+  "hash": "c6ce139d0dfb3a9c3a00fa0efc7feb8c",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LondonNYE_EN-CA2253844049_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LondonNYE_EN-CA2253844049_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LondonNYE_EN-CA2253844049_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LondonNYE_EN-CA2253844049_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.LondonNYE_EN-CA2253844049_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261231",
+    "fullStartDateTime": "202612310500",
+    "endDate": "20270101"
+  },
+  "createdAt": "202612310734",
+  "originalUrlBase": "/th?id=OHR.LondonNYE_EN-CA2253844049"
+}

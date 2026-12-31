@@ -1,0 +1,48 @@
+﻿{
+  "date": "31 déc. 2026",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Au revoir 2026, bon réveillon !",
+  "bsTitle": "Au revoir 2026, bon réveillon !",
+  "caption": "Réveillon du nouvel an",
+  "copyright": "Big Ben le soir du réveillon, Londres, Angleterre (© oversnap/Getty Images)",
+  "copyrightOnly": "© oversnap/Getty Images",
+  "copyrightLink": "/search?q=R%c3%a9veillon+Saint-Sylvestre&form=hpcapt&filters=HpDate%3a%2220261230_2300%22",
+  "description": "À minuit, alors que l'année touche à sa fin, les carillons de Big Ben constituent un élément incontournable des célébrations londoniennes, marquant le début d'un immense feu d'artifice qui illumine la ville. La célèbre tour de l'horloge située près du Parlement et du palais de Westminster, sonne depuis 1863, mais ses carillons du réveillon du Nouvel An sont diffusés à plus grande échelle depuis 1923.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261230_LondonNYE%22&FORM=HPQUIZ",
+  "hash": "8efcdb0a7e456442e8ecf76996089595",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.LondonNYE_FR-FR8145249590_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.LondonNYE_FR-FR8145249590_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.LondonNYE_FR-FR8145249590_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.LondonNYE_FR-FR8145249590_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.LondonNYE_FR-FR8145249590_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261230",
+    "fullStartDateTime": "202612302300",
+    "endDate": "20261231"
+  },
+  "createdAt": "202612310734",
+  "originalUrlBase": "/th?id=OHR.LondonNYE_FR-FR8145249590"
+}
