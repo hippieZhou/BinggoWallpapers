@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Italy",
+  "marketCode": "it-IT",
+  "title": "Pisolino di Capodanno",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Leoni che riposano su un albero, Parco Nazionale del Serengeti, Tanzania (© Photoservice/Getty Images Plus)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Capodanno&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261231_TreeLions%22&FORM=HPQUIZ",
+  "hash": "64f5e456f9af7460440d541807226d7e",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_IT-IT4616749977_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_IT-IT4616749977_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_IT-IT4616749977_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_IT-IT4616749977_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_IT-IT4616749977_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261231",
+    "fullStartDateTime": "202612312300",
+    "endDate": "20270101"
+  },
+  "createdAt": "202701010747",
+  "originalUrlBase": "/th?id=OHR.TreeLions_IT-IT4616749977"
+}

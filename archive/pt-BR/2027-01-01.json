@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "Sestas de Ano Novo",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Leões descansando em uma árvore, Parque Nacional do Serengeti, Tanzânia (© Photoservice/Getty Images Plus)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Dia+de+Ano-Novo&form=hpcapt&mkt=pt-br",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270101_TreeLions%22&FORM=HPQUIZ",
+  "hash": "34463b4cbc528e1e7e52f2cdfea13d1c",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_PT-BR5229932422_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_PT-BR5229932422_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_PT-BR5229932422_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_PT-BR5229932422_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_PT-BR5229932422_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20270101",
+    "fullStartDateTime": "202701010300",
+    "endDate": "20270102"
+  },
+  "createdAt": "202701010747",
+  "originalUrlBase": "/th?id=OHR.TreeLions_PT-BR5229932422"
+}

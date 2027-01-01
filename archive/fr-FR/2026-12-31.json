@@ -1,0 +1,48 @@
+﻿{
+  "date": "1 janv. 2027",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "Sieste bien méritée",
+  "bsTitle": "Sieste bien méritée",
+  "caption": "Bonne année 2027 !",
+  "copyright": "Lions au repos, parc national de Serengeti, Tanzanie (© Photoservice/Getty Images Plus)",
+  "copyrightOnly": "© Photoservice/Getty Images Plus",
+  "copyrightLink": "/search?q=Jour+de+l%27an&form=hpcapt&filters=HpDate%3a%2220261231_2300%22",
+  "description": "Les lions règnent peut-être sur la savane, mais même ces grands félins ont besoin de temps pour se reposer et reprendre des forces. Bien qu’ils passent la majeure partie de leur temps au sol, les lions du parc national du Serengeti sont également d’excellents grimpeurs. Que ce soit pour échapper aux insectes ou pour s’assurer un point d’observation privilégié afin de guetter leurs proies, les lions aiment se retrouver à la cime des arbres.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261231_TreeLions%22&FORM=HPQUIZ",
+  "hash": "b48e5c3305b55e7f5820c77bb8e841e7",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_FR-FR1396262380_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_FR-FR1396262380_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_FR-FR1396262380_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_FR-FR1396262380_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_FR-FR1396262380_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261231",
+    "fullStartDateTime": "202612312300",
+    "endDate": "20270101"
+  },
+  "createdAt": "202701010747",
+  "originalUrlBase": "/th?id=OHR.TreeLions_FR-FR1396262380"
+}

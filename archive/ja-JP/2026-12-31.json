@@ -1,0 +1,48 @@
+﻿{
+  "date": "2027 年 1月 月 1 日",
+  "country": "Japan",
+  "marketCode": "ja-JP",
+  "title": "新年はのんびりスタート",
+  "bsTitle": "新年はのんびりスタート",
+  "caption": "あけましておめでとうございます！",
+  "copyright": "木の上で休むライオンたち、セレンゲティ国立公園、タンザニア (© Photoservice/Getty Images Plus)",
+  "copyrightOnly": "© Photoservice/Getty Images Plus",
+  "copyrightLink": "/search?q=%e5%85%83%e6%97%a5&form=hpcapt&filters=HpDate%3a%2220261231_1500%22",
+  "description": "サバンナの王者ライオンも、ときにはのんびり休む時間が必要です。タンザニアのセレンゲティ国立公園では、普段は地上で過ごすライオンたちが、木の上でくつろぐ姿も見られます。虫を避けたり、高い場所から獲物を探したりするほか、写真のように木の上で昼寝をすることもあります。なかには、1本のアカシアの木で12頭ものライオンが一緒に休んでいたという目撃例もあります。新年の始まりをゆっくり過ごすのもいいですね。ライオンたちを見習って、のんびり体を休めながら、新しい一年に向けて元気を蓄えてみませんか。",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261231_TreeLions%22&FORM=HPQUIZ",
+  "hash": "dccfc97008c455125f04066a3dd3c3df",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_JA-JP8070279782_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_JA-JP8070279782_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_JA-JP8070279782_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_JA-JP8070279782_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_JA-JP8070279782_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261231",
+    "fullStartDateTime": "202612311500",
+    "endDate": "20270101"
+  },
+  "createdAt": "202701010747",
+  "originalUrlBase": "/th?id=OHR.TreeLions_JA-JP8070279782"
+}

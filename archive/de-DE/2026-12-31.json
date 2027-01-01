@@ -1,0 +1,48 @@
+﻿{
+  "date": "1. Jan.. 2027",
+  "country": "Germany",
+  "marketCode": "de-DE",
+  "title": "Ein ruhiger Start",
+  "bsTitle": "Ein ruhiger Start",
+  "caption": "Frohes Neues Jahr!",
+  "copyright": "Löwen beim Ausruhen auf einem Baum, Serengeti-Nationalpark, Tansania (© Photoservice/Getty Images Plus)",
+  "copyrightOnly": "© Photoservice/Getty Images Plus",
+  "copyrightLink": "/search?q=Neujahrstag&form=hpcapt&filters=HpDate%3a%2220261231_2300%22",
+  "description": "Löwen mögen zwar die Savanne beherrschen, doch auch diese Großkatzen brauchen Zeit, um sich auszuruhen und neue Kraft zu tanken. Obwohl sie den Großteil ihrer Zeit am Boden verbringen, sind Löwen im Serengeti-Nationalpark auch geschickte Kletterer. Oft suchen sie Schutz vor Insekten oder sichern sich einen Aussichtspunkt, um Beute zu beobachten. Oder aber sie wollen so wie das Rudel auf dem heutigen Bild, einfach weniger brüllen und lieber eine Runde schnarchen. In der Serengeti sieht man Löwen oft in den Baumkronen, Touristen sollen schon bis zu 12 Löwen gesichtet haben, die sich gemeinsam in einem einzigen Akazienbaum ausgeruht haben. Wenn Ihr Neujahrstag ähnlich entspannt verläuft, befinden Sie sich in guter Gesellschaft. Manchmal ist der beste Weg, einen Neuanfang zu machen, einfach einen Gang herunterzuschalten, es sich gemütlich zu machen und neue Energie zu tanken – für all die Abenteuer, die im neuen Jahr warten.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261231_TreeLions%22&FORM=HPQUIZ",
+  "hash": "7443fa916b66eebdde7d01fefc31bac1",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_DE-DE4915515039_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_DE-DE4915515039_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_DE-DE4915515039_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_DE-DE4915515039_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_DE-DE4915515039_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20261231",
+    "fullStartDateTime": "202612312300",
+    "endDate": "20270101"
+  },
+  "createdAt": "202701010747",
+  "originalUrlBase": "/th?id=OHR.TreeLions_DE-DE4915515039"
+}
