@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "Brazil",
+  "marketCode": "pt-BR",
+  "title": "Erga-se e reflita",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Maciço do Mont Blanc refletido nos Lagos de Chéserys, Chamonix, Alta Saboia, França (© Roberto Moiola/Getty Images)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Maci%c3%a7o+do+Mont+Blanc+na+Fran%c3%a7a&form=hpcapt&mkt=pt-br",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270102_BlancMassif%22&FORM=HPQUIZ",
+  "hash": "8348b2c681d8ebda640372d8ebd625ac",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BlancMassif_PT-BR3128135473_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BlancMassif_PT-BR3128135473_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BlancMassif_PT-BR3128135473_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BlancMassif_PT-BR3128135473_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BlancMassif_PT-BR3128135473_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20270102",
+    "fullStartDateTime": "202701020300",
+    "endDate": "20270103"
+  },
+  "createdAt": "202701020723",
+  "originalUrlBase": "/th?id=OHR.BlancMassif_PT-BR3128135473"
+}

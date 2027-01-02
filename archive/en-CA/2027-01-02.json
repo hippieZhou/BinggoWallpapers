@@ -1,0 +1,48 @@
+﻿{
+  "date": "Jan 2, 2027",
+  "country": "Canada",
+  "marketCode": "en-CA",
+  "title": "Stand tall and reflect",
+  "bsTitle": "Stand tall and reflect",
+  "caption": "Mont Blanc and Lacs des Chéserys, France",
+  "copyright": "Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France (© Roberto Moiola/Getty Images)",
+  "copyrightOnly": "© Roberto Moiola/Getty Images",
+  "copyrightLink": "/search?q=mont+blanc+massif+france&form=hpcapt&filters=HpDate%3a%2220270102_0500%22",
+  "description": "A natural mirror, the waters of Lacs des Chéserys reflect the jagged peaks of the Mont Blanc massif above Chamonix, France. Part of the Alps, the massif stretches across the borders of France, Italy and Switzerland and takes its name from Mont Blanc, the range's highest peak at about 4,807 metres. Cable cars and hiking trails offer visitors different ways to take in the landscape's beauty, including high-altitude views from the Chéserys lakes. On a clear, calm day, the waters turn the mountain skyline into a glistening reflection, as seen in today's image.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270102_BlancMassif%22&FORM=HPQUIZ",
+  "hash": "4675267d2df38b40ae8a9989aea29f57",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BlancMassif_EN-CA5685910463_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BlancMassif_EN-CA5685910463_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BlancMassif_EN-CA5685910463_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BlancMassif_EN-CA5685910463_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BlancMassif_EN-CA5685910463_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20270102",
+    "fullStartDateTime": "202701020500",
+    "endDate": "20270103"
+  },
+  "createdAt": "202701020723",
+  "originalUrlBase": "/th?id=OHR.BlancMassif_EN-CA5685910463"
+}

@@ -1,0 +1,48 @@
+﻿{
+  "date": "2 janv. 2027",
+  "country": "France",
+  "marketCode": "fr-FR",
+  "title": "En grande réflection",
+  "bsTitle": "En grande réflection",
+  "caption": "Massif du Mont-Blanc et Lacs des Cheserys, Chamonix",
+  "copyright": "Massif du Mont-Blanc et lacs des Cheserys, Chamonix, Haute Savoie (© Roberto Moiola/Getty Images)",
+  "copyrightOnly": "© Roberto Moiola/Getty Images",
+  "copyrightLink": "/search?q=le+mont+blanc&form=hpcapt&filters=HpDate%3a%2220270101_2300%22",
+  "description": "Véritable miroir naturel, les eaux des lacs des Chéserys reflètent les sommets escarpés du massif du Mont-Blanc au-dessus de Chamonix. Le massif s'étend à cheval sur les frontières de la France, de l'Italie et de la Suisse. Le Mont Blanc, le plus haut sommet de la chaîne, y culmine à 4 807 mètres d’altitude. Les nombreux téléphériques et sentiers de randonnée offrent aux visiteurs de nombreuses manières d'admirer la beauté du paysage. Par une journée claire et calme, les eaux des lacs transforment la ligne d'horizon en un reflet lumineux et imposant.",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270101_BlancMassif%22&FORM=HPQUIZ",
+  "hash": "5622a32ea9f912600dda43f476f7753c",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.BlancMassif_FR-FR9684756032_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.BlancMassif_FR-FR9684756032_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.BlancMassif_FR-FR9684756032_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.BlancMassif_FR-FR9684756032_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.BlancMassif_FR-FR9684756032_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20270101",
+    "fullStartDateTime": "202701012300",
+    "endDate": "20270102"
+  },
+  "createdAt": "202701020723",
+  "originalUrlBase": "/th?id=OHR.BlancMassif_FR-FR9684756032"
+}

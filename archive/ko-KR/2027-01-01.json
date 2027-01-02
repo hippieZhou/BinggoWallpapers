@@ -1,0 +1,48 @@
+﻿{
+  "date": "",
+  "country": "SouthKorea",
+  "marketCode": "ko-KR",
+  "title": "Info",
+  "bsTitle": "",
+  "caption": "",
+  "copyright": "Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)",
+  "copyrightOnly": "",
+  "copyrightLink": "/search?q=Serengeti+National+Park&form=hpcapt",
+  "description": "",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270101_TreeLions%22&FORM=HPQUIZ",
+  "hash": "9a659bb896c5560ae9d052decdb3f371",
+  "imageResolutions": [
+    {
+      "resolution": "HD",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_ROW5332410957_1366x768.jpg",
+      "size": "1366x768"
+    },
+    {
+      "resolution": "FullHD",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_ROW5332410957_1920x1080.jpg",
+      "size": "1920x1080"
+    },
+    {
+      "resolution": "WUXGA",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_ROW5332410957_1920x1200.jpg",
+      "size": "1920x1200"
+    },
+    {
+      "resolution": "UHD",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_ROW5332410957_UHD.jpg",
+      "size": "3840x2160"
+    },
+    {
+      "resolution": "Mobile",
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_ROW5332410957_1080x1920.jpg",
+      "size": "1080x1920"
+    }
+  ],
+  "timeInfo": {
+    "startDate": "20270101",
+    "fullStartDateTime": "202701010800",
+    "endDate": "20270102"
+  },
+  "createdAt": "202701020723",
+  "originalUrlBase": "/th?id=OHR.TreeLions_ROW5332410957"
+}
