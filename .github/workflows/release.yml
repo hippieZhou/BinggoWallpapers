@@ -1,0 +1,256 @@
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "版本号（例如 2.0.4 或 v2.0.4）"
+        required: true
+        type: string
+      release_notes:
+        description: "自定义发布说明（可选，将置顶显示在自动生成的更新日志之前）"
+        required: false
+        default: ""
+        type: string
+      prerelease:
+        description: "标记为预发布版（Pre-release）"
+        required: false
+        default: false
+        type: boolean
+      draft:
+        description: "创建为草稿（Draft Release，发布前可继续编辑）"
+        required: false
+        default: false
+        type: boolean
+      sync_manifest_version:
+        description: "同步更新 Package.appxmanifest 版本号并提交到当前分支"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  create-release:
+    name: Create Tag & GitHub Release
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Validate & normalize version
+        id: version
+        shell: bash
+        env:
+          RAW_VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+
+          # 去除首尾空白和可选的 v/V 前缀
+          CLEAN_VERSION="$(echo "${RAW_VERSION}" | xargs | sed 's/^[vV]//')"
+
+          # 校验版本号格式：X.Y.Z 或 X.Y.Z.W，可选预发布后缀（如 -beta.1）
+          if [[ ! "${CLEAN_VERSION}" =~ ^[0-9]+\.[0-9]+\.[0-9]+(\.[0-9]+)?(-[0-9A-Za-z.-]+)?$ ]]; then
+            echo "::error::版本号格式无效: '${RAW_VERSION}'。请使用例如 2.0.4、2.0.4.0 或 2.0.4-beta.1 的格式。"
+            exit 1
+          fi
+
+          TAG_NAME="v${CLEAN_VERSION}"
+
+          # 检查远程是否已存在同名 Tag
+          if git ls-remote --exit-code --tags origin "refs/tags/${TAG_NAME}" >/dev/null 2>&1; then
+            echo "::error::Tag '${TAG_NAME}' 已存在，请输入新的版本号。"
+            exit 1
+          fi
+
+          # 提取 MSIX 四段式版本号（X.Y.Z.W），用于可选同步 Package.appxmanifest
+          CORE_VERSION="${CLEAN_VERSION%%-*}"
+          IFS='.' read -r V1 V2 V3 V4 <<< "${CORE_VERSION}"
+          MSIX_VERSION="${V1}.${V2}.${V3}.${V4:-0}"
+
+          # 查找上一个已发布的 Tag（用于生成区间更新日志）
+          PREV_TAG="$(git tag --sort=-v:refname | head -n 1 || true)"
+
+          {
+            echo "clean_version=${CLEAN_VERSION}"
+            echo "tag_name=${TAG_NAME}"
+            echo "msix_version=${MSIX_VERSION}"
+            echo "prev_tag=${PREV_TAG}"
+          } >> "${GITHUB_OUTPUT}"
+
+          echo "Normalized Version : ${CLEAN_VERSION}"
+          echo "Tag Name           : ${TAG_NAME}"
+          echo "MSIX Version       : ${MSIX_VERSION}"
+          echo "Previous Tag       : ${PREV_TAG:-<none>}"
+
+      - name: Sync Package.appxmanifest version (optional)
+        if: ${{ inputs.sync_manifest_version }}
+        shell: bash
+        env:
+          MSIX_VERSION: ${{ steps.version.outputs.msix_version }}
+          TAG_NAME: ${{ steps.version.outputs.tag_name }}
+          MANIFEST_PATH: src/BinggoWallpapers/Package.appxmanifest
+        run: |
+          set -euo pipefail
+
+          python3 - <<'PY'
+          import os, re
+          from pathlib import Path
+
+          manifest_path = Path(os.environ["MANIFEST_PATH"])
+          msix_version = os.environ["MSIX_VERSION"]
+          content = manifest_path.read_text(encoding="utf-8")
+
+          updated, count = re.subn(
+              r'(<Identity\b[^>]*\bVersion=")[^"]+(")',
+              rf'\g<1>{msix_version}\g<2>',
+              content,
+              count=1,
+              flags=re.DOTALL,
+          )
+          if count != 1:
+              raise SystemExit("Failed to locate <Identity Version=\"...\"> in Package.appxmanifest")
+
+          manifest_path.write_text(updated, encoding="utf-8")
+          PY
+
+          if ! git diff --quiet -- "${MANIFEST_PATH}"; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add "${MANIFEST_PATH}"
+            git commit -m "chore(release): bump version to ${TAG_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          else
+            echo "Package.appxmanifest already at version ${MSIX_VERSION}, skipping commit."
+          fi
+
+      - name: Generate Release Notes
+        shell: bash
+        env:
+          TAG_NAME: ${{ steps.version.outputs.tag_name }}
+          PREV_TAG: ${{ steps.version.outputs.prev_tag }}
+          CUSTOM_NOTES: ${{ inputs.release_notes }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os, re, subprocess
+          from pathlib import Path
+
+          tag_name = os.environ["TAG_NAME"]
+          prev_tag = os.environ.get("PREV_TAG", "").strip()
+          custom_notes = os.environ.get("CUSTOM_NOTES", "").strip()
+          repo = os.environ["REPO"]
+
+          rev_range = f"{prev_tag}..HEAD" if prev_tag else "HEAD"
+          raw = subprocess.check_output(
+              ["git", "log", rev_range, "--no-merges", "--pretty=format:%H%x1f%h%x1f%s"],
+              text=True,
+              encoding="utf-8",
+          ).strip()
+
+          categories = {
+              "feat": ("✨ 新功能 / Features", []),
+              "fix": ("🐛 问题修复 / Bug Fixes", []),
+              "perf": ("⚡ 性能与重构 / Performance & Refactor", []),
+              "docs": ("📝 文档与维护 / Docs & Maintenance", []),
+              "other": ("📦 其他变更 / Other Changes", []),
+          }
+
+          pattern = re.compile(r"^(feat|fix|perf|refactor|docs|chore|build|ci|style|test)(\([^)]*\))?(!)?:\s*(.+)$", re.IGNORECASE)
+
+          if raw:
+              for line in raw.splitlines():
+                  full_sha, short_sha, subject = line.split("\x1f", 2)
+                  # 跳过自动发布版本号提交与每日壁纸自动采集提交
+                  if subject.startswith("chore(release):") or subject.startswith("🌅 自动收集"):
+                      continue
+
+                  m = pattern.match(subject)
+                  if m:
+                      ctype = m.group(1).lower()
+                      scope = m.group(2) or ""
+                      desc = m.group(4).strip()
+                      prefix = f"**{scope[1:-1]}**: " if scope else ""
+                      entry = f"- {prefix}{desc} ([`{short_sha}`](https://github.com/{repo}/commit/{full_sha}))"
+                      if ctype == "feat":
+                          categories["feat"][1].append(entry)
+                      elif ctype == "fix":
+                          categories["fix"][1].append(entry)
+                      elif ctype in ("perf", "refactor"):
+                          categories["perf"][1].append(entry)
+                      else:
+                          categories["docs"][1].append(entry)
+                  else:
+                      entry = f"- {subject} ([`{short_sha}`](https://github.com/{repo}/commit/{full_sha}))"
+                      categories["other"][1].append(entry)
+
+          sections = []
+
+          if custom_notes:
+              sections.append("## 🌟 发布亮点 / Highlights\n\n" + custom_notes)
+
+          changelog_parts = []
+          for _, (title, items) in categories.items():
+              if items:
+                  changelog_parts.append(f"### {title}\n\n" + "\n".join(items))
+
+          if changelog_parts:
+              sections.append("## 📋 更新日志 / Changelog\n\n" + "\n\n".join(changelog_parts))
+          elif not custom_notes:
+              sections.append("## 📋 更新日志 / Changelog\n\n- 版本维护与常规更新。")
+
+          footer_lines = [
+              "---",
+              "🪟 **Microsoft Store 下载**: https://apps.microsoft.com/detail/9PH6T26G23XH",
+          ]
+          if prev_tag:
+              footer_lines.append(
+                  f"🔗 **完整变更对比**: https://github.com/{repo}/compare/{prev_tag}...{tag_name}"
+              )
+          sections.append("\n".join(footer_lines))
+
+          notes_text = "\n\n".join(sections) + "\n"
+          Path("release_notes.md").write_text(notes_text, encoding="utf-8")
+          print(notes_text)
+          PY
+
+      - name: Create & push annotated Git tag
+        shell: bash
+        env:
+          TAG_NAME: ${{ steps.version.outputs.tag_name }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git tag -a "${TAG_NAME}" -m "Release ${TAG_NAME}"
+          git push origin "${TAG_NAME}"
+
+      - name: Create GitHub Release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG_NAME: ${{ steps.version.outputs.tag_name }}
+          IS_PRERELEASE: ${{ inputs.prerelease }}
+          IS_DRAFT: ${{ inputs.draft }}
+        run: |
+          set -euo pipefail
+          ARGS=(
+            release create "${TAG_NAME}"
+            --title "Binggo Wallpapers ${TAG_NAME}"
+            --notes-file "release_notes.md"
+          )
+
+          if [[ "${IS_PRERELEASE}" == "true" ]]; then
+            ARGS+=(--prerelease)
+          fi
+
+          if [[ "${IS_DRAFT}" == "true" ]]; then
+            ARGS+=(--draft)
+          fi
+
+          gh "${ARGS[@]}"
